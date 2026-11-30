@@ -1,0 +1,167 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSMicrophoneUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya uses the microphone for audio and video calls with your lawyer, for voice messages in chat, and to record a meeting only when you start the recording yourself. For example, during a consultation call your lawyer hears you through the microphone."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya использует микрофон для аудио- и видеозвонков с адвокатом, голосовых сообщений в чате и записи встречи, только если вы сами её начали. Например, во время консультации адвокат слышит вас через микрофон."
+          }
+        },
+        "uz": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya mikrofondan advokat bilan audio va video qo'ng'iroqda, chatdagi ovozli xabarda va faqat o'zingiz boshlagan uchrashuv yozuvida foydalanadi. Masalan, konsultatsiya qo'ng'irog'ida advokat sizni mikrofon orqali eshitadi."
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya uses the camera for video calls with your lawyer and to scan documents you choose to attach, for example a contract page or your passport when adding a client."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya использует камеру для видеозвонков с адвокатом и сканирования документов, которые вы прикрепляете, например страницы договора или паспорта при добавлении клиента."
+          }
+        },
+        "uz": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya kameradan advokat bilan video qo'ng'iroqda va o'zingiz biriktiradigan hujjatni skanerlashda foydalanadi, masalan, shartnoma sahifasi yoki mijoz qo'shishda pasport."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya shows your recent photos in the chat attachment panel so you can pick images to send, for example a photo of a contract page for your lawyer. Photos are sent only when you choose them."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya показывает недавние фото в панели вложений чата, чтобы вы могли выбрать и отправить изображения, например фото страницы договора для юриста. Фото отправляются только когда вы их выбираете."
+          }
+        },
+        "uz": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya chatdagi biriktirish oynasida so'nggi rasmlaringizni ko'rsatadi, masalan advokatga shartnoma sahifasining suratini yuborish uchun. Rasm faqat o'zingiz tanlaganingizda yuboriladi."
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya saves an image to your photo library only when you choose Save Image, for example a scanned document page."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya сохраняет изображение в фото, только когда вы выбираете «Сохранить изображение», например страницу отсканированного документа."
+          }
+        },
+        "uz": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya rasmni galereyaga faqat «Rasmni saqlash»ni tanlaganingizda saqlaydi, masalan, skanerlangan hujjat sahifasini."
+          }
+        }
+      }
+    },
+    "NSFaceIDUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya uses Face ID to unlock the app when you turn on the app lock in Settings."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya использует Face ID, чтобы открывать приложение, когда вы включаете блокировку в настройках."
+          }
+        },
+        "uz": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya Face ID'dan Sozlamalarda ilova qulfini yoqqaningizda ilovani ochish uchun foydalanadi."
+          }
+        }
+      }
+    },
+    "NSSpeechRecognitionUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya turns a voice message into text on your iPhone when you tap Transcribe. The speech is recognized on the device."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya превращает голосовое сообщение в текст на iPhone, когда вы нажимаете «Расшифровать». Речь распознаётся на устройстве."
+          }
+        },
+        "uz": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya «Matnga o'girish»ni bosganingizda ovozli xabarni iPhone'ning o'zida matnga aylantiradi. Ovoz telefonda taniladi."
+          }
+        }
+      }
+    },
+    "CFBundleDisplayName": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya"
+          }
+        },
+        "uz": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tezkor Himoya"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

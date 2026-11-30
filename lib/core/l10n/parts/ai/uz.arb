@@ -1,0 +1,83 @@
+{
+  "aiTitle": "Sun'iy intellekt",
+  "aiNewChat": "Yangi chat",
+  "aiChatsTitle": "Chatlar",
+  "aiNoChats": "Hozircha chatlar yo'q",
+  "aiNoChatsHint": "Huquqiy savolingizni yozing. TH AI qonun moddalariga tayanib javob beradi.",
+  "aiGroupToday": "Bugun",
+  "aiGroupYesterday": "Kecha",
+  "aiGroupWeek": "Shu hafta",
+  "aiGroupOlder": "Oldinroq",
+  "aiEmptyTitle": "Qanday yordam bera olaman?",
+  "aiEmptyText": "Vaziyatingiz, hujjat yoki ish haqida so'rang. TH AI qonun moddalariga tayanib javob beradi.",
+  "aiHi": "Salom, {name}",
+  "@aiHi": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "aiCapCites": "Qonunga havolalar bilan",
+  "aiCapPrivate": "Shaxsiy ma'lumotlar yashiriladi",
+  "aiCapAlways": "24/7 javob beradi",
+  "aiSuggestion1": "Meni so'roqqa chaqirishdi. Qanday huquqlarim bor?",
+  "aiSuggestion2": "Ijara shartnomasini qanday tuzaman?",
+  "aiSuggestion3": "3 oydan beri ish haqim to'lanmayapti.",
+  "aiSuggestion4": "MChJ ochib, savdo belgimni himoya qilmoqchiman.",
+  "aiInputHint": "TH AI'ga xabar yozing…",
+  "aiSend": "Yuborish",
+  "aiDisclaimer": "TH AI xato qilishi mumkin. Yakuniy huquqiy qaror advokatda qoladi.",
+  "aiPrivacyNote": "Shaxsiy ma'lumotlar (telefon, email, JShShIR, pasport) yuborishdan oldin yashiriladi.",
+  "aiGuestDailyLimit": "Mehmon savollari tugadi. Davom etish uchun ro'yxatdan o'ting yoki kiring.",
+  "aiGuestTotalLimit": "Mehmon uchun savollar tugadi. Davom etish uchun ro'yxatdan o'ting.",
+  "aiLimitReached": "Mehmon savollari tugadi. Davom etish uchun telefon raqamingizni tasdiqlang.",
+  "aiGuestGateTitle": "Mehmon savollari tugadi",
+  "aiGuestGateText": "Ro'yxatdan o'ting va savol berishda davom eting.",
+  "aiGuestRegister": "Ro'yxatdan o'tish",
+  "aiGuestLogin": "Kirish",
+  "aiGuestRemaining": "Ro'yxatdan o'tmasdan qolgan savollar: {count}",
+  "@aiGuestRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiSources": "Manbalar",
+  "aiCheckedDocs": "Tekshirilgan hujjatlar",
+  "aiMoreSources": "Yana {count} ta manba",
+  "@aiMoreSources": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "aiShowMore": "To'liq ko'rsatish",
+  "aiShowLess": "Qisqartirish",
+  "aiOpenSource": "Moddani ochish",
+  "aiCreateDocRequest": "Hujjat so'rovi yaratish",
+  "aiThinkingSub": "O'zbekiston qonunchiligi asosida",
+  "aiElapsed": "O'tgan vaqt",
+  "aiSlow": "Javob tayyorlanmoqda. Murakkab savolga javob bir daqiqadan ko'proq vaqt olishi mumkin.",
+  "aiStepThinking": "Savol tahlil qilinmoqda",
+  "aiStepSearching": "Qonunchilik bazasidan qidirilmoqda",
+  "aiStepReading": "Qonun hujjatlari o'rganilmoqda",
+  "aiStepSelecting": "Tegishli moddalar tanlanmoqda",
+  "aiStepWriting": "Javob yozilmoqda",
+  "aiStepVerifying": "Javob manbalar bilan tekshirilmoqda",
+  "aiLabelBadge": "Sun'iy intellekt yaratgan",
+  "aiLabelText": "Bu yuridik maslahat emas. Advokat yoki yurist bilan tekshiring.",
+  "aiNotSent": "Savolga javob olinmadi.",
+  "aiHeroTitle": "TH AI",
+  "aiHeroLead": "Huquqiy savolingizga qonun moddalariga havolalar bilan bir zumda javob oling.",
+  "aiSuggestionsTitle": "Tez-tez so'raladigan savollar",
+  "aiHistoryTitle": "So'nggi suhbatlar",
+  "aiTyping": "Javob yozilmoqda…",
+  "aiScrollDown": "Pastga",
+  "aiAskHints": "Vaziyatingizni oddiy so'zlar bilan yozing — Tezkor Himoya tushunadi va yechimga yo'naltiradi\nVaziyatingizni oddiy so'zlar bilan yozing — Tezkor Himoya tushunadi\nVaziyatingizni oddiy so'zlar bilan yozing\nVaziyatni oddiy so'zlar bilan yozing\nVaziyatingizni yozing…\nVaziyatni yozing…",
+  "@aiAskHints": {
+    "description": "Bir qatorli yo'riqnoma variantlari — uzunidan qisqasiga, har biri alohida qatorda. Maydonga bir qatorda to'liq sig'adigan eng uzuni ko'rsatiladi (web: lxClient.aiHero.ph)."
+  }
+}

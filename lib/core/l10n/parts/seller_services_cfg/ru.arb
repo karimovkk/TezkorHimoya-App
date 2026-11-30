@@ -1,0 +1,12 @@
+{
+  "@@locale": "ru",
+  "sellerServicesCfgGateTitle": "{count, plural, one{{count} правило не принято} few{{count} правила не приняты} many{{count} правил не принято} other{{count} правила не принято}}",
+  "sellerServicesCfgGateText": "Пока вы их не примете, услугу нельзя включить.",
+  "sellerServicesCfgGateAction": "Просмотреть",
+  "sellerServicesCfgGateError": "Не удалось загрузить статус правил. Он будет проверен при включении услуги.",
+  "sellerServicesCfgReviewLead": "Каждый исполнитель принимает правила сам. Пока новая версия не принята, услуги нельзя включить.",
+  "sellerServicesCfgReviewDoneText": "Ранее активные услуги восстановятся сами.",
+  "sellerServicesCfgReviewDevice": "Принятие запишется с именем устройства: {device}",
+  "sellerServicesCfgOwnerRulesNote": "Участник должен сам принять новые правила услуг. Пока он их не примет, услугу нельзя включить.",
+  "sellerServicesCfgSearchHint": "Поиск по моим услугам"
+}

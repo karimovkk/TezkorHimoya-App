@@ -1,0 +1,13 @@
+{
+  "callQualityVideoPaused": "Weak connection, video is paused for now",
+  "callQualityVideoBack": "Connection is back, video is on again",
+  "callQualitySharing": "{name} is sharing their screen",
+  "callQualityScreenOf": "{name}'s screen",
+  "callQualityCameraOf": "{name}'s camera",
+  "callQualityZoomReset": "Actual size",
+  "callQualityLayoutGrid": "Grid view",
+  "callQualityLayoutSpeaker": "Speaker view",
+  "callQualityPin": "Show large",
+  "callQualityUnpin": "Unpin",
+  "callQualityPinned": "Pinned"
+}

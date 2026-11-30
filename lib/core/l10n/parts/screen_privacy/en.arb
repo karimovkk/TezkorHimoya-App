@@ -1,0 +1,7 @@
+{
+  "screenPrivacyCapturedTitle": "Screen recording is on",
+  "screenPrivacyCapturedText": "The document sample is hidden while your screen is being recorded or mirrored. Stop it and the text will come back.",
+  "screenPrivacyScreenshot": "The document sample is protected and won't appear in screenshots.",
+  "screenPrivacyFailedTitle": "Protected view couldn't be turned on",
+  "screenPrivacyFailedText": "The document sample is shown only in protected mode. Please try again."
+}

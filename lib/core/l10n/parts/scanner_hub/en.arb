@@ -1,0 +1,16 @@
+{
+  "scannerHubDocument": "Document",
+  "scannerHubDocumentLead": "Edges are found and straightened for you",
+  "scannerHubIdCard": "ID card",
+  "scannerHubIdCardLead": "Front and back on one page at real size",
+  "scannerHubBook": "Book",
+  "scannerHubBookLead": "A spread is split into two pages",
+  "scannerHubText": "Text",
+  "scannerHubTextLead": "Writing on the page becomes text",
+  "scannerHubModesTitle": "What are we scanning?",
+  "scannerHubModesHint": "Press and hold to choose the scan type",
+  "scannerHubSearch": "Search by name",
+  "scannerHubRecent": "Recent",
+  "scannerHubNoResults": "No document with this name",
+  "scannerHubTips": "Place the document on a flat surface in good light. The camera finds the edges. After saving you can share the PDF."
+}

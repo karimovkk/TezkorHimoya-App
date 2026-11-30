@@ -1,0 +1,297 @@
+{
+  "urgentTitle": "Tezkor navbatchi advokat",
+  "urgentMinutesN": "{n} daqiqa",
+  "@urgentMinutesN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "urgentServicesTitle": "Xizmatlar",
+  "urgentMine": "Mening so'rovlarim",
+  "urgentKindVideo": "Advokat bilan videokonsultatsiya",
+  "urgentKindExpress": "Shoshilinch videokonsultatsiya",
+  "urgentKindTraffic": "YTH bo'yicha konsultatsiya",
+  "urgentKindChat": "Chat orqali konsultatsiya",
+  "urgentKindSecondSingle": "Ikkinchi fikr — yakka advokat",
+  "urgentKindSecondGroup": "Ikkinchi fikr — advokatlar guruhi",
+  "urgentKindLegacy": "Shoshilinch konsultatsiya",
+  "urgentGroupSecondOpinion": "Ikkinchi fikr",
+  "urgentGroupVideo": "Advokat bilan videokonsultatsiya",
+  "urgentChVideo": "Video",
+  "urgentChChat": "Chat",
+  "urgentChAudio": "Audio",
+  "urgentDeliveryPool": "So'rovingiz navbatga tushadi. Uni bo'sh navbatchi advokat oladi.",
+  "urgentFormLead": "Navbatchi advokat masofadan yuridik yordam beradi.",
+  "urgentChannel": "Aloqa turi",
+  "urgentLawyerCount": "Advokatlar soni",
+  "urgentLawyerRange": "{min} dan {max} tagacha",
+  "@urgentLawyerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "urgentMeetingLen": "Uchrashuv davomiyligi",
+  "urgentNextGroup": "Ishingizga mos advokatlarni biz tanlaymiz. Uchrashuv vaqti belgilangach, sizga xabar beramiz.",
+  "urgentOnDuty": "Bo'sh navbatchi advokat bo'lsa, darhol ulanasiz.",
+  "urgentFilesInChat": "Fayl va ovozli xabarlarni advokat so'rovni olgandan keyin chatda yuborasiz.",
+  "urgentMissPick": "Avval xizmatni tanlang",
+  "urgentMineEmpty": "So'rovlar yo'q",
+  "urgentMineEmptyText": "Navbatchi advokatga yuborilgan so'rovlaringiz shu yerda ko'rinadi.",
+  "urgentByOperator": "Operator yaratgan",
+  "urgentCallCalling": "Qo'ng'iroq qilinmoqda",
+  "urgentCallActive": "Qo'ng'iroq davom etmoqda",
+  "urgentCallEnded": "Qo'ng'iroq tugadi",
+  "urgentOpenChat": "Chatni ochish",
+  "urgentJoinMeeting": "Uchrashuvga kirish",
+  "urgentStatusOpenPool": "Bo'sh navbatda",
+  "urgentStatusClaimed": "Olingan",
+  "urgentStatusScheduled": "Rejalashtirilgan",
+  "urgentStatusInProgress": "Jarayonda",
+  "urgentStatusMeetingActive": "Uchrashuv ketyapti",
+  "urgentStatusCompleted": "Yakunlangan",
+  "urgentStatusCancelled": "Bekor qilindi",
+  "urgentStatusExpired": "Muddati o'tdi",
+  "urgentResultTitle": "Natija",
+  "urgentNextAction": "Keyingi qadam",
+  "urgentCancelledTitle": "Bekor qilindi",
+  "urgentAttachments": "Biriktirilgan fayllar",
+  "urgentVoiceMessage": "Ovozli xabar",
+  "urgentCancelRequest": "So'rovni bekor qilish",
+  "urgentCancelConfirm": "Ha, bekor qilinsin",
+  "urgentCancelDefaultReason": "Mijoz bekor qildi",
+  "urgentLawyersN": "{n} ta advokat",
+  "@urgentLawyersN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "urgentRateTitle": "Ishni baholang",
+  "urgentRateLead": "Yakunlangandan keyin 15 daqiqa ichida baho qoldirishingiz mumkin.",
+  "urgentRateLeft": "{time} qoldi",
+  "@urgentRateLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "urgentRateStar": "{n} yulduz",
+  "@urgentRateStar": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "urgentRateW1": "Yomon",
+  "urgentRateW2": "O'rtacha",
+  "urgentRateW3": "Yaxshi",
+  "urgentRateW4": "Juda yaxshi",
+  "urgentRateW5": "A'lo",
+  "urgentRateLowTitle": "Nima noto'g'ri bo'ldi?",
+  "urgentRateLowPh": "Nima yoqmadi? Qisqacha yozing.",
+  "urgentRateLowHint": "Bu baho bilan shikoyat callcenterga boradi va operator ko'rib chiqadi.",
+  "urgentRateSubmit": "Bahoni yuborish",
+  "urgentRateThanks": "Bahoyingiz uchun rahmat",
+  "urgentRateGiven": "Siz {n} yulduz qo'ydingiz",
+  "@urgentRateGiven": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "urgentRateClosedTitle": "Baholash oynasi yopildi",
+  "urgentRateClosedText": "Baholash uchun berilgan 15 daqiqa tugadi. Endi bu ishga baho qo'yib bo'lmaydi.",
+  "urgentRateCommentHint": "Advokat haqida fikringiz",
+  "urgentReqTitle": "So'rov",
+  "urgentReqSentAt": "Yuborildi: {date}",
+  "@urgentReqSentAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "urgentReqWaitTime": "Kutish vaqti",
+  "urgentReqDetails": "So'rov tafsilotlari",
+  "urgentReqAudioCall": "Audio qo'ng'iroq",
+  "urgentReqMeetingAt": "Uchrashuv vaqti",
+  "urgentReqHistory": "Jarayon tarixi",
+  "urgentReqV3SearchingCall": "Advokat bo'shashi bilan o'zi qo'ng'iroq qiladi",
+  "urgentReqV3SearchingQueue": "Bo'sh navbatchi advokat olishi bilan xabar beramiz",
+  "urgentCancelTitle": "So'rovni bekor qilasizmi?",
+  "urgentCancelLead": "So'rov yopiladi va navbatchi advokat endi bog'lanmaydi.",
+  "urgentCancelReason": "Sabab",
+  "urgentCancelHint": "Yordam kerak bo'lmay qolsa, so'rovni bekor qilishingiz mumkin.",
+  "urgentCancelNotAllowed": "Bu so'rovni endi bekor qilib bo'lmaydi.",
+  "urgentCancelReasonLine": "Sabab: {reason}",
+  "@urgentCancelReasonLine": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "urgentComplaintSent": "Shikoyatingiz callcenterga yuborildi",
+  "urgentCallFailed": "Qo'ng'iroqqa ulanib bo'lmadi. So'rovingiz yaratildi. Holatini shu yerda ko'rasiz.",
+  "urgentActiveTitle": "Faol so'rovlar",
+  "urgentSeeAll": "Barchasi",
+  "urgentHowTitle": "Qanday ishlaydi",
+  "urgentNewRequest": "Yangi so'rov",
+  "urgentChatWritten": "Yozma muloqot",
+  "urgentStepSent": "Yuborildi",
+  "urgentStepAccepted": "Qabul qilindi",
+  "urgentStepConsult": "Konsultatsiya",
+  "urgentStepDone": "Yakunlandi",
+  "urgentHeadOpenPool": "Advokat qidirilmoqda",
+  "urgentHintBackToPool": "So'rovingiz navbatga qaytdi. Bo'sh navbatchi advokat olishi bilan xabar beramiz.",
+  "urgentHeadCallCancelled": "Qo'ng'iroq bekor qilindi",
+  "urgentHeadUnanswered": "Advokat javob bermadi",
+  "urgentHeadClaimed": "Advokat so'rovni oldi",
+  "urgentHintClaimed": "Advokat tez orada siz bilan bog'lanadi.",
+  "urgentHeadScheduled": "Uchrashuv belgilandi",
+  "urgentHintScheduled": "Uchrashuv vaqti: {when}",
+  "@urgentHintScheduled": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "urgentHeadInProgress": "Advokat ish ustida",
+  "urgentHintInProgress": "Yangiliklar shu yerda va chatda ko'rinadi.",
+  "urgentHeadMeeting": "Uchrashuv boshlandi",
+  "urgentHintMeeting": "Advokat sizni kutmoqda. Hoziroq qo'shiling.",
+  "urgentHeadCompleted": "So'rov yakunlandi",
+  "urgentHeadCancelled": "So'rov bekor qilindi",
+  "urgentHintCancelled": "Bu so'rov yopilgan.",
+  "urgentHeadExpired": "So'rov muddati o'tdi",
+  "urgentHintExpired": "So'rovingizni vaqtida hech kim olmadi.",
+  "urgentOnDutyLawyer": "Navbatchi advokat",
+  "urgentYourRequest": "Sizning so'rovingiz",
+  "urgentLiveHeadline": "Tezkor advokat",
+  "urgentLiveSearching": "Advokat qidirilmoqda",
+  "urgentLiveQueued": "Navbatchi advokat kutilmoqda",
+  "urgentLiveWaiting": "kutilmoqda",
+  "urgentLiveAssigned": "Advokat biriktirildi",
+  "urgentLiveContactSoon": "{name} tez orada bog'lanadi",
+  "@urgentLiveContactSoon": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "urgentLiveScheduled": "Uchrashuv belgilandi",
+  "urgentLiveScheduledAt": "Uchrashuv {time} da",
+  "@urgentLiveScheduledAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "urgentLiveLeft": "qoldi",
+  "urgentLiveInProgress": "Maslahat davom etmoqda",
+  "urgentLiveDone": "Maslahat yakunlandi",
+  "urgentLiveRateHint": "Advokatni baholashni unutmang",
+  "urgentLiveCancelled": "So'rov bekor qilindi",
+  "urgentLiveExpired": "So'rov muddati o'tdi",
+  "urgentLiveTimeCame": "Uchrashuv vaqti keldi",
+  "urgentLiveEnter": "Kirish",
+  "urgentLiveSoon": "Uchrashuvga {minutes} daqiqa qoldi",
+  "@urgentLiveSoon": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "urgentLiveRateBy": "Advokatni {time} gacha baholang",
+  "@urgentLiveRateBy": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "urgentDutyMark": "Navbatchi advokat",
+  "urgentTrackRequest": "So'rov",
+  "urgentTrackLawyer": "Advokat",
+  "urgentTrackWork": "Jarayonda",
+  "urgentTrackResult": "Natija",
+  "urgentCardLawyers": "Advokatlar",
+  "urgentFilterAll": "Hammasi",
+  "urgentFilterActive": "Faol",
+  "urgentFilterDone": "Yakunlangan",
+  "urgentListRate": "Baholash · {time} qoldi",
+  "@urgentListRate": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "urgentListDone": "Yakunlandi",
+  "urgentListRated": "Baholandi",
+  "urgentListCancelled": "Bekor qilindi",
+  "urgentListExpired": "Muddati o'tdi",
+  "urgentListEmptyTab": "Bu bo'limda so'rov yo'q",
+  "urgentLandingBadge": "24/7",
+  "urgentLandingBannerTitle": "Advokat istalgan vaqtda yordam beradi",
+  "urgentLandingBannerText": "Video, qo'ng'iroq yoki chat orqali bog'lanasiz.",
+  "urgentLandingNoServices": "Hozircha xizmatlar yo'q",
+  "urgentKindMetaChat": "yozma",
+  "urgentKindAudioNote": "Avval ovozli qo'ng'iroq boshlanadi. Kerak bo'lsa, kamerani suhbat paytida yoqasiz.",
+  "urgentServiceLeadExpress": "Bo'sh navbatchi advokatga darhol ulanasiz",
+  "urgentServiceLeadTraffic": "Yo'l-transport hodisasi bo'yicha advokat bilan gaplashasiz",
+  "urgentServiceLeadVideo": "Advokat sizga video uchrashuvda maslahat beradi",
+  "urgentServiceLeadChat": "Advokat bilan yozishib maslahat olasiz",
+  "urgentServiceLeadSingle": "Boshqa advokat ishingizga mustaqil baho beradi",
+  "urgentServiceLeadGroup": "Bir necha advokat ishingizni birga ko'rib chiqadi",
+  "urgentServiceTerms": "Xizmat shartlari",
+  "urgentServiceHow": "Qanday bog'lanadi",
+  "urgentServiceHowCall": "Qo'ng'iroq · video ham mumkin",
+  "urgentServiceHowVideo": "Navbat orqali · video uchrashuv",
+  "urgentServiceHowChat": "Yozma · xavfsiz chatda",
+  "urgentServiceHowChoice": "Navbat orqali · video yoki chat",
+  "urgentServiceHowGroup": "Uchrashuv vaqtini biz belgilaymiz",
+  "urgentServiceQueuedCall": "Hammasi band bo'lsa, so'rovingiz navbatga qo'yiladi va advokat o'zi qo'ng'iroq qiladi.",
+  "urgentServiceVideoMeeting": "Video uchrashuv {duration} davom etadi.",
+  "@urgentServiceVideoMeeting": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "urgentServiceChatHow": "Advokat bilan xavfsiz chatda yozishasiz. Uchrashuv shart emas.",
+  "urgentServiceChoiceHow": "Advokat bilan video yoki chat orqali bog'lanasiz. Video uchrashuv {duration} davom etadi.",
+  "@urgentServiceChoiceHow": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "urgentAreaHint": "Bir yoki bir nechta sohani tanlang. Advokat shunga qarab tanlanadi.",
+  "urgentAreaMiss": "Kamida bitta sohani tanlang",
+  "urgentAreaCriminal": "Jinoyat ishlari",
+  "urgentAreaCivil": "Fuqarolik ishlari",
+  "urgentAreaFamily": "Oila ishlari",
+  "urgentAreaLabor": "Mehnat nizolari",
+  "urgentAreaAdministrative": "Ma'muriy ishlar",
+  "urgentAreaEconomic": "Iqtisodiy ishlar",
+  "urgentAreaTax": "Soliq nizolari",
+  "urgentAreaRow": "Soha"
+}

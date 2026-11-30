@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bosh ekran vidjetlari, qorong'i tema: ilovadagi AppColors.menuGradient
+     (qorong'i sxema) bilan bir xil. -->
+<resources>
+    <color name="launch_widget_start">#224394</color>
+    <color name="launch_widget_end">#142757</color>
+</resources>

@@ -1,0 +1,28 @@
+{
+  "callBackgroundTitle": "Fon effektlari",
+  "callBackgroundBlurSection": "Xiralashtirish",
+  "callBackgroundImageSection": "Fon",
+  "callBackgroundNone": "Yo'q",
+  "callBackgroundBlurLight": "Yengil",
+  "callBackgroundBlurStrong": "Kuchli",
+  "callBackgroundStudio": "Studiya",
+  "callBackgroundOffice": "Ofis",
+  "callBackgroundBrand": "Ko'k",
+  "callBackgroundWarm": "Iliq",
+  "callBackgroundOff": "O'chiq",
+  "callBackgroundBlurLightName": "Yengil xiralashtirish",
+  "callBackgroundBlurStrongName": "Kuchli xiralashtirish",
+  "callBackgroundImageName": "Fon: {name}",
+  "@callBackgroundImageName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callBackgroundCameraOff": "Kamera yoqilganda fon qo'llanadi.",
+  "callBackgroundBackCamera": "Fon faqat old kamerada ishlaydi.",
+  "callBackgroundFailed": "Fonni qo'llab bo'lmadi. Qayta urinib ko'ring.",
+  "callBackgroundPrivate": "Fon telefoningizda almashtiriladi. Xonangiz suhbatdoshga ko'rinmaydi.",
+  "callBackgroundHint": "Xiralashtirish yoki fonni tanlang."
+}

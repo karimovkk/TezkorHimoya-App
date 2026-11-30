@@ -1,0 +1,7 @@
+{
+  "callRingMissed": "Missed call",
+  "callRingMissedFrom": "Missed call: {name}",
+  "callRingSupport": "Tezkor Himoya support",
+  "callRingMeetingMissed": "The meeting is still on. {name} invited you.",
+  "callRingMeetingMissedNoName": "The meeting is still on. You have not joined yet."
+}

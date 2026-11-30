@@ -1,0 +1,124 @@
+{
+  "callsTitle": "Qo'ng'iroq",
+  "callsSomeone": "Kimdir",
+  "callsIncomingAudio": "Kiruvchi qo'ng'iroq",
+  "callsIncomingVideo": "Kiruvchi video qo'ng'iroq",
+  "callsIncomingMeet": "Video uchrashuvga taklif",
+  "callsIncomingMeetAudio": "Audio uchrashuvga taklif",
+  "callsAccept": "Qabul qilish",
+  "callsDecline": "Rad etish",
+  "callsConnecting": "Ulanmoqda…",
+  "callsRinging": "Chaqirilmoqda…",
+  "callsWaitingOthers": "Boshqa ishtirokchilar kutilmoqda…",
+  "callsLive": "Ulandi",
+  "callsReconnecting": "Aloqa tiklanmoqda…",
+  "callsEnded": "Qo'ng'iroq tugadi",
+  "callsError": "Ulanish muammosi",
+  "callsMicMute": "Mikrofonni o'chirish",
+  "callsMicUnmute": "Mikrofonni yoqish",
+  "callsCamOn": "Kamerani yoqish",
+  "callsCamOff": "Kamerani o'chirish",
+  "callsCamUpgrade": "Videoni yoqish",
+  "callsSwitchCam": "Kamerani almashtirish",
+  "callsSpeakerOn": "Karnayni yoqish",
+  "callsSpeakerOff": "Karnayni o'chirish",
+  "callsEnd": "Tugatish",
+  "callsEndConfirm": "Qo'ng'iroqni tugatasizmi?",
+  "callsMicDenied": "Mikrofonga ruxsat berilmadi. Telefon sozlamalarida Tezkor Himoya uchun mikrofonni yoqing.",
+  "callsCamDenied": "Kameraga ruxsat berilmadi. Telefon sozlamalarida Tezkor Himoya uchun kamerani yoqing.",
+  "callsMicOff": "Mikrofon o'chiq",
+  "callsDeclinedBy": "{name} qo'ng'iroqni rad etdi",
+  "@callsDeclinedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callsEmptyEnding": "Suhbatdosh chiqib ketdi. Uchrashuv {s} soniyadan keyin tugaydi",
+  "@callsEmptyEnding": {
+    "placeholders": {
+      "s": {
+        "type": "int"
+      }
+    }
+  },
+  "callsYou": "Siz",
+  "callsModeAudio": "Audio",
+  "callsModeVideo": "Video",
+  "callsUpgradedToVideo": "Qo'ng'iroq video rejimga o'tdi.",
+  "callsCamOffState": "Kamera o'chiq",
+  "callsNoAnswer": "{name} qo'ng'iroqni rad etdi. Qo'ng'iroqni tugatib, keyinroq qayta urinib ko'ring yoki chat orqali yozing.",
+  "@callsNoAnswer": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callsPaused": "Uchrashuv to'xtatildi, vaqt hisoblanmayapti. Davom etganda mikrofon va kamera qayta yoqiladi.",
+  "callsResumed": "Uchrashuv davom etmoqda.",
+  "callsMutedByHost": "Sizni tashkilotchi ovozsiz qildi",
+  "callsLiveAudio": "Audio qo'ng'iroq",
+  "callsLiveVideo": "Video qo'ng'iroq",
+  "callsDropped": "Aloqa uzilib qoldi. Qo'ng'iroq hali davom etmoqda, qayta ulanishingiz mumkin.",
+  "callsBackToCall": "Qo'ng'iroqqa qaytish",
+  "callsBackToCallTime": "Qo'ng'iroqqa qaytish · {time}",
+  "@callsBackToCallTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "callsKindAudio": "Tezkor Himoya · audio qo'ng'iroq",
+  "callsKindVideo": "Tezkor Himoya · video qo'ng'iroq",
+  "callsMessage": "Xabar",
+  "callsNoCamera": "Kamerasiz",
+  "callsMute": "Ovozsiz",
+  "callsSpeaker": "Karnay",
+  "callsAudioOut": "Ovoz",
+  "callsChat": "Chat",
+  "callsMinimize": "Kichraytirish",
+  "callsEndedTime": "Qo'ng'iroq tugadi · {time}",
+  "@callsEndedTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "callsNoReply": "Javob bermadi",
+  "callsRejected": "Rad etildi",
+  "callsLost": "Aloqa uzildi",
+  "callsCantConnect": "Ulanib bo'lmadi",
+  "callsReconnect": "Qayta ulanish",
+  "callsReconnectingHint": "Qo'ng'iroq uzilmadi, kuting",
+  "callsRouteTitle": "Ovoz qayerdan chiqsin?",
+  "callsRouteHeadset": "Quloqchin",
+  "callsEndsCurrent": "hozirgisi tugaydi",
+  "callsJoined": "{name} qo'shildi",
+  "@callsJoined": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callsLeft": "{name} chiqdi",
+  "@callsLeft": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callsDroppedHint": "Qo'ng'iroq hali davom etmoqda, qayta ulanishingiz mumkin.",
+  "callsUnlock": "Qulfni ochish",
+  "callsReplyTitle": "Xabar bilan javob berish",
+  "callsReplyHint": "Qo'ng'iroq rad etiladi, xabar chatga boradi",
+  "callsReplyBusy": "Hozir gaplasha olmayman.",
+  "callsReplyLater": "Keyinroq o'zim qo'ng'iroq qilaman.",
+  "callsReplyWrite": "Chatga yozib qoldiring, iltimos.",
+  "callsReplyCustom": "Boshqa xabar…"
+}

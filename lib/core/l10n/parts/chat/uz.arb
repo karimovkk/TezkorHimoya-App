@@ -1,0 +1,379 @@
+{
+  "chatTitle": "Xabarlar",
+  "chatRoomTitle": "Maxfiy chat",
+  "chatSecured": "Tezkor Himoya himoyasida",
+  "chatConnecting": "Ulanmoqda…",
+  "chatReconnecting": "Qayta ulanmoqda…",
+  "chatParticipants": "{count} ishtirokchi",
+  "@chatParticipants": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatSearchHint": "Suhbat qidirish",
+  "chatFilterAll": "Hammasi",
+  "chatFilterUnread": "O‘qilmagan",
+  "chatListNoMatch": "Topilmadi. Boshqa nom yoki raqam bilan qidirib ko'ring.",
+  "chatUnreadEmpty": "O‘qilmagan xabar yo‘q. Hamma suhbatlar o‘qilgan.",
+  "chatNoMessages": "Hali xabar yo‘q",
+  "chatOpenToRead": "O'qish uchun suhbatni oching",
+  "chatHiddenMessage": "Yashirin xabar",
+  "chatYouPrefix": "Siz:",
+  "chatRoomFallback": "Chat #{n}",
+  "@chatRoomFallback": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "chatUnreadCount": "{n} ta o'qilmagan",
+  "@chatUnreadCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "chatToday": "Bugun",
+  "chatYesterday": "Kecha",
+  "chatVoiceNote": "Ovozli xabar",
+  "chatCallStarted": "Video qo‘ng‘iroq boshlandi",
+  "chatFileGeneric": "Fayl",
+  "chatImageGeneric": "Rasm",
+  "chatPlaceholder": "Xabar yozing…",
+  "chatCaptionHint": "Izoh qo‘shing (ixtiyoriy)…",
+  "chatSend": "Yuborish",
+  "chatSafetyNote": "Telefon raqam, Telegram yoki tashqi havolalar bloklanadi. Hammasini Tezkor Himoya ichida saqlang.",
+  "chatAttach": "Fayl biriktirish",
+  "chatAttachMedia": "Rasm yoki video",
+  "chatAttachDoc": "Hujjat yoki fayl",
+  "chatAttachSending": "Yuborilmoqda…",
+  "chatAttachLoading": "Yuklanmoqda…",
+  "chatAttachFailed": "Faylni yuborib bo'lmadi. Qayta urining.",
+  "chatAttachTooBig": "Fayl hajmi {mb} MB dan oshmasligi kerak.",
+  "@chatAttachTooBig": {
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "chatAttachType": "Bu turdagi faylni yuborib bo'lmaydi. PDF, Word, Excel, matn, rasm, audio, MP4/MOV video yoki ZIP yuboring.",
+  "chatAttachQuota": "Fayllar uchun joy tugadi: {quota} dan {used} band.",
+  "@chatAttachQuota": {
+    "placeholders": {
+      "quota": {
+        "type": "String"
+      },
+      "used": {
+        "type": "String"
+      }
+    }
+  },
+  "chatAttachBroken": "Fayl shikastlangan, uni yuborib bo'lmaydi.",
+  "chatAttachDownload": "Yuklab olish",
+  "chatTrayTitle": "{n} ta fayl tayyor",
+  "@chatTrayTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "chatTrayClear": "Tozalash",
+  "chatImageOpen": "Rasmni ochish",
+  "chatReply": "Javob berish",
+  "chatReplyingTo": "{name} ga javob",
+  "@chatReplyingTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatReplyCancel": "Javobni bekor qilish",
+  "chatCopy": "Nusxa olish",
+  "chatCopied": "Matndan nusxa olindi",
+  "chatRetrySend": "Qayta yuborish",
+  "chatDiscard": "Olib tashlash",
+  "chatSendFailed": "Yuborilmadi",
+  "chatBlocked": "Bu xabar bloklandi.",
+  "chatHiddenContent": "Xabar matni yashirin",
+  "chatHiddenQuote": "Yashirilgan xabar",
+  "chatUnknownSender": "Ishtirokchi",
+  "chatNoticeSystem": "Tizim xabari",
+  "chatNoticeResult": "Natija",
+  "chatFinished": "Chat yakunlandi. Yangi xabar yuborib bo'lmaydi",
+  "chatReadOnly": "Bu chat yopilgan. Tarixni o'qish mumkin, lekin yangi xabar, fayl va qo'ng'iroq yo'q",
+  "chatPrivateRoom": "Bu chat sizga ochiq emas",
+  "chatWsSessionExpired": "Sessiya muddati tugadi va xabar yuborilmadi. Qaytadan kiring.",
+  "chatWsForbidden": "Bu chatga xabar yuborishga ruxsatingiz yo'q.",
+  "chatWsSendFailed": "Xabar yuborilmadi. Qayta urining.",
+  "chatAudioCall": "Audio qo‘ng‘iroq",
+  "chatVideoCall": "Video qo‘ng‘iroq",
+  "chatCallFailed": "Qo‘ng‘iroqni boshlab bo‘lmadi. Qayta urining.",
+  "chatIncomingCall": "Kiruvchi qo‘ng‘iroq",
+  "chatCallJoin": "Qo‘shilish",
+  "chatCallDismiss": "Rad etish",
+  "chatCallLineStarted": "Qo‘ng‘iroq boshlandi",
+  "chatCallLineEnded": "Qo‘ng‘iroq yakunlandi",
+  "chatCallOver": "Qo‘ng‘iroq allaqachon yakunlangan",
+  "chatCallMissed": "Javobsiz qo‘ng‘iroq",
+  "chatCallBack": "Qayta qo‘ng‘iroq",
+  "chatCallAccept": "Qabul qilish",
+  "chatCallNoAnswer": "Javob berilmadi",
+  "chatCallMinutes": "{n} daqiqa",
+  "@chatCallMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "chatCallSeconds": "{n} soniya",
+  "@chatCallSeconds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "chatCancellationDiscussion": "Bekor qilish muhokamasi",
+  "chatNotAvailable": "Xabarlar profilingiz tasdiqlangandan keyin ochiladi.",
+  "chatRoleClient": "Mijoz",
+  "chatRoleSeller": "Mutaxassis",
+  "chatRoleAdvokat": "Advokat",
+  "chatRoleYurist": "Yurist",
+  "chatRoleDuty": "Navbatchi advokat",
+  "chatRoleOperator": "Operator",
+  "chatStatusClosed": "Yopilgan",
+  "chatKindUrgent": "Tezkor advokat",
+  "chatKindOrder": "Buyurtmalar",
+  "chatKindCase": "Ishlar",
+  "chatKindOther": "Boshqa",
+  "chatWorkId": "Ish raqami",
+  "chatServiceTrafficAccidentConsultation": "YTH bo‘yicha konsultatsiya",
+  "chatServiceExpressVideoConsultation": "Shoshilinch videokonsultatsiya",
+  "chatServiceVideoConsultation": "Advokat bilan videokonsultatsiya",
+  "chatServiceChatConsultation": "Chat orqali konsultatsiya",
+  "chatServiceSecondOpinionSingle": "Ikkinchi fikr — yakka advokat",
+  "chatServiceSecondOpinionGroup": "Ikkinchi fikr — advokatlar guruhi",
+  "chatServiceUrgentConsultation": "Shoshilinch konsultatsiya",
+  "chatUrgentStatusOpenPool": "Bo'sh navbatda",
+  "chatUrgentStatusClaimed": "Olingan",
+  "chatUrgentStatusScheduled": "Rejalashtirilgan",
+  "chatUrgentStatusInProgress": "Jarayonda",
+  "chatUrgentStatusMeetingActive": "Uchrashuv ketyapti",
+  "chatUrgentStatusCompleted": "Yakunlangan",
+  "chatUrgentStatusCancelled": "Bekor qilindi",
+  "chatUrgentStatusExpired": "Muddati o'tdi",
+  "chatComplete": "Chatni yakunlash",
+  "chatCompleteConfirm": "Chatni yakunlaysizmi? Yakunlangach, bu chatga yangi xabar yuborib bo‘lmaydi.",
+  "chatCompleteSummary": "Xulosa",
+  "chatCompleteSummaryHint": "Guruh chat konsultatsiyasi yakunlandi.",
+  "chatCompleteSubmit": "Yakunlash",
+  "chatCompletedOk": "Chat yakunlandi",
+  "chatCompleteFailed": "Chatni yakunlab bo‘lmadi",
+  "chatRateWork": "Ishni baholang",
+  "chatRateLead": "Yakunlangandan keyin 15 daqiqa ichida baho qoldirishingiz mumkin.",
+  "chatListEmptyTitle": "Hozircha suhbat yo'q",
+  "chatListEmptyText": "Xizmat buyurtma qilib yoki mutaxassis tanlab boshlang.",
+  "chatEmptyTitle": "Suhbatni boshlang",
+  "chatEmptyText": "Bu maxfiy va himoyalangan suhbatingiz boshlanishi.",
+  "chatFindSpecialist": "Mutaxassis topish",
+  "chatScrollDown": "So'nggi xabarlar",
+  "chatCallEndCurrentTitle": "Hozirgi qo'ng'iroq tugaydi",
+  "chatCallEndCurrentText": "Bir vaqtda bitta qo'ng'iroq bo'ladi. Yangisini boshlasangiz, davom etayotgan suhbat tugatiladi.",
+  "chatCallEndCurrentConfirm": "Tugatib, qo'ng'iroq qilish",
+  "chatMessageTitle": "Xabar",
+  "chatCompleteSummaryHelp": "Ixtiyoriy. Xulosa mijozga natija bo'lib qoladi.",
+  "chatCompleteBusy": "Yakunlanmoqda…",
+  "chatMenuPin": "Qadash",
+  "chatMenuUnpin": "Qadashni olish",
+  "chatMenuMute": "Ovozsiz qilish",
+  "chatMenuUnmute": "Ovozni yoqish",
+  "chatMenuRead": "O'qilgan deb belgilash",
+  "chatMenuArchive": "Arxivga",
+  "chatMenuUnarchive": "Arxivdan chiqarish",
+  "chatMenuDelete": "Chatni o'chirish",
+  "chatMenuSelect": "Tanlash",
+  "chatSwipeMute": "Ovozsiz",
+  "chatSwipeUnmute": "Ovozli",
+  "chatSwipeDelete": "O'chirish",
+  "chatSwipeArchive": "Arxiv",
+  "chatSwipeUnarchive": "Chiqarish",
+  "chatSwipeRead": "O'qilgan",
+  "chatSwipePin": "Qadash",
+  "chatSwipeUnpin": "Olish",
+  "chatMuteTitle": "Ovozsiz qilish",
+  "chatMuteLead": "Bu chatdan xabar kelsa, umumiy son ko'paymaydi. Chat ro'yxatda qoladi.",
+  "chatMuteHour": "1 soatga",
+  "chatMute8h": "8 soatga",
+  "chatMuteDay": "1 kunga",
+  "chatMuteForever": "Doim",
+  "chatMuted": "Chat ovozsiz qilindi",
+  "chatUnmuted": "Chat ovozi yoqildi",
+  "chatPinFull": "Ko'pi bilan 5 ta chatni qadash mumkin",
+  "chatArchived": "Chat arxivga o'tdi",
+  "chatUnarchived": "Chat arxivdan chiqdi",
+  "chatUndo": "Qaytarish",
+  "chatArchiveTitle": "Arxiv",
+  "chatArchiveEmpty": "Arxiv bo'sh. Chatni chapga surib yoki bosib turib arxivga o'tkazing.",
+  "chatArchiveCount": "{count} ta chat",
+  "@chatArchiveCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatSelectedCount": "{count} ta tanlandi",
+  "@chatSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatSelectDone": "Tayyor",
+  "chatMarkedRead": "O'qilgan deb belgilandi",
+  "chatMenuDeleteForMe": "Faqat o'zimda o'chirish",
+  "chatDeleteMineTitle": "Xabarni o'chirasizmi?",
+  "chatDeleteMineLead": "Xabar faqat shu telefonda yashiriladi. Suhbatdosh uni ko'rishda davom etadi.",
+  "chatMessageDeleted": "Xabar o'chirildi",
+  "chatVoiceSlideCancel": "Bekor qilish uchun suring",
+  "chatVoiceHoldHint": "Ovozli xabar uchun tugmani bosib turing",
+  "chatMenuForward": "Boshqa chatga yuborish",
+  "chatMenuPinMessage": "Xabarni qadash",
+  "chatMenuUnpinMessage": "Qadashni olish",
+  "chatPinnedMessage": "Qadalgan xabar",
+  "chatForwardTitle": "Qaysi chatga yuborasiz?",
+  "chatForwarded": "Xabar yuborildi",
+  "chatForwardOpen": "Ochish",
+  "chatForwardNone": "Faqat matnli xabarlarni yuborish mumkin",
+  "chatForwardNoRooms": "Yuborish uchun boshqa ochiq chat yo'q",
+  "chatSelectedMessages": "{count} ta xabar",
+  "@chatSelectedMessages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDeleteMineTitleMany": "{count} ta xabarni o'chirasizmi?",
+  "@chatDeleteMineTitleMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatEdited": "tahrirlangan",
+  "chatMessageDeletedPlaceholder": "Xabar o'chirildi",
+  "chatMenuEdit": "Tahrirlash",
+  "chatMenuDelete2": "O'chirish",
+  "chatDeleteForEveryone": "Hamma uchun o'chirish",
+  "chatDeleteForMe": "Faqat o'zimda o'chirish",
+  "chatDeleteChooseLead": "«Hamma uchun» — suhbatdosh ham ko'rmaydi. «Faqat o'zimda» — sizning qurilmalaringizda yashiriladi.",
+  "chatEditing": "Tahrirlash",
+  "chatEditSaved": "Xabar tahrirlandi",
+  "chatEditFailed": "Tahrirlab bo'lmadi",
+  "chatDeleteFailed": "O'chirib bo'lmadi",
+  "chatTyping": "yozmoqda…",
+  "chatTypingNamed": "{name} yozmoqda…",
+  "@chatTypingNamed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "chatPresenceOnline": "onlayn",
+  "chatPresenceSeenAt": "oxirgi marta {time}",
+  "@chatPresenceSeenAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "chatPresenceSeenYesterday": "oxirgi marta kecha {time}",
+  "@chatPresenceSeenYesterday": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "chatPresenceRecently": "yaqinda bo'lgan",
+  "chatPresenceThisWeek": "shu hafta bo'lgan",
+  "chatPresenceLongAgo": "ancha oldin bo'lgan",
+  "chatAiSuggest": "TH AI javob variantlari",
+  "chatAiSuggestLoading": "TH AI javob variantlarini tayyorlamoqda…",
+  "chatAiSuggestHint": "Variantni tanlang — u yozish maydoniga tushadi, tahrirlab yuborasiz.",
+  "chatAiSuggestClose": "Yopish",
+  "chatAttachRecents": "So'nggilar",
+  "chatAttachGallery": "Galereya",
+  "chatAttachFile": "Fayl",
+  "chatAttachScanShort": "Skaner",
+  "chatAttachAskDoc": "Hujjat so'rash",
+  "chatAttachSendN": "Yuborish · {n}",
+  "@chatAttachSendN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "chatAttachNoAccessTitle": "Galereyaga ruxsat berilmagan",
+  "chatAttachNoAccessText": "Rasm yuborish uchun Sozlamalarda galereyaga ruxsat bering.",
+  "chatAttachOpenGallery": "Galereyani ochish",
+  "chatAttachMorePhotos": "Boshqa rasmlarni tanlash",
+  "chatAttachEmpty": "Galereyada rasm yo'q",
+  "chatAttachLimit": "Bir yuborishda ko'pi bilan {n} ta",
+  "@chatAttachLimit": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "chatAttachSelected": "Tanlangan",
+  "chatProfileOpen": "Suhbatdosh haqida",
+  "chatProfileCall": "Qo'ng'iroq",
+  "chatProfileVideo": "Video",
+  "chatProfileMore": "Yana",
+  "chatProfileRole": "Kim",
+  "chatProfileOrder": "Buyurtma",
+  "chatProfileRequest": "So'rov",
+  "chatProfileSecurity": "Xavfsizlik",
+  "chatProfileSecuredNote": "Telefon raqam va havolalar chatda yuborilmaydi",
+  "chatProfileFinished": "Chat yakunlangan",
+  "chatProfileLawyerPage": "Profilni ko'rish",
+  "chatProfileClientCard": "Mijoz kartasi",
+  "chatProfileMembers": "Ishtirokchilar",
+  "chatProfileYouTag": "siz",
+  "chatSharedMedia": "Media",
+  "chatSharedFiles": "Fayllar",
+  "chatSharedVoice": "Ovozli",
+  "chatSharedEmpty": "Bu chatda hali rasm, fayl yoki ovozli xabar yo'q",
+  "chatSearchInChat": "Chatdan qidirish",
+  "chatSearchCount": "{index} / {count}",
+  "@chatSearchCount": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatSearchNone": "Topilmadi",
+  "chatSearchOlder": "Eskiroq",
+  "chatSearchNewer": "Yangiroq",
+  "chatProfileCase": "ISH"
+}

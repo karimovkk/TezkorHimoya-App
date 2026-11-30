@@ -1,0 +1,200 @@
+{
+  "sellerProfileV3PublicView": "Mijozlar sizni qanday ko'radi",
+  "sellerProfileV3VerifyProgress": "{total} ta qadamdan {done} tasi bajarildi",
+  "@sellerProfileV3VerifyProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProfileV3VerifyRequestText": "Tezkor Himoya profilingizni tekshiradi va tasdiq belgisini beradi",
+  "sellerProfileV3VerifyAskTitle": "Tasdiqlash so'raysizmi?",
+  "sellerProfileV3VerifyAskConfirm": "So'rov yuborish",
+  "sellerProfileV3ScheduleOff": "Ish kunlari belgilanmagan",
+  "sellerProfileV3EditMain": "Asosiy",
+  "sellerProfileV3FieldName": "Ism va familiya",
+  "sellerProfileV3FieldEducation": "Ma'lumoti",
+  "sellerProfileV3NameRequired": "Ism va familiyani kiriting",
+  "sellerProfileV3AdvocacyFromLicense": "Guvohnoma bo'yicha hisoblanadi",
+  "sellerProfileV3StructureKind": "Tuzilma turi",
+  "sellerProfileV3EditBio": "O'zim haqimda",
+  "sellerProfileV3BioNoContacts": "Telefon raqam, havola va manzil yozilmaydi.",
+  "sellerProfileV3EditCases": "Ishlar soni",
+  "sellerProfileV3CasesTotal": "Jami ishlar",
+  "sellerProfileV3CasesWon": "To'liq yutilgan",
+  "sellerProfileV3CasesPartial": "Qisman yutilgan",
+  "sellerProfileV3CasesHint": "Mijozlar profilingizda ko'radi.",
+  "sellerProfileV3AreasAdd": "Qo'shish",
+  "sellerProfileV3AreasEmpty": "Yo'nalish tanlanmagan. Mijozlar mutaxassisni yo'nalish bo'yicha qidiradi.",
+  "sellerProfileV3AreasAll": "Hammasini tanlash",
+  "sellerProfileV3RegionField": "Viloyat",
+  "sellerProfileV3AccountSaveFailed": "Kasbiy ma'lumotlar saqlandi, ism, email yoki rasm esa saqlanmadi. Qayta urinib ko'ring.",
+  "sellerProfileV3AvailDefault": "Hozircha standart jadval. O'zgartirib saqlasangiz, mijozlarga va javob muddatlariga shu jadval qo'llanadi.",
+  "sellerProfileV3DeadlinesHint": "Muddatlar faqat ish vaqtingizda hisoblanadi.",
+  "sellerProfileV3TimeStart": "Ish boshlanishi",
+  "sellerProfileV3TimeEnd": "Ish tugashi",
+  "sellerProfileV3TimeOrder": "Tugash vaqti boshlanishdan keyin bo'lsin",
+  "sellerProfileV3DlManualText": "Mijoz sizni o'zi tanlagan buyurtma",
+  "sellerProfileV3DlSosText": "Shoshilinch yordam so'rovi",
+  "sellerProfileV3DeadlineCustom": "Boshqa qiymat, daqiqa",
+  "sellerProfileV3LicApprovedText": "Advokatlik stajingiz profilingizda ko'rinadi",
+  "sellerProfileV3ReviewPendingText": "Natija chiqqach xabar beramiz",
+  "sellerProfileV3LicChangesText": "Izohni o'qing va guvohnomani qayta yuboring",
+  "sellerProfileV3LicRejectedText": "Sababni o'qing va yangi guvohnoma yuboring",
+  "sellerProfileV3LicNotSubmittedText": "Guvohnomani yuklang. Tasdiqlangach, tajribangiz profilingizda ko'rinadi",
+  "sellerProfileV3OperatorNote": "Operator izohi",
+  "sellerProfileV3YearsMonths": "{years} yil {months} oy",
+  "@sellerProfileV3YearsMonths": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      },
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProfileV3Years": "{years} yil",
+  "@sellerProfileV3Years": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProfileV3Months": "{months} oy",
+  "@sellerProfileV3Months": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProfileV3PeriodsN": "{n} ta davr",
+  "@sellerProfileV3PeriodsN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProfileV3PickDate": "Sanani tanlang",
+  "sellerProfileV3FilterReturned": "Qaytarilgan",
+  "sellerProfileV3AchApprovedText": "Profilingizda ko'rinadi",
+  "sellerProfileV3ReviewSteps": "Tekshiruv bosqichlari",
+  "sellerProfileV3ChangesText": "Izohni o'qing, tuzatib qayta yuboring",
+  "sellerProfileV3RejectedText": "Bu yozuv qabul qilinmadi",
+  "sellerProfileV3ExpCancelTitle": "Tekshiruvni bekor qilasizmi?",
+  "sellerProfileV3ExpCancelText": "Yuborilgan tahrir o'chadi. Avvalgi tasdiqlangan ma'lumot o'zgarmaydi.",
+  "sellerProfileV3VerifyLead": "{total} ta qadamdan {done} tasi bajarildi. Tasdiqlangach, mijozlar sizga buyurtma bera oladi.",
+  "@sellerProfileV3VerifyLead": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProfileV3VerifyDoneLead": "Hamma qadamlar bajarildi. Arizani tekshiruvga yuboring. Tezkor Himoya uni 24 soat ichida ko'rib chiqadi.",
+  "sellerProfileV3VerifySentTitle": "Tekshiruvga yuborildi",
+  "sellerProfileV3VerifySentText": "24 soat ichida ko'rib chiqamiz va xabar beramiz",
+  "sellerProfileV3StepIdentity": "Shaxsni tasdiqlash",
+  "sellerProfileV3PublicLead": "Mijozlar profilingizni shunday ko'radi",
+  "sellerProfileV3PublicHiddenTitle": "Profilingiz hali mijozlarga ko'rinmaydi",
+  "sellerProfileV3PublicHiddenText": "Tasdiqdan o'tgach u mutaxassislar ro'yxatida chiqadi. Pastda qanday ko'rinishini ko'rasiz.",
+  "sellerProfileV3Minutes": "{n} daqiqa",
+  "@sellerProfileV3Minutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProfileV3EditPersonal": "Shaxsiy ma'lumotlar",
+  "sellerProfileV3FieldLastName": "Familiya",
+  "sellerProfileV3FieldFirstName": "Ism",
+  "sellerProfileV3FieldMiddleName": "Otasining ismi",
+  "sellerProfileV3OptionalHint": "Ixtiyoriy",
+  "sellerProfileV3LastNameRequired": "Familiyani kiriting",
+  "sellerProfileV3FirstNameRequired": "Ismni kiriting",
+  "sellerProfileV3NameShown": "Profilda: {name}",
+  "@sellerProfileV3NameShown": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProfileV3EmailHint": "ism@mail.uz",
+  "sellerProfileV3EmailNote": "Email mijozlarga ko'rinmaydi.",
+  "sellerProfileV3Completeness": "Profil {percent} to'ldirilgan",
+  "@sellerProfileV3Completeness": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProfileV3CompletenessDone": "Profil to'liq to'ldirilgan",
+  "sellerProfileV3CompletenessDoneText": "Mijozlar sizni to'liq ma'lumot bilan ko'radi.",
+  "sellerProfileV3CompletenessMissing": "To'ldirilmagan",
+  "sellerProfileV3CompletenessGo": "{item}: to'ldirish",
+  "@sellerProfileV3CompletenessGo": {
+    "placeholders": {
+      "item": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProfileV3ItemPhoto": "Rasm",
+  "sellerProfileV3ItemEmail": "Email",
+  "sellerProfileV3ItemRegion": "Viloyat",
+  "sellerProfileV3ItemLanguages": "Tillar",
+  "sellerProfileV3ItemLicense": "Guvohnoma",
+  "sellerProfileV3ItemAreas": "Yo'nalishlar",
+  "sellerProfileV3ItemBio": "O'zim haqimda",
+  "sellerProfileV3Preview": "Ko'rish",
+  "sellerProfileV3PreviewDraftTitle": "Saqlanmagan o'zgarishlar bilan",
+  "sellerProfileV3PreviewDraftText": "Saqlaganingizdan keyin mijozlar profilingizni shunday ko'radi.",
+  "sellerProfileV3PreviewBack": "Tahrirga qaytish",
+  "sellerProfileV3StatNew": "Yangi",
+  "sellerProfileV3StatReviews": "Sharhlar",
+  "sellerProfileV3StatExperience": "Ish tajribasi",
+  "sellerProfileV3StatYears": "{n} yil",
+  "@sellerProfileV3StatYears": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProfileV3ShowcaseTitle": "Mijozlar sizni shunday ko'radi",
+  "sellerProfileV3ShowcaseView": "Ko'rish",
+  "sellerProfileV3VerifiedAdvocate": "Tezkor Himoya tasdiqlagan advokat",
+  "sellerProfileV3VerifiedLawyer": "Tezkor Himoya tasdiqlagan yurist",
+  "sellerProfileV3StatAchievements": "Tasdiqlangan yutuqlar",
+  "sellerProfileV3BioLabel": "Mijozlar uchun qisqacha",
+  "sellerProfileV3ShowcaseOrders": "{count} ta buyurtma bajarilgan",
+  "@sellerProfileV3ShowcaseOrders": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProfileV3ShowcaseNoOrders": "Hali bajarilgan buyurtma yo'q",
+  "sellerProfileV3ShowcaseAchievements": "{count} ta yutuq tasdiqlangan",
+  "@sellerProfileV3ShowcaseAchievements": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

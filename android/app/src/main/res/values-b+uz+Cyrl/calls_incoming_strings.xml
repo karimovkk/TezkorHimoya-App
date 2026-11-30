@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- O'zbekcha (kirill): values-uz/calls_incoming_strings.xml ning UzTranslit.latToCyr nusxasi.
+     values-uz o'zgarsa — shu fayl ham. Qurilma tili o'zbek (kirill) bo'lsa values-uz
+     mos kelmaydi (Android uni lotin deb hisoblaydi). -->
+<resources>
+    <string name="call_incoming_channel">Кирувчи қўнғироқлар</string>
+    <string name="call_incoming_channel_description">Илова фонда бўлганда кирувчи қўнғироқ жиринглайди ва экранда кўринади.</string>
+    <string name="call_incoming_audio">Кирувчи аудио қўнғироқ</string>
+    <string name="call_incoming_video">Кирувчи видео қўнғироқ</string>
+    <string name="call_incoming_meeting">Учрашувга таклиф</string>
+    <string name="call_incoming_support">Ёрдам хизматидан қўнғироқ</string>
+    <string name="call_incoming_answer">Қабул қилиш</string>
+    <string name="call_incoming_decline">Рад этиш</string>
+    <string name="call_incoming_public">Кирувчи қўнғироқ</string>
+</resources>

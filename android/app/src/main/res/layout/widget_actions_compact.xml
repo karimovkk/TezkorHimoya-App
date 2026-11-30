@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Tezkor amallar" vidjeti, past variant (launcher uni 125 dp dan past
+     berganda): belgilar va oraliqlar kichikroq. Asosiysi — widget_actions.xml. -->
+<!-- RemoteViews: vidjetni launcher AppCompat'siz chizadi — belgi rangi faqat android:tint
+     bilan (lint taklif qiladigan app:tint bu yerda ishlamaydi). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    style="@style/LaunchWidget.Root"
+    tools:ignore="UseAppTint">
+
+    <LinearLayout style="@style/LaunchWidget.Header">
+
+        <ImageView style="@style/LaunchWidget.Logo" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:importantForAccessibility="no"
+            android:maxLines="1"
+            android:text="@string/launch_brand"
+            android:textColor="@color/launch_on_brand"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <TextView style="@style/LaunchWidget.Badge" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="6dp"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <!-- AI'ga savol -->
+        <LinearLayout
+            android:id="@+id/widget_ai"
+            style="@style/LaunchWidget.Tile.Compact">
+
+            <ImageView
+                style="@style/LaunchWidget.TileGlyph.Compact"
+                android:src="@drawable/glyph_ai" />
+
+            <TextView
+                style="@style/LaunchWidget.TileLabel.Compact"
+                android:text="@string/widget_ai" />
+        </LinearLayout>
+
+        <!-- Shoshilinch yordam (ajratilgan) -->
+        <LinearLayout
+            android:id="@+id/widget_sos"
+            style="@style/LaunchWidget.Tile.Compact.Strong"
+            android:layout_marginStart="6dp">
+
+            <ImageView
+                style="@style/LaunchWidget.TileGlyph.Compact"
+                android:src="@drawable/glyph_sos"
+                android:tint="@color/launch_brand" />
+
+            <TextView
+                style="@style/LaunchWidget.TileLabel.Compact"
+                android:text="@string/widget_sos_title"
+                android:textColor="@color/launch_brand" />
+        </LinearLayout>
+
+        <!-- Tezkor advokat -->
+        <LinearLayout
+            android:id="@+id/widget_urgent"
+            style="@style/LaunchWidget.Tile.Compact"
+            android:layout_marginStart="6dp">
+
+            <ImageView
+                style="@style/LaunchWidget.TileGlyph.Compact"
+                android:src="@drawable/glyph_urgent" />
+
+            <TextView
+                style="@style/LaunchWidget.TileLabel.Compact"
+                android:text="@string/widget_urgent" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

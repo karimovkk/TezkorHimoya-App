@@ -1,0 +1,139 @@
+{
+  "documentsTitle": "Huquqiy hujjatlar",
+  "documentsMyDocuments": "Yuridik hujjatlarim",
+  "documentsSearchHint": "Hujjat qidirish: ariza, shartnoma…",
+  "documentsAllLanguages": "Barcha tillar",
+  "documentsTemplatesCount": "{n} ta shablon",
+  "@documentsTemplatesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsCatCivil": "Fuqarolik",
+  "documentsCatEconomic": "Iqtisodiy",
+  "documentsCatAdministrative": "Ma'muriy",
+  "documentsCatCriminal": "Jinoyat",
+  "documentsLangUzCyrl": "O'zbekcha (kirill)",
+  "documentsLangUzLatn": "O'zbekcha (lotin)",
+  "documentsLangRu": "Ruscha",
+  "documentsLangEn": "Inglizcha",
+  "documentsNoMatch": "«{q}» bo'yicha hech narsa topilmadi",
+  "@documentsNoMatch": {
+    "placeholders": {
+      "q": {
+        "type": "String"
+      }
+    }
+  },
+  "documentsNoMatchText": "Boshqa so'z bilan qidirib ko'ring yoki yo'nalishni o'zgartiring.",
+  "documentsEmptyCategory": "Bu yo'nalishda hozircha shablon yo'q",
+  "documentsEmptyCategoryText": "Boshqa yo'nalishni tanlang yoki butun katalogdan qidiring.",
+  "documentsClearSearch": "Qidiruvni tozalash",
+  "documentsLoadMoreFailed": "Yuklab bo'lmadi. Qayta urinib ko'ring",
+  "documentsTemplateMissing": "Shablon topilmadi",
+  "documentsTemplateMissingText": "Bu hujjat olib tashlangan yoki hozir mavjud emas. Katalogdan boshqasini tanlang.",
+  "documentsPreviewError": "Namunani ko'rsatib bo'lmadi",
+  "documentsTabManual": "O'zim to'ldirganlar",
+  "documentsTabAi": "AI bilan",
+  "documentsTabLawyer": "Advokat bilan",
+  "documentsEmpty": "Hozircha hujjat yo'q",
+  "documentsEmptyText": "So'rovlaringiz va tayyor hujjatlaringiz shu yerda ko'rinadi.",
+  "documentsBrowse": "Shablonlarni ko'rish",
+  "documentsChatOpen": "Advokat bilan chat",
+  "documentsChatNotYet": "Advokat ishni olgach, shu yerda u bilan yozishasiz.",
+  "documentsChatLoadError": "Chatni ochib bo'lmadi. Qayta urining.",
+  "documentsMeetingActive": "Uchrashuv faol",
+  "documentsStepReady": "Tayyor",
+  "documentsReadyToast": "Hujjatingiz tayyor. Yuklab olishingiz mumkin.",
+  "documentsStatusQuestionnaire": "Ma'lumotlar to'ldirilmoqda",
+  "documentsStatusReadyToGenerate": "Hujjat yaratishga tayyor",
+  "documentsStatusLawyerReviewRequested": "Advokat tekshiruviga yuborildi",
+  "documentsStatusOpenPool": "Advokat kutilmoqda",
+  "documentsStatusClaimed": "Advokat ish boshladi",
+  "documentsStatusLawyerReview": "Advokat ko'rib chiqmoqda",
+  "documentsStatusPendingReview": "Tekshiruv kutilmoqda",
+  "documentsStatusInReview": "Tayyorlanmoqda",
+  "documentsStatusReview": "Ko'rib chiqilmoqda",
+  "documentsStatusFileReady": "Hujjat tayyor",
+  "documentsStatusRated": "Baholangan",
+  "documentsStatusClosed": "Yopilgan",
+  "documentsStatusRejected": "Rad etilgan",
+  "documentsStatusCancelled": "Bekor qilingan",
+  "documentsNoAccess": "Bu so'rovga kirish huquqingiz yo'q.",
+  "documentsNotFound": "So'rov topilmadi.",
+  "documentsCheckStatus": "Holatni tekshirish",
+  "documentsGeneratingTitle": "Hujjat tayyorlanmoqda",
+  "documentsGeneratingSub": "Hujjat tayyor bo'lishi bilan shu yerda ochiladi. Bu sahifani yopishingiz mumkin.",
+  "documentsLawyerReviewSub": "Navbatchi advokatlar so'rovingizni ko'rib chiqmoqda. Kimdir ishni olishi bilan xabar beramiz.",
+  "documentsLawyerReviewStatus": "Navbatchi advokat kutilyapti",
+  "documentsClaimedTitle": "Advokat ishni oldi",
+  "documentsClaimedSub": "Advokat hujjatingizni tayyorlamoqda. Kerak bo'lsa, u siz bilan bog'lanadi. Hujjat tayyor bo'lishi bilan shu yerda ochiladi.",
+  "documentsStillPending": "Hujjat hali tayyor emas. Birozdan so'ng qayta tekshiring.",
+  "documentsStatusFailed": "Holatni tekshirib bo'lmadi",
+  "documentsClosedTitle": "So'rov yopilgan",
+  "documentsClosedText": "Bu so'rov yopilgan yoki bekor qilingan.",
+  "documentsReady": "Hujjatingiz tayyor",
+  "documentsFileGeneric": "Tayyor hujjat",
+  "documentsKeptInCabinet": "Hujjat kabinetingizda saqlanadi.",
+  "documentsFileError": "Faylni olib bo'lmadi. Qayta urining.",
+  "documentsMeetingStarted": "Advokat uchrashuv boshladi. Qo'ng'iroqni qabul qiling.",
+  "documentsMyDocumentsSub": "So'rovlaringiz holati va tayyor fayllar",
+  "documentsCatalogLanguage": "Hujjat tili",
+  "documentsCatalogSearchShort": "Hujjat qidirish",
+  "documentsFlowCase": "ISH",
+  "documentsFlowLawyer": "Advokat",
+  "documentsFlowAssigning": "Tayinlanmoqda",
+  "documentsFlowStepAnswers": "Javoblar",
+  "documentsFlowStepRequest": "So'rov",
+  "documentsFlowStepWork": "Jarayonda",
+  "documentsFlowStepN": "{n}/4-bosqich",
+  "@documentsFlowStepN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsFlowGeneratingShort": "Tayyor bo'lishi bilan shu yerda ochiladi",
+  "documentsFlowLawyerWaitShort": "Ishni birinchi bo'sh advokat oladi",
+  "documentsFlowClaimedShort": "Advokat hujjatingizni tayyorlamoqda",
+  "documentsFlowEmptyMode": "Bu turdagi hujjat hozircha yo'q",
+  "documentsFlowEmptyModeText": "Boshqa turni tanlang.",
+  "documentsFlowFilterLabel": "Tayyorlash usuli",
+  "documentsFlowReadyAt": "Tayyor · {date}",
+  "@documentsFlowReadyAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "documentsRequestTitle": "Hujjat",
+  "documentsRequestCreatedAt": "Yaratildi: {date}",
+  "@documentsRequestCreatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "documentsDoneView": "Hujjatni ko'rish",
+  "documentsCategoriesTitle": "Yo'nalishlar",
+  "documentsShare": "Ulashish",
+  "documentsShareFailed": "Ulashish oynasini ochib bo'lmadi.",
+  "documentsViewerOpen": "Hujjatni ko'rish",
+  "documentsViewerCaption": "To'liq namuna · {pages}",
+  "@documentsViewerCaption": {
+    "placeholders": {
+      "pages": {
+        "type": "String"
+      }
+    }
+  },
+  "documentsViewerCaptionShort": "To'liq namuna",
+  "documentsViewerSample": "Namuna",
+  "documentsFlowStepAccept": "Qabul",
+  "documentsFeatureOff": "Bu imkoniyat hisobingizda hozircha yoqilmagan."
+}

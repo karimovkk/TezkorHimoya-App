@@ -1,0 +1,21 @@
+{
+  "callRingMissed": "Javobsiz qo'ng'iroq",
+  "callRingMissedFrom": "Javobsiz qo'ng'iroq: {name}",
+  "@callRingMissedFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRingSupport": "Tezkor Himoya yordam xizmati",
+  "callRingMeetingMissed": "Uchrashuv davom etmoqda. Sizni {name} taklif qildi.",
+  "@callRingMeetingMissed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRingMeetingMissedNoName": "Uchrashuv davom etmoqda. Siz hali qo'shilmagansiz."
+}

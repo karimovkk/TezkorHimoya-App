@@ -1,0 +1,42 @@
+{
+  "orderLiveHeadline": "Buyurtma",
+  "orderLiveStepRequest": "So'rov",
+  "orderLiveStepAccepted": "Qabul",
+  "orderLiveStepWork": "Jarayonda",
+  "orderLiveStepResult": "Natija",
+  "orderLiveLeft": "qoldi",
+  "orderLiveAwaiting": "Mutaxassis javobi kutilmoqda",
+  "orderLiveReassigning": "Boshqa mutaxassis tanlanmoqda",
+  "orderLiveResolving": "Tezkor Himoya operatori shug'ullanmoqda",
+  "orderLiveAccepted": "Mutaxassis qabul qildi",
+  "orderLiveStarting": "Ish tez orada boshlanadi",
+  "orderLiveStartingWith": "{name} · ish boshlanmoqda",
+  "@orderLiveStartingWith": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "orderLiveOpenChat": "Chatni ochish",
+  "orderLiveWorking": "Mutaxassis ish ustida",
+  "orderLiveDueLeft": "topshirishgacha",
+  "orderLivePaused": "Ish vaqtincha to'xtatildi",
+  "orderLiveChoose": "Davomini tanlang",
+  "orderLiveChooseHint": "Mutaxassis qabul qila olmadi",
+  "orderLiveChooseOver": "Tanlov muddati tugadi",
+  "orderLiveChooseOverHint": "Operator siz bilan bog'lanadi",
+  "orderLiveReview": "Bekor qilish so'rovi ko'rib chiqilmoqda",
+  "orderLiveRate": "Ishni baholang",
+  "orderLiveRateAction": "Baholash",
+  "orderLiveDone": "Ish yakunlandi",
+  "orderLiveCancelled": "Buyurtma bekor qilindi",
+  "orderLiveMore": "+{count} buyurtma",
+  "@orderLiveMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

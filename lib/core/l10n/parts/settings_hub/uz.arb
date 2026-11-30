@@ -1,0 +1,19 @@
+{
+  "settingsHubTitle": "Sozlamalar",
+  "@settingsHubTitle": {
+    "description": "«Sozlamalar» sahifasi (yon menyudan) va yon menyudagi qator nomi."
+  },
+  "settingsHubLead": "Hisob, xavfsizlik va ilova sozlamalari bir joyda.",
+  "settingsHubGroupAccount": "Hisob",
+  "settingsHubGroupApp": "Ilova",
+  "settingsHubGroupLegal": "Huquqiy",
+  "settingsHubPersonalHint": "Ism, telefon va e-pochta",
+  "settingsHubOtpHint": "Kod qayerga kelishini tanlang",
+  "settingsHubSessionsHint": "Hisobingizga kirgan qurilmalar",
+  "settingsHubNotificationsHint": "Qaysi xabarlar kelishini tanlang",
+  "settingsHubLegalHint": "Shartlar, maxfiylik va roziliklar",
+  "settingsHubPresence": "Onlayn holatim",
+  "settingsHubPresenceOn": "Suhbatdoshlar onlayn ekaningizni va oxirgi kirgan vaqtingizni ko'radi",
+  "settingsHubPresenceOff": "Yashirilgan. Suhbatdoshlar faqat taxminan qachon bo'lganingizni ko'radi",
+  "settingsHubPresenceFailed": "Saqlab bo'lmadi. Qayta urinib ko'ring"
+}

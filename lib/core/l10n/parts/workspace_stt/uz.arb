@@ -1,0 +1,119 @@
+{
+  "workspaceSttConvert": "Matnga o'girish",
+  "workspaceSttSelected": "{count, plural, other{{count} ta tanlandi}}",
+  "@workspaceSttSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceSttSelectAll": "Hammasini tanlash",
+  "workspaceSttSelectCancel": "Tanlashni bekor qilish",
+  "workspaceSttSelectLimit": "Bir vaqtda {max} tagacha fayl tanlash mumkin.",
+  "@workspaceSttSelectLimit": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceSttQueued": "Navbatda",
+  "workspaceSttProcessing": "O'girilmoqda",
+  "workspaceSttReady": "Matn tayyor",
+  "workspaceSttFailed": "Xato",
+  "workspaceSttNotAudio": "Audio emas",
+  "workspaceSttHint": "Uzun yozuvlar bir necha daqiqa olishi mumkin. Ilovani yopishingiz mumkin. Tayyor bo'lgach xabar beramiz.",
+  "workspaceSttLangTitle": "Yozuv qaysi tilda?",
+  "workspaceSttLangAuto": "Avtomatik",
+  "workspaceSttLangUz": "O'zbekcha",
+  "workspaceSttLangRu": "Русский",
+  "workspaceSttLangRuHint": "Yozuv ruscha bo'lsa, «Русский»ni tanlang.",
+  "workspaceSttSheetLead": "{count, plural, other{{count} ta yozuv matnga o'giriladi.}}",
+  "@workspaceSttSheetLead": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceSttSent": "{count, plural, other{{count} ta yozuv navbatga qo'shildi}}",
+  "@workspaceSttSent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceSttAlreadyReady": "Matn allaqachon tayyor",
+  "workspaceSttSkipped": "{count, plural, other{Audio bo'lmagan {count} ta fayl matnga o'girilmaydi.}}",
+  "@workspaceSttSkipped": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceSttRateTitle": "Biroz kuting",
+  "workspaceSttRateText": "Bir soatda 60 tagacha faylni matnga o'girish mumkin.",
+  "workspaceSttRateWait": "{time} dan keyin qayta urinib ko'ring.",
+  "@workspaceSttRateWait": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceSttForbidden": "Matnga o'girish faqat tasdiqlangan advokat va yuristlarga ochiq.",
+  "workspaceSttFileForbidden": "Bu faylga kirish huquqingiz yo'q.",
+  "workspaceSttFileNotFound": "Fayl topilmadi. U o'chirilgan bo'lishi mumkin.",
+  "workspaceSttErrUnreadable": "Fayl buzilgan yoki formati mos kelmaydi.",
+  "workspaceSttErrTooLong": "Yozuv juda uzun. Eng ko'pi bilan 4 soat bo'lishi mumkin.",
+  "workspaceSttErrMissing": "Fayl endi mavjud emas.",
+  "workspaceSttErrStale": "O'girish juda uzoq davom etdi. Qayta urinib ko'ring.",
+  "workspaceSttErrBusy": "Xizmat hozir band. Birozdan keyin qayta urinib ko'ring.",
+  "workspaceSttErrFailed": "Matnga o'girib bo'lmadi. Qayta urinib ko'ring.",
+  "workspaceSttMenuView": "Matnni ko'rish",
+  "workspaceSttTitle": "Yozuv matni",
+  "workspaceSttMachine": "Matn avtomatik tayyorlandi. Unda xatolar bo'lishi mumkin.",
+  "workspaceSttCopied": "Matn nusxalandi",
+  "workspaceSttShareFailed": "Matnni ulashib bo'lmadi",
+  "workspaceSttTabText": "Matn",
+  "workspaceSttTabTimes": "Vaqt bo'yicha",
+  "workspaceSttNoSpeech": "Nutq topilmadi",
+  "workspaceSttNoSpeechText": "Yozuvda tanib olinadigan nutq yo'q.",
+  "workspaceSttNotRequested": "Hali matnga o'girilmagan",
+  "workspaceSttNotRequestedText": "Yozuvni matnga o'girsangiz, matn shu yerda chiqadi.",
+  "workspaceSttQueuedTitle": "Navbatda turibdi",
+  "workspaceSttProcessingTitle": "Matnga o'girilmoqda",
+  "workspaceSttFailedTitle": "Matnga o'girib bo'lmadi",
+  "workspaceSttLangNameUz": "O'zbekcha",
+  "workspaceSttLangNameRu": "Ruscha",
+  "workspaceSttExportTitle": "Avtomatik tayyorlangan matn",
+  "workspaceSttExportName": "{name} matni",
+  "@workspaceSttExportName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceSttSeek": "{time} dan tinglash",
+  "@workspaceSttSeek": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceSttCaf": "CAF yozuvi qabul qilinmaydi. Uni M4A yoki WAV qilib saqlang.",
+  "workspaceSttOfferTitle": "Yozuvlar yuklandi",
+  "workspaceSttOfferText": "{count, plural, other{{count} ta yozuvni matnga o'girish mumkin.}}",
+  "@workspaceSttOfferText": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

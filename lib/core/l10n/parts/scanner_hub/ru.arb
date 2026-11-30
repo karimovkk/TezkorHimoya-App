@@ -1,0 +1,16 @@
+{
+  "scannerHubDocument": "Документ",
+  "scannerHubDocumentLead": "Края находятся и выравниваются сами",
+  "scannerHubIdCard": "ID-карта",
+  "scannerHubIdCardLead": "Обе стороны на одном листе в реальном размере",
+  "scannerHubBook": "Книга",
+  "scannerHubBookLead": "Разворот делится на две страницы",
+  "scannerHubText": "Текст",
+  "scannerHubTextLead": "Надписи на странице становятся текстом",
+  "scannerHubModesTitle": "Что сканируем?",
+  "scannerHubModesHint": "Удерживайте, чтобы выбрать тип сканирования",
+  "scannerHubSearch": "Поиск по названию",
+  "scannerHubRecent": "Недавние",
+  "scannerHubNoResults": "Документов с таким названием нет",
+  "scannerHubTips": "Положите документ на ровную поверхность при хорошем свете. Камера сама найдёт края. После сохранения PDF можно отправить."
+}

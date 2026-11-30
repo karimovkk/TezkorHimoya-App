@@ -1,0 +1,34 @@
+{
+  "chatToolsCamera": "Kamera",
+  "chatToolsScan": "Hujjatni skanerlash",
+  "chatToolsScanFile": "Hujjat skani",
+  "chatToolsCameraDeniedTitle": "Kameraga ruxsat yo'q",
+  "chatToolsCameraDeniedText": "Suratga olish uchun telefon sozlamalarida Tezkor Himoya ilovasiga kamera ruxsatini bering.",
+  "chatToolsNoCamera": "Bu telefonda kamera topilmadi",
+  "chatToolsMenu": "Chat amallari",
+  "chatToolsAutoDelete": "Avtomatik o'chirish",
+  "chatToolsTtlOff": "O'chiq",
+  "chatToolsTtl24h": "24 soat",
+  "chatToolsTtl7d": "7 kun",
+  "chatToolsTtl30d": "30 kun",
+  "chatToolsTtlOffDone": "Avtomatik o'chirish o'chirildi",
+  "chatToolsTtl24hDone": "Xabarlar 24 soatdan keyin o'chadi",
+  "chatToolsTtl7dDone": "Xabarlar 7 kundan keyin o'chadi",
+  "chatToolsTtl30dDone": "Xabarlar 30 kundan keyin o'chadi",
+  "chatToolsSettingsFailed": "Sozlama saqlanmadi",
+  "chatToolsDelete": "Chatni o'chirish",
+  "chatToolsDeleteTitle": "Chatni o'chirasizmi?",
+  "chatToolsDeleteText": "Chat ro'yxatingizdan olib tashlanadi. Xabarlar 30 kun arxivda saqlanadi.",
+  "chatToolsDeleted": "Chat o'chirildi",
+  "chatToolsDeleteFailed": "Chatni o'chirib bo'lmadi",
+  "chatToolsNewMessages": "{count} ta yangi",
+  "@chatToolsNewMessages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatToolsQuoteOpen": "Asl xabarga o'tish",
+  "chatToolsQuoteMissing": "Asl xabar topilmadi. U o'chirilgan bo'lishi mumkin"
+}

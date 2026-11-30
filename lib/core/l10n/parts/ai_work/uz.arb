@@ -1,0 +1,104 @@
+{
+  "aiWorkAskAi": "TH AI'dan so'rash",
+  "aiWorkQueueAi": "TH AI: navbatni ko'rib chiqish",
+  "aiWorkAiMade": "AI tayyorlagan",
+  "aiWorkShare": "Ulashish",
+  "aiWorkCaseTools": "AI vositalari",
+  "aiWorkCaseToolsSummary": "Xulosa, xronologiya, savollar va boshqalar",
+  "aiWorkCaseToolsLead": "Faqat shu ishning materiallari asosida; shaxsiy ma'lumotlar tashqi AI'ga yuborilishidan oldin niqoblanadi.",
+  "aiWorkCaseToolSummary": "Ish xulosasi",
+  "aiWorkCaseToolChronology": "Xronologiya",
+  "aiWorkCaseToolMissingDocs": "Yetishmayotgan hujjatlar",
+  "aiWorkCaseToolQuestions": "Mijozga savollar",
+  "aiWorkCaseToolCompare": "Versiyalarni solishtirish",
+  "aiWorkCaseToolRunning": "Tayyorlanmoqda…",
+  "aiWorkCaseToolApproved": "Tasdiqlangan · {date}",
+  "@aiWorkCaseToolApproved": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "aiWorkCaseToolDraft": "Tasdiqlanmagan natija",
+  "aiWorkCaseEditHint": "Matnni tahrirlab, tasdiqlang. Tasdiqlangan variant telefoningizda saqlanadi.",
+  "aiWorkCaseApprove": "Tasdiqlash",
+  "aiWorkCaseSaved": "Natija tasdiqlandi va saqlandi",
+  "aiWorkCaseSaveError": "Natijani saqlab bo'lmadi. Qayta urinib ko'ring.",
+  "aiWorkCaseRegenerate": "Yangidan tayyorlash",
+  "aiWorkCaseError": "AI natijasini olib bo'lmadi.",
+  "aiWorkCaseErrDenied": "Bu ish uchun AI vositalari ruxsat etilmagan.",
+  "aiWorkCaseErrRate": "So'rovlar juda ko'p. Birozdan so'ng qayta urinib ko'ring.",
+  "aiWorkCaseEmptyResult": "AI bo'sh natija qaytardi. Birozdan so'ng qayta tayyorlang.",
+  "aiWorkSearchOrders": "Xizmat, ISH raqami yoki mijoz\nXizmat yoki mijoz\nQidirish",
+  "@aiWorkSearchOrders": {
+    "description": "Buyurtmalar qidiruvi yo'riqnomasi — uzunidan qisqasiga, har biri alohida qatorda (HintFit)."
+  },
+  "aiWorkSearchUrgent": "Mijoz, ISH raqami, ehtiyoj yoki xizmat\nMijoz, ISH yoki xizmat\nQidirish",
+  "@aiWorkSearchUrgent": {
+    "description": "Tezkor so'rovlar qidiruvi yo'riqnomasi (HintFit variantlari)."
+  },
+  "aiWorkSearchDocs": "Mijoz, hujjat yoki xizmat\nMijoz yoki hujjat\nQidirish",
+  "@aiWorkSearchDocs": {
+    "description": "Hujjat so'rovlari qidiruvi yo'riqnomasi (HintFit variantlari)."
+  },
+  "aiWorkSearchCases": "Mijoz, ish turi, raqam yoki keyingi qadam\nMijoz, ish turi yoki raqam\nQidirish",
+  "@aiWorkSearchCases": {
+    "description": "Ishlar qidiruvi yo'riqnomasi (HintFit variantlari)."
+  },
+  "aiWorkSearchClear": "Qidiruvni tozalash",
+  "aiWorkFilters": "Filtrlar",
+  "aiWorkFiltersCount": "Filtrlar: {n}",
+  "@aiWorkFiltersCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "aiWorkFilterReset": "Filtrlarni tozalash",
+  "aiWorkFilterShow": "Natijalarni ko'rsatish",
+  "aiWorkOwner": "Kim olgan",
+  "aiWorkOwnerAll": "Hammasi",
+  "aiWorkOwnerFree": "Olinmagan",
+  "aiWorkOwnerMine": "Men olgan",
+  "aiWorkOwnerOthers": "Boshqa advokat olgan",
+  "aiWorkKind": "Xizmat turi",
+  "aiWorkKindAll": "Barcha turlar",
+  "aiWorkPeriod": "Davr",
+  "aiWorkPeriodAll": "Barcha vaqt",
+  "aiWorkPeriodToday": "Bugun",
+  "aiWorkPeriodWeek": "Oxirgi 7 kun",
+  "aiWorkPeriodMonth": "Oxirgi 30 kun",
+  "aiWorkSort": "Saralash",
+  "aiWorkSortAttention": "Muhimligi bo'yicha",
+  "aiWorkSortNew": "Avval yangilari",
+  "aiWorkSortOld": "Avval eskilari",
+  "aiWorkFlow": "Ish turi",
+  "aiWorkFlowAll": "Hammasi",
+  "aiWorkDocType": "Hujjat turi",
+  "aiWorkDocTypeAll": "Barcha turlar",
+  "aiWorkCaseStatus": "Holat",
+  "aiWorkCaseStatusAll": "Barcha holatlar",
+  "aiWorkEmptyFiltered": "Filtrga mos ish topilmadi",
+  "aiWorkEmptyFilteredText": "Qidiruv yoki filtrlarni o'zgartiring yoki tozalang.",
+  "aiWorkDoneGroup": "Yakunlanganlar",
+  "aiWorkCancelledGroup": "Bekor qilinganlar",
+  "aiWorkDocLate": "24 soatdan beri kutmoqda",
+  "aiWorkReadOnly": "Faqat ko'rish: so'rovni Tezkor Himoya operatori boshqaradi.",
+  "aiWorkSourceTitle": "Muharrir nimadan boshlansin?",
+  "aiWorkSourceLead": "Tanlaganingiz muharrirda ochiladi. Manbani almashtirsangiz, joriy muharrir sessiyasi yopiladi.",
+  "aiWorkSourceError": "Manbani o'zgartirib bo'lmadi. Qayta urining.",
+  "aiWorkSourceClaimFirst": "Muharrirni ochishdan oldin ishni umumiy navbatdan olish kerak.",
+  "aiWorkSourceDocxOnly": "Faqat .docx fayl manba bo'la oladi.",
+  "aiWorkSourceUploadHint": "O'zingizdagi .docx faylni yuklang",
+  "aiWorkSourceTemplate": "Toza shablon",
+  "aiWorkSourceBlank": "Bo'sh hujjat",
+  "aiWorkSourceAiDraft": "AI tayyorlagan loyiha",
+  "aiWorkSourceAttachment": "Mijoz yuborgan fayl",
+  "aiWorkSourceUpload": "O'z faylimni yuklayman",
+  "aiWorkSourceCurrent": "Hozirgi manba",
+  "aiWorkSourceChanged": "Muharrir manbasi o'zgartirildi",
+  "aiWorkSourceEntry": "Muharrir manbasi",
+  "aiWorkSourceEmpty": "Bu ish uchun boshqa manba yo'q. O'z faylingizni yuklashingiz mumkin."
+}

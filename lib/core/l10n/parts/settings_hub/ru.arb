@@ -1,0 +1,16 @@
+{
+  "settingsHubTitle": "Настройки",
+  "settingsHubLead": "Аккаунт, безопасность и приложение в одном месте.",
+  "settingsHubGroupAccount": "Аккаунт",
+  "settingsHubGroupApp": "Приложение",
+  "settingsHubGroupLegal": "Правовая информация",
+  "settingsHubPersonalHint": "Имя, телефон и e-mail",
+  "settingsHubOtpHint": "Выберите, куда приходит код",
+  "settingsHubSessionsHint": "Устройства, где выполнен вход",
+  "settingsHubNotificationsHint": "Выберите, какие уведомления получать",
+  "settingsHubLegalHint": "Условия, конфиденциальность и согласия",
+  "settingsHubPresence": "Мой статус в сети",
+  "settingsHubPresenceOn": "Собеседники видят, что вы в сети, и время последнего визита",
+  "settingsHubPresenceOff": "Скрыто. Собеседники видят только примерное время",
+  "settingsHubPresenceFailed": "Не удалось сохранить. Попробуйте ещё раз"
+}

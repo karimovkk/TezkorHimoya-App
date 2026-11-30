@@ -1,0 +1,343 @@
+{
+  "sellerClientsTitle": "Mijozlarim",
+  "sellerClientsSearchHints": "Ism yoki telefon bo'yicha qidirish\nIsm yoki telefon\nQidirish",
+  "@sellerClientsSearchHints": {
+    "description": "Qidiruv maydoni yo'riqnomasi: har qatorda bitta variant, uzunidan qisqasiga (HintFit)."
+  },
+  "sellerClientsFilterActive": "Faol",
+  "sellerClientsFilterRecent": "So'nggi",
+  "sellerClientsFilterConflict": "Ziddiyatli",
+  "sellerClientsCases": "{n} ta ish",
+  "@sellerClientsCases": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsOrders": "{n} ta buyurtma",
+  "@sellerClientsOrders": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsActive": "{n} ta faol ish",
+  "@sellerClientsActive": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsChats": "{n} ta chat",
+  "@sellerClientsChats": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsManualTag": "Qo'lda qo'shilgan",
+  "sellerClientsPhoneLocked": "Telefon buyurtma tasdiqlangach ochiladi",
+  "sellerClientsPhoneHidden": "Telefon yashirilgan",
+  "sellerClientsLastActive": "So'nggi faollik: {date}",
+  "@sellerClientsLastActive": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerClientsConflictTag": "Ziddiyat ehtimoli",
+  "sellerClientsAdd": "Mijoz qo'shish",
+  "sellerClientsCheckCta": "Ziddiyatni tekshirish",
+  "sellerClientsEmptyTitle": "Hozircha mijoz yo'q",
+  "sellerClientsEmptyText": "Ish olganingizdan so'ng mijozlar shu yerda ko'rinadi. Tezkor Himoyadan tashqari mijozlarni o'zingiz qo'shishingiz mumkin.",
+  "sellerClientsEmptyActive": "Faol ishi bor mijoz yo'q",
+  "sellerClientsEmptyRecent": "Yaqinda faollik bo'lmagan",
+  "sellerClientsEmptyConflict": "Ziddiyat ehtimoli bor mijoz yo'q",
+  "sellerClientsNoResults": "Bu so'rov bo'yicha mijoz topilmadi",
+  "sellerClientsLead": "Tezkor Himoya buyurtmalari va o'zingiz qo'shgan mijozlar bitta bazada. Yangi ishda manfaatlar to'qnashuvi shu baza bo'yicha tekshiriladi.",
+  "sellerClientsLocked": "Mijozlar bazasi hisobingiz tasdiqlangach ochiladi.",
+  "sellerClientsVerify": "Tasdiqdan o'tish",
+  "sellerClientsAdded": "Mijoz qo'shildi",
+  "sellerClientsNoName": "Mijoz",
+  "sellerClientsDetailTitle": "Mijoz kartasi",
+  "sellerClientsSince": "Mijoz: {date} dan",
+  "@sellerClientsSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerClientsOwnBase": "O'z bazangizdan",
+  "sellerClientsOpenChat": "Maxfiy chatni ochish",
+  "sellerClientsChatFor": "Maxfiy chat: {title}",
+  "@sellerClientsChatFor": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerClientsChatNumber": "Maxfiy chat {n}",
+  "@sellerClientsChatNumber": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsChatsCaption": "Maxfiy chatlar",
+  "sellerClientsRequestDoc": "Hujjat so'rash",
+  "sellerClientsTabHistory": "Tarix",
+  "sellerClientsTabCases": "Ishlar",
+  "sellerClientsTabOrders": "Buyurtmalar",
+  "sellerClientsTabDocuments": "Hujjatlar",
+  "sellerClientsTabEmpty": "Hozircha yo'q",
+  "sellerClientsDeadline": "Muddat: {date}",
+  "@sellerClientsDeadline": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerClientsNotFound": "Bu mijoz bilan ish topilmadi.",
+  "sellerClientsNotes": "Izoh",
+  "sellerClientsConflictTitle": "Manfaatlar to'qnashuvi ehtimoli",
+  "sellerClientsConflictText": "Yangi ishni qabul qilishdan oldin tekshiring.",
+  "sellerClientsEventOrder": "Buyurtma",
+  "sellerClientsEventCase": "Ish",
+  "sellerClientsEventChat": "Maxfiy chat",
+  "sellerClientsEventAdded": "Mijoz qo'shildi",
+  "sellerClientsEventOther": "Voqea",
+  "sellerClientsFormTitle": "Yangi mijoz",
+  "sellerClientsFormLead": "Tezkor Himoyadan tashqari mijozni bazangizga qo'shing. Telefon, JShShIR va nizo tomonlari keyingi ziddiyat tekshiruvlarida ishlatiladi.",
+  "sellerClientsFormClient": "Mijoz",
+  "sellerClientsFormParties": "Nizo tomonlari",
+  "sellerClientsFormOptional": "Faqat F.I.Sh. majburiy, qolgan maydonlar ixtiyoriy.",
+  "sellerClientsName": "F.I.Sh.",
+  "sellerClientsNameHint": "Masalan, Karimov Aziz Anvarovich",
+  "sellerClientsNameShort": "F.I.Sh. kamida 2 ta harfdan iborat bo'lsin",
+  "sellerClientsPhone": "Telefon",
+  "sellerClientsPinfl": "JShShIR",
+  "sellerClientsPinflHint": "14 ta raqam",
+  "sellerClientsPinflInvalid": "JShShIR 14 ta raqamdan iborat",
+  "sellerClientsCompany": "Kompaniya",
+  "sellerClientsCompanyHint": "Tashkilot nomi",
+  "sellerClientsOpponents": "Qarshi tomon",
+  "sellerClientsRepresentatives": "Vakillar",
+  "sellerClientsValueHint": "Ism yoki tashkilot nomi",
+  "sellerClientsValuesNote": "Bir nechta bo'lsa, har birini alohida qo'shing yoki vergul bilan ajrating.",
+  "sellerClientsValueRemove": "{value}: olib tashlash",
+  "@sellerClientsValueRemove": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerClientsNotesHint": "Mijoz haqida qisqa eslatma",
+  "sellerClientsSaveError": "Mijoz saqlanmadi",
+  "sellerClientsSaveAnyway": "Baribir saqlash",
+  "sellerClientsFix": "Tuzatish",
+  "sellerClientsConflictLead": "Kiritilgan ma'lumotlar boshqa ishlaringiz yoki mijozlar bazangizda uchraydi. Saqlashdan oldin tekshiring.",
+  "sellerClientsConflictMore": "Yana {n} ta moslik",
+  "@sellerClientsConflictMore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsReasonCounterparty": "Qarshi tomon boshqa ishingizda uchraydi",
+  "sellerClientsReasonRepresentative": "Vakil boshqa ishingizda uchraydi",
+  "sellerClientsReasonPhone": "Telefon mijozlar bazangizda bor",
+  "sellerClientsReasonPinfl": "JShShIR mijozlar bazangizda bor",
+  "sellerClientsReasonOpponent": "Qarshi tomon mijozlar bazangizda bor",
+  "sellerClientsReasonOther": "Boshqa yozuv bilan mos keladi",
+  "sellerClientsMatchClient": "Mijozlar bazasidagi yozuv",
+  "sellerClientsCheckTitle": "Ziddiyatni tekshirish",
+  "sellerClientsCheckLead": "Yangi ishni olishdan oldin mijoz yoki qarshi tomon ma'lumotini kiriting. U boshqa ishlaringiz va mijozlar bazangiz bilan solishtiriladi.",
+  "sellerClientsOpponent": "Qarshi tomon",
+  "sellerClientsCheckNeedOne": "Kamida bitta maydonni to'ldiring.",
+  "sellerClientsCheckRun": "Tekshirish",
+  "sellerClientsCheckClearTitle": "To'qnashuv topilmadi",
+  "sellerClientsCheckClearText": "Kiritilgan ma'lumotlar boshqa ishlaringiz va mijozlar bazangizda uchramadi.",
+  "sellerClientsCheckFoundText": "Ishni qabul qilishdan oldin quyidagi mosliklarni tekshiring.",
+  "sellerClientsCheckError": "Tekshirib bo'lmadi",
+  "sellerClientsCaseLabel": "ISH",
+  "sellerClientsActiveTitle": "Faol buyurtmalar",
+  "sellerClientsActiveCount": "{n} ta faol buyurtma",
+  "@sellerClientsActiveCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsServicesTitle": "Xizmatlari",
+  "sellerClientsChecklistTitle": "Nazorat ro'yxati",
+  "sellerClientsChecklistProgress": "{done} / {total} bajarildi",
+  "@sellerClientsChecklistProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsCheckRequired": "Majburiy",
+  "sellerClientsCheckNeedComment": "Izoh kerak",
+  "sellerClientsCheckNeedFile": "Fayl kerak",
+  "sellerClientsCheckNeedImage": "Rasm kerak",
+  "sellerClientsCheckSkipped": "Sabab bilan o'tkazildi",
+  "sellerClientsCheckUploadHint": "Fayl buyurtma sahifasida biriktiriladi.",
+  "sellerClientsCheckMarkDone": "Bajarildi deb belgilash",
+  "sellerClientsCheckUnmark": "Belgini olib tashlash",
+  "sellerClientsCheckOpenOrder": "Buyurtma sahifasida ochish",
+  "sellerClientsChecklistLater": "Nazorat ro'yxati ish boshlangach shu yerda chiqadi.",
+  "sellerClientsChecklistPaused": "Bekor qilish so'rovi ko'rib chiqilmoqda. Hozir bandlarni o'zgartirib bo'lmaydi.",
+  "sellerClientsChecklistError": "Nazorat ro'yxati yuklanmadi",
+  "sellerClientsCheckSaveError": "Band saqlanmadi. Qayta urinib ko'ring.",
+  "sellerClientsCheckCommentLead": "Bu band uchun izoh majburiy. Nima qilinganini qisqa yozing.",
+  "sellerClientsCheckCommentHint": "Masalan, shartnoma tekshirildi",
+  "sellerClientsCheckCommentEmpty": "Izohni yozing",
+  "sellerClientsStateAnswer": "Javobingiz kutilmoqda",
+  "sellerClientsStateStart": "Ishni boshlash mumkin",
+  "sellerClientsStateWork": "Jarayonda",
+  "sellerClientsStatePaused": "Ish vaqtincha to'xtatilgan",
+  "sellerClientsStateReview": "Bekor qilish ko'rib chiqilmoqda",
+  "sellerClientsOrderOpen": "Buyurtmani ochish",
+  "sellerClientsOrderChat": "Chatni ochish",
+  "sellerClientsOrdersError": "Buyurtmalar yuklanmadi",
+  "sellerClientsFiles": "Fayllar",
+  "sellerClientsFilesLater": "Mijoz papkasi hali tayyor emas. Fayllarim ochildi.",
+  "sellerClientsCheckCtaLead": "Yangi ishdan oldin mijoz va qarshi tomonni bazangiz bilan solishtiring.",
+  "sellerClientsFormHeroLead": "Tezkor Himoyadan tashqari mijozni bazangizga qo'shing.",
+  "sellerClientsFormHeroNote": "Telefon, JShShIR va nizo tomonlari keyingi ziddiyat tekshiruvlarida ishlatiladi.",
+  "sellerClientsCheckHeroLead": "Mijoz yoki qarshi tomon ma'lumotini bazangiz bilan solishtiring.",
+  "sellerClientsOrderedOn": "Buyurtma berilgan: {date}",
+  "@sellerClientsOrderedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerClientsDocumentsCount": "{n} ta hujjat",
+  "@sellerClientsDocumentsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsEventsCount": "{n} ta yozuv",
+  "@sellerClientsEventsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsGoChat": "Chatga o'tish",
+  "sellerClientsGoFiles": "Fayllarga o'tish",
+  "sellerClientsHubWorks": "Mijoz ishlari",
+  "sellerClientsHubChecklist": "Nazorat ro'yxati",
+  "sellerClientsHubEmpty": "Hozircha yo'q",
+  "sellerClientsHubActive": "{count} ta faol ish",
+  "sellerClientsPickChat": "Qaysi chatni ochamiz?",
+  "sellerClientsHubEmptyWorks": "Bu mijoz bilan hali ish yo'q.",
+  "sellerClientsHubEmptyChecklist": "Faol ish yo'q. Nazorat ro'yxati faol buyurtmada chiqadi.",
+  "@sellerClientsHubActive": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsPassportFill": "Pasportdan to'ldirish",
+  "sellerClientsPassportFillLead": "Pasport yoki ID-kartani kameraga tuting. F.I.Sh. va JShShIR o'zi yoziladi.",
+  "sellerClientsPassportFilled": "F.I.Sh. va JShShIR hujjatdan yozildi",
+  "sellerClientsPassportAgain": "Qayta o'qish",
+  "sellerClientsPassportTitle": "Pasport yoki ID-karta",
+  "sellerClientsPassportHint": "Hujjatni ramkaga joylang. Pastdagi «<<<» qatorlar chiziq ichida bo'lsin.",
+  "sellerClientsPassportReading": "O'qilmoqda… Telefonni qimirlatmang",
+  "sellerClientsPassportDone": "O'qildi",
+  "sellerClientsPassportTorch": "Chiroq",
+  "sellerClientsPassportSheetTitle": "Hujjatdan o'qildi",
+  "sellerClientsPassportSheetLead": "Tekshiring. To'g'ri bo'lsa, formaga qo'ying.",
+  "sellerClientsPassportApply": "Formaga qo'yish",
+  "sellerClientsPassportReplace": "Formada yozilgan F.I.Sh. va JShShIR almashtiriladi.",
+  "sellerClientsPassportBirth": "Tug'ilgan sana",
+  "sellerClientsPassportDocument": "Hujjat",
+  "sellerClientsPassportKindPassport": "Pasport",
+  "sellerClientsPassportKindId": "ID-karta",
+  "sellerClientsPassportNoPinfl": "JShShIR hujjatda topilmadi. Uni qo'lda yozing.",
+  "sellerClientsPassportExpired": "Hujjat muddati o'tgan.",
+  "sellerClientsPassportNotSaved": "Hujjat raqami va tug'ilgan sana saqlanmaydi. Ular faqat tekshirish uchun.",
+  "sellerClientsPassportCameraTitle": "Kameraga ruxsat yo'q",
+  "sellerClientsPassportCameraLead": "Pasportni o'qish uchun sozlamalarda Tezkor Himoya'ga kamera ruxsatini bering.",
+  "sellerClientsPassportOpenSettings": "Sozlamalarni ochish",
+  "sellerClientsPassportFailed": "Kamerani ochib bo'lmadi. Qayta urinib ko'ring.",
+  "sellerClientsHubFilesLead": "Mijoz papkasi",
+  "sellerClientsHubTasks": "Vazifalar",
+  "sellerClientsHubTasksLead": "Shu mijoz bo'yicha vazifalar",
+  "sellerClientsSituation": "Holat tafsilotlari",
+  "sellerClientsSituationHint": "Nima bo'lgan, qachon va mijozga nima kerak",
+  "sellerClientsDocsAdd": "Hujjat biriktirish",
+  "sellerClientsDocsAddMore": "Yana hujjat biriktirish",
+  "sellerClientsDocsNote": "Ixtiyoriy. Skan, rasm yoki fayl mijoz papkasiga saqlanadi.",
+  "sellerClientsDocsSheet": "Hujjatni qayerdan olamiz?",
+  "sellerClientsDocsLimit": "Ko'pi bilan {n} ta hujjat biriktiriladi.",
+  "@sellerClientsDocsLimit": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsDocName": "Holat hujjati {n}",
+  "@sellerClientsDocName": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsDocRemove": "Olib tashlash",
+  "sellerClientsDocsUploading": "Hujjatlar yuklanmoqda · {done}/{total}",
+  "@sellerClientsDocsUploading": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsDocsFailedTitle": "Mijoz saqlandi, {n} ta hujjat yuklanmadi",
+  "@sellerClientsDocsFailedTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerClientsDocsFailedLead": "Hujjatlar «Fayllarim»da kutib turadi. Mijoz papkasini oching va «Shu yerga yuklash»ni bosing.",
+  "sellerClientsDocsOpenFiles": "Fayllarimni ochish",
+  "sellerClientsDocsLater": "Keyinroq",
+  "sellerClientsTileChat": "Chat",
+  "sellerClientsTileCheck": "Tekshirish",
+  "sellerClientsStatePreparing": "Tasdiq kutilmoqda",
+  "sellerClientsDocPreparing": "Tasdiq kutilmoqda",
+  "sellerClientsHubEmptyHistory": "Hali voqealar yo'q."
+}

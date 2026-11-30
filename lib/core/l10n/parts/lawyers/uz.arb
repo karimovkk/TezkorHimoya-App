@@ -1,0 +1,330 @@
+{
+  "lawyersTitle": "Advokat va yuristlar",
+  "lawyersSearchClear": "Tozalash",
+  "lawyersAiThinking": "AI mos mutaxassislarni qidirmoqda",
+  "lawyersAiFound": "AI {n} ta mos mutaxassis topdi",
+  "@lawyersAiFound": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersAiNone": "AI bu so'rov bo'yicha mos mutaxassis topmadi",
+  "lawyersAiDisclaimer": "Bu qidiruv faqat mos advokat/yuristlarni topishga yordam beradi, yuridik maslahat emas.",
+  "lawyersAiSuggested": "Mos xizmatlar:",
+  "lawyersAiMatch": "{pct}% mos",
+  "@lawyersAiMatch": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersAiPick": "AI tanlovi",
+  "lawyersCount": "{n} ta mutaxassis",
+  "lawyersServiceAutoSeller": "Tezkor Himoya eng mos mutaxassisni tanlaydi",
+  "lawyersAreaNoServices": "Bu yo'nalishda hozircha xizmat yo'q",
+  "lawyersAreaNoServicesText": "Boshqa yo'nalishni tanlang yoki barcha mutaxassislarni ko'ring.",
+  "@lawyersCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersEmpty": "Mos mutaxassis topilmadi",
+  "lawyersEmptyText": "Filtrlarni o'zgartirib ko'ring yoki tozalang.",
+  "lawyersEmptyTextAi": "Oddiy filtrlar bilan qidirib ko'ring yoki operatordan yordam so'rang.",
+  "lawyersLoadMore": "Yana ko'rsatish",
+  "lawyersFilters": "Filtrlar",
+  "lawyersFiltersReset": "Filtrlarni tozalash",
+  "lawyersFiltersShow": "{n} ta natijani ko'rsatish",
+  "@lawyersFiltersShow": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersFilterRegion": "Hudud",
+  "lawyersFilterAllRegions": "Barcha hududlar",
+  "lawyersFilterSellerType": "Mutaxassis turi",
+  "lawyersFilterArea": "Yo'nalish",
+  "lawyersFilterAllAreas": "Barcha yo'nalishlar",
+  "lawyersFilterExperience": "Tajriba",
+  "lawyersFilterExpN": "{n}+ yil",
+  "@lawyersFilterExpN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersFilterRating": "Reyting",
+  "lawyersFilterAny": "Farqi yo'q",
+  "lawyersFilterLanguage": "Tillar",
+  "lawyersKindAll": "Barchasi",
+  "lawyersRoleAdvokat": "Advokat",
+  "lawyersRoleYurist": "Yurist",
+  "lawyersRoleOrganization": "Advokat tashkiloti",
+  "lawyersCardNewSeller": "Hali baholanmagan",
+  "lawyersCardReviews": "{count} ta baho",
+  "@lawyersCardReviews": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersCardExperience": "{n} yillik tajriba",
+  "@lawyersCardExperience": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersCardServicesMore": "+{n} ta",
+  "@lawyersCardServicesMore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersCardBusy": "Hozir band",
+  "lawyersCardDetails": "Batafsil",
+  "lawyersOnlineNow": "Onlayn, hozir faol",
+  "lawyersVerifiedTitle": "Tezkor Himoya tomonidan tasdiqlangan mutaxassis",
+  "lawyersVerifiedDescription": "Bu belgi mutaxassis Tezkor Himoya tomonidan 4 bosqichli tekshiruvdan o'tganini anglatadi.",
+  "lawyersDetailNotFound": "Mutaxassis topilmadi",
+  "lawyersDetailNotFoundText": "Profil olib tashlangan yoki manzil noto'g'ri.",
+  "lawyersDetailBack": "Barcha mutaxassislar",
+  "lawyersDetailNoBio": "Mutaxassis o'zi haqida hali yozmagan.",
+  "lawyersServicesTitle": "Xizmatlar",
+  "lawyersServicesLead": "Xizmat haqida batafsil bilish uchun uni tanlang.",
+  "lawyersServicesEmpty": "Hozircha xizmat qo'shilmagan.",
+  "lawyersDeliveryDays": "{n} kun ichida",
+  "@lawyersDeliveryDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersDeliveryHours": "{n} soat ichida",
+  "@lawyersDeliveryHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersReviewsTitle": "Mijozlar fikri",
+  "lawyersReviewsEmpty": "Hali sharh yo'q",
+  "lawyersReviewsEmptyText": "Birinchi buyurtmadan keyin sharhlar shu yerda chiqadi.",
+  "lawyersReviewAnonymous": "Mijoz",
+  "lawyersReviewSellerReply": "Mutaxassis javobi",
+  "lawyersStatAdvocacy": "Advokatlik tajribasi",
+  "lawyersStatPrior": "Advokatlikdan oldingi tajriba",
+  "lawyersStatYears": "{n} yil",
+  "@lawyersStatYears": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersStatRating": "Reyting",
+  "lawyersStatExperience": "Tajriba",
+  "lawyersStatCases": "Yuritgan ishlari",
+  "lawyersStatSuccess": "Muvaffaqiyatli ishlari",
+  "lawyersStatCompleted": "Bajargan buyurtmalari",
+  "lawyersPrivateChatOpen": "Chatni ochish",
+  "lawyersAchievementsTitle": "Kasbiy yutuqlar",
+  "lawyersAchievementsVerified": "Tezkor Himoya tasdiqlagan",
+  "lawyersAchievementsVerifiedOn": "Tezkor Himoya tasdiqlagan · {date}",
+  "@lawyersAchievementsVerifiedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyersShowMore": "Yana ko'rsatish",
+  "lawyersRatingTitle": "Reyting qanday hisoblangan",
+  "lawyersRatingLead": "Faqat yakunlangan xizmatlar hisobga olinadi. Har bir omil 100 balldan baholanadi.",
+  "lawyersRatingReviews": "{n} ta baho",
+  "@lawyersRatingReviews": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersRatingUnratedWhy": "Real baholar yetarli emas",
+  "lawyersRatingRanking": "Ro'yxatdagi o'rin bali",
+  "lawyersRatingFactorClientReviews": "Mijoz baholari",
+  "lawyersRatingFactorCompletion": "Yakunlangan buyurtmalar",
+  "lawyersRatingFactorAcceptance": "Qabul qilish darajasi",
+  "lawyersRatingFactorResponse": "Javob tezligi",
+  "lawyersRatingFactorExperience": "Tasdiqlangan tajriba",
+  "lawyersRatingFactorAchievements": "Tasdiqlangan yutuqlar",
+  "lawyersRatingFactorOther": "Boshqa omil",
+  "lawyersRatingCompleted": "Yakunlangan buyurtmalar",
+  "lawyersRatingResponse": "O'rtacha javob vaqti",
+  "lawyersRatingMinutes": "{n} daqiqa",
+  "@lawyersRatingMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersRatingHours": "{n} soat",
+  "@lawyersRatingHours": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyersRatingExperience": "Tasdiqlangan tajriba",
+  "lawyersRatingYears": "{n} yil",
+  "@lawyersRatingYears": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersRatingNoExperience": "Hali tasdiqlanmagan",
+  "lawyersRatingCalculatedAt": "Hisoblangan: {date}",
+  "@lawyersRatingCalculatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyersServiceSeller": "Mutaxassis",
+  "lawyersServiceStale": "Mutaxassis bu xizmatni endi ko'rsatmaydi.",
+  "lawyersLangUz": "O'zbekcha",
+  "lawyersLangRu": "Ruscha",
+  "lawyersLangEn": "Inglizcha",
+  "lawyersRegionSamarkand": "Samarqand",
+  "lawyersLegalLabor": "Mehnat huquqi",
+  "lawyersLegalFamily": "Oila huquqi",
+  "lawyersLegalProperty": "Ko'chmas mulk",
+  "lawyersLegalTraffic": "Avtoavariya (YTH)",
+  "lawyersLegalBusiness": "Biznes va soliq",
+  "lawyersLegalInheritance": "Meros",
+  "lawyersLegalCriminal": "Jinoyat ishlari",
+  "lawyersLegalConsumer": "Iste'molchi huquqlari",
+  "lawyersSpecCriminal": "Jinoiy ishlar",
+  "lawyersSpecEconomic": "Iqtisodiy ishlar",
+  "lawyersSpecCivil": "Fuqarolik ishlari",
+  "lawyersSpecFamily": "Oila ishlari",
+  "lawyersSpecLabor": "Mehnat nizolari",
+  "lawyersSpecAdministrative": "Ma'muriy ishlar",
+  "lawyersSpecTax": "Soliq nizolari",
+  "lawyersSpecIp": "Intellektual mulk",
+  "lawyersSpecMigration": "Migratsiya va fuqarolik",
+  "lawyersSpecRealEstate": "Ko'chmas mulk",
+  "lawyersCatOilaVaNikoh": "Oila va nikoh",
+  "lawyersCatUyJoyVaKochmasMulk": "Uy-joy va ko‘chmas mulk",
+  "lawyersCatQarzPulVaUndirish": "Qarz, pul va undirish",
+  "lawyersCatSudVaNizolar": "Sud va nizolar",
+  "lawyersCatJinoyatIshlari": "Jinoyat ishlari",
+  "lawyersCatMamuriyIshlar": "Ma’muriy ishlar",
+  "lawyersCatMehnatQonunchiligi": "Mehnat qonunchiligi",
+  "lawyersCatBiznesOchishVaKompaniya": "Biznes ochish va kompaniya",
+  "lawyersCatShartnomalar": "Shartnomalar",
+  "lawyersCatSoliqVaBojxona": "Soliq va bojxona",
+  "lawyersCatHujjatVaArizalar": "Hujjat va arizalar",
+  "lawyersCatDavlatOrganlariBilanNizolar": "Davlat organlari bilan nizolar",
+  "lawyersCatMeros": "Meros",
+  "lawyersCatZararVaIstemolchiHuquqlari": "Zarar va iste’molchi huquqlari",
+  "lawyersCatTadbirkorlikVaBiznesHimoyasi": "Tadbirkorlik va biznes himoyasi",
+  "lawyersCatBrendIntellektualMulkVaInternet": "Brend, intellektual mulk va internet",
+  "lawyersCatXorijVizaVaMigratsiya": "Xorij, viza va migratsiya",
+  "lawyersCatIqtisodBiznesVaQardorilikaOidIshlar": "Iqtisod, biznes va qarzdorlikka oid ishlar",
+  "lawyersCatLegalDocCriminal": "Jinoiy",
+  "lawyersCatLegalDocAdministrative": "Ma’muriy",
+  "lawyersSearchShort": "Muammo, xizmat yoki ism\nXizmat yoki ism\nQidirish",
+  "@lawyersSearchShort": {
+    "description": "Qidiruv maydoni yo'riqnomasi variantlari — uzunidan qisqasiga, har biri alohida qatorda; maydonga bir qatorda to'liq sig'adigan eng uzuni ko'rsatiladi (HintFit)."
+  },
+  "lawyersAboutTitle": "Mutaxassis haqida",
+  "lawyersReadMore": "Batafsil o'qish",
+  "lawyersReadLess": "Yig'ish",
+  "lawyersCardServicesCount": "{n} ta xizmat",
+  "@lawyersCardServicesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersAllSpecialists": "Barcha mutaxassislar",
+  "lawyersLangKaa": "Qoraqalpoqcha",
+  "lawyersLangTr": "Turkcha",
+  "lawyersLangAr": "Arabcha",
+  "lawyersSpecialistsTitle": "Mutaxassislar",
+  "lawyersDutyLawyer": "Tezkor navbatchi advokat",
+  "lawyersDutyBadge": "24/7",
+  "lawyersCategoriesEmpty": "Yo'nalishlar hozircha yo'q",
+  "lawyersCategorySpecialists": "Mutaxassislar",
+  "lawyersServiceTermTitle": "Xizmat ko'rsatish muddati",
+  "lawyersServiceDocsTitle": "Xizmatni olish uchun kerakli hujjatlar",
+  "lawyersServiceDocsCount": "{n} ta hujjat",
+  "@lawyersServiceDocsCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyersServiceDocsNone": "Talab qilinmaydi",
+  "lawyersServiceAbout": "Xizmat haqida batafsil",
+  "lawyersServiceAboutTitle": "Xizmat haqida",
+  "lawyersServiceFormat": "Format",
+  "lawyersServiceFormatOnline": "Onlayn",
+  "lawyersServiceFormatOffline": "Oflayn (yuzma-yuz)",
+  "lawyersServiceFormatHybrid": "Onlayn yoki oflayn",
+  "lawyersServiceExecutor": "Ijrochi",
+  "lawyersServiceExecLawyer": "Yurist",
+  "lawyersServiceExecAdvocate": "Advokat",
+  "lawyersServiceExecAny": "Yurist yoki advokat",
+  "lawyersServiceExecCallCenter": "Navbatchi yurist",
+  "lawyersServiceExecAi": "TH AI",
+  "lawyersServiceExecConstructor": "O'zingiz, tayyor shablon bilan",
+  "lawyersServiceExecClient": "O'zingiz, yo'riqnoma bilan",
+  "lawyersServiceExecMulti": "Bir nechta mutaxassis",
+  "lawyersServiceSellerNote": "Mutaxassis izohi",
+  "lawyersServiceAdvokatOnly": "Faqat advokat",
+  "lawyersServiceDays": "{value} kun ichida",
+  "@lawyersServiceDays": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyersServiceGone": "Bu xizmat hozircha mavjud emas.",
+  "lawyersServiceReviewsTitle": "Mutaxassis bahosi va sharhlar",
+  "lawyersServiceOffersTitle": "Bu xizmatni ko'rsatadigan mutaxassislar",
+  "lawyersServiceShare": "Ulashish",
+  "lawyersServiceShareText": "{service} — {name} (Tezkor Himoya)",
+  "@lawyersServiceShareText": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  }
+}

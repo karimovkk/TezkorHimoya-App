@@ -1,0 +1,187 @@
+{
+  "docRequestsAsk": "Hujjat so'rash",
+  "docRequestsAskTitle": "Mijozdan hujjat so'rash",
+  "docRequestsAskLead": "{name} ilovada xabar oladi va hujjatni skanerlab yoki fayl qilib yuboradi.",
+  "@docRequestsAskLead": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "docRequestsClient": "Mijoz",
+  "docRequestsWhich": "Qaysi hujjat kerak?",
+  "docRequestsPresetPassport": "Pasport nusxasi",
+  "docRequestsPresetLease": "Ijara shartnomasi",
+  "docRequestsPresetEmployment": "Mehnat shartnomasi",
+  "docRequestsPresetCourt": "Sud qarori",
+  "docRequestsPresetOther": "Boshqa hujjat",
+  "docRequestsTitleLabel": "Hujjat nomi",
+  "docRequestsTitleHint": "Masalan: nikoh guvohnomasi",
+  "docRequestsTitleRequired": "Hujjat nomini yozing",
+  "docRequestsNoteLabel": "Izoh",
+  "docRequestsNoteHelper": "Ixtiyoriy. Mijoz uni so'rov bilan birga ko'radi.",
+  "docRequestsNoteHint": "Masalan: ikkala tomoni ham aniq ko'rinsin",
+  "docRequestsAlreadyAsked": "Bu hujjat so'ralgan, mijoz hali yubormagan",
+  "docRequestsAskAgain": "Yana so'rash",
+  "docRequestsSend": "So'rov yuborish",
+  "docRequestsSent": "So'rov yuborildi",
+  "docRequestsSentLead": "Mijoz hujjatni yuborgach, shu yerda «Yuborildi» bo'ladi.",
+  "docRequestsSectionTitle": "Mijozdan hujjatlar",
+  "docRequestsSectionEmpty": "Pasport, shartnoma kabi hujjatni mijozdan shu yerda so'rang.",
+  "docRequestsSectionNone": "Hali so'ralmagan",
+  "docRequestsSummaryWaiting": "{count} ta kutilmoqda",
+  "@docRequestsSummaryWaiting": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "docRequestsSummarySent": "{count} ta yuborildi",
+  "@docRequestsSummarySent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "docRequestsAll": "Barchasi",
+  "docRequestsSellerMenu": "Mijozlardan hujjatlar",
+  "docRequestsFilterPending": "Kutilmoqda",
+  "docRequestsFilterSent": "Yuborilgan",
+  "docRequestsFilterAll": "Hammasi",
+  "docRequestsNew": "Yangi so'rov",
+  "docRequestsPickClient": "Mijozni tanlang",
+  "docRequestsNoClients": "Hali mijozlaringiz yo'q. Hujjatni buyurtma sahifasidan so'rang",
+  "docRequestsClientUnavailable": "Bu mijozga so'rov yuborib bo'lmaydi",
+  "docRequestsSellerEmpty": "Mijozdan so'ragan hujjatlaringiz shu yerda ko'rinadi",
+  "docRequestsSellerEmptyTab": "Bu bo'limda hozircha hujjat yo'q",
+  "docRequestsWaitingClient": "Mijoz yuborishi kutilmoqda",
+  "docRequestsStepRequested": "So'raldi",
+  "docRequestsStepSent": "Yuborildi",
+  "docRequestsStepWaiting": "Kutilmoqda",
+  "docRequestsAskedAt": "So'raldi: {date}",
+  "@docRequestsAskedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "docRequestsStatusA11y": "Holat: {status}",
+  "@docRequestsStatusA11y": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "docRequestsFrom": "{name} so'radi",
+  "@docRequestsFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "docRequestsFromYourLawyer": "Advokatingiz so'radi",
+  "docRequestsNote": "Izoh",
+  "docRequestsClosed": "Yopilgan",
+  "docRequestsMenu": "So'ralgan hujjatlar",
+  "docRequestsToSend": "Yuborish kerak",
+  "docRequestsSentSection": "Yuborilganlar",
+  "docRequestsClosedSection": "Yopilganlar",
+  "docRequestsEmptyTitle": "So'ralgan hujjat yo'q",
+  "docRequestsEmptyText": "Advokat yoki yurist sizdan hujjat so'rasa, shu yerda ko'rinadi.",
+  "docRequestsUnavailable": "Bu imkoniyat hozircha ishlamayapti. Keyinroq urinib ko'ring.",
+  "docRequestsUpload": "Hujjatni yuklash",
+  "docRequestsHow": "Qanday yuborasiz?",
+  "docRequestsSourceScan": "Skanerlash",
+  "docRequestsSourceScanHint": "Chetlari o'zi to'g'rilanadi, PDF bo'ladi",
+  "docRequestsSourceGallery": "Galereyadan rasm",
+  "docRequestsSourceGalleryHint": "Hujjatning tayyor surati",
+  "docRequestsSourceFiles": "Fayl tanlash",
+  "docRequestsSourceFilesHint": "PDF, Word yoki rasm, {mb} MB gacha",
+  "@docRequestsSourceFilesHint": {
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "docRequestsPreview": "Ko'rib chiqish",
+  "docRequestsPickAnother": "Boshqasini tanlash",
+  "docRequestsSendFile": "Yuborish",
+  "docRequestsSendCheck": "Yuborishdan oldin faylni tekshiring. Yuborilgan faylni qaytarib bo'lmaydi.",
+  "docRequestsUploading": "{percent}% yuklandi",
+  "@docRequestsUploading": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "docRequestsUploaded": "Hujjat yuborildi",
+  "docRequestsUploadedLead": "So'ragan mutaxassis uni ilovada ko'radi.",
+  "docRequestsView": "Ko'rish",
+  "docRequestsPhoto": "Rasm",
+  "docRequestsAttentionOne": "Sizdan hujjat so'raldi",
+  "docRequestsAttentionMany": "Sizdan {count} ta hujjat so'raldi",
+  "@docRequestsAttentionMany": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "docRequestsAttentionOneFrom": "{name} sizdan hujjat so'radi",
+  "@docRequestsAttentionOneFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "docRequestsAttentionManyFrom": "{name} sizdan {count} ta hujjat so'radi",
+  "@docRequestsAttentionManyFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "docRequestsOpenList": "Hammasini ko'rish",
+  "docRequestsScanPending": "Fayl xavfsizlik tekshiruvida",
+  "docRequestsFileBlocked": "Fayl xavfsizlik tekshiruvidan o'tmadi",
+  "docRequestsOpenFailed": "Faylni ochib bo'lmadi",
+  "docRequestsErrSellerOnly": "Hujjat so'rash faqat tasdiqlangan advokat va yuristlarga ochiq",
+  "docRequestsErrTooMany": "Juda ko'p urinish. {sec} soniyadan keyin qayta urining",
+  "@docRequestsErrTooMany": {
+    "placeholders": {
+      "sec": {
+        "type": "int"
+      }
+    }
+  },
+  "docRequestsErrGone": "So'rov topilmadi. U bekor qilingan bo'lishi mumkin",
+  "docRequestsErrAlreadySent": "Bu so'rovga hujjat allaqachon yuborilgan",
+  "docRequestsErrQuota": "Advokatning hujjatlar joyi to'lgan. Keyinroq yuboring",
+  "docRequestsErrTooBig": "Fayl {mb} MB dan katta bo'lmasin",
+  "@docRequestsErrTooBig": {
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "docRequestsErrType": "Bu turdagi faylni yuborib bo'lmaydi. PDF, Word yoki rasm tanlang",
+  "docRequestsErrBroken": "Faylni o'qib bo'lmadi. Boshqa fayl tanlang",
+  "docRequestsErrEmpty": "Fayl bo'sh. Boshqa fayl tanlang",
+  "docRequestsErrNoScanner": "Bu telefonda skaner yo'q. Fayl yoki rasm tanlang",
+  "docRequestsErrScanner": "Skanerni ochib bo'lmadi",
+  "docRequestsErrPicker": "Faylni tanlab bo'lmadi"
+}

@@ -1,0 +1,7 @@
+{
+  "docFilesPdf": "PDF",
+  "docFilesWord": "Word document",
+  "docFilesUntitled": "Document",
+  "docFilesShare": "Share",
+  "docFilesShareFailed": "Couldn't open the share sheet."
+}

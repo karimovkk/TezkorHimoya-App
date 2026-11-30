@@ -1,0 +1,193 @@
+{
+  "calendarTitle": "Kalendar",
+  "calendarAddTooltip": "Yangi voqea",
+  "calendarPrevMonth": "Oldingi oy",
+  "calendarNextMonth": "Keyingi oy",
+  "calendarToday": "Bugun",
+  "calendarDayToday": "Bugun, {date}",
+  "@calendarDayToday": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarDayTomorrow": "Ertaga, {date}",
+  "@calendarDayTomorrow": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarWeekdays": "Du,Se,Ch,Pa,Ju,Sh,Ya",
+  "calendarCellEvents": "{count} ta voqea",
+  "@calendarCellEvents": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarDayEmpty": "Bu kunga voqea va vazifa yo'q.",
+  "calendarAddEvent": "Voqea qo'shish",
+  "calendarUpcoming": "Yaqinlashayotgan",
+  "calendarEmptyTitle": "Hozircha voqea yo'q",
+  "calendarEmptyText": "Sud majlislari, uchrashuvlar va muddatlar shu yerda ko'rinadi.",
+  "calendarTypeHearing": "Sud majlisi",
+  "calendarTypeInvestigative": "Tergov harakati",
+  "calendarTypeMeeting": "Uchrashuv",
+  "calendarTypeFilingDeadline": "Hujjat topshirish muddati",
+  "calendarTypeAppealDeadline": "Apellyatsiya muddati",
+  "calendarTypeDeadline": "Muddat",
+  "calendarTypeOther": "Voqea",
+  "calendarReminderNone": "Eslatmasiz",
+  "calendarReminderAtStart": "Boshlanish vaqtida",
+  "calendarReminderMinutes": "{n} daqiqa oldin",
+  "@calendarReminderMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarReminderHours": "{n} soat oldin",
+  "@calendarReminderHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarReminderDays": "{n} kun oldin",
+  "@calendarReminderDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarStatusCancelled": "Bekor qilingan",
+  "calendarStatusDone": "O'tkazildi",
+  "calendarActionIcs": "Telefon kalendariga qo'shish",
+  "calendarActionCase": "Ishni ochish",
+  "calendarActionDelete": "O'chirish",
+  "calendarDeleteTitle": "Voqeani o'chirasizmi?",
+  "calendarDeleteText": "«{title}» kalendardan o'chiriladi.",
+  "@calendarDeleteText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarDeleted": "Voqea o'chirildi",
+  "calendarDeleteFailed": "Voqea o'chirilmadi",
+  "calendarIcsFailed": ".ics faylni yuklab bo'lmadi",
+  "calendarFormTitle": "Yangi voqea",
+  "calendarGroupTime": "Vaqti",
+  "calendarGroupMore": "Qo'shimcha",
+  "calendarFieldType": "Turi",
+  "calendarFieldTitle": "Nomi",
+  "calendarFieldTitleHint": "Masalan, mehnat nizosi bo'yicha majlis",
+  "calendarFieldDate": "Sana",
+  "calendarFieldStart": "Boshlanishi",
+  "calendarFieldEnd": "Tugashi",
+  "calendarFieldEndNone": "Ko'rsatilmagan",
+  "calendarEndClear": "Tugash vaqtini olib tashlash",
+  "calendarFieldLocation": "Manzil",
+  "calendarFieldLocationHint": "Sud yoki manzil",
+  "calendarFieldReminder": "Eslatma",
+  "calendarFieldCase": "Ish",
+  "calendarCaseNone": "Ishga bog'lanmagan",
+  "calendarCaseSheet": "Ishni tanlang",
+  "calendarCasesFailed": "Ishlar ro'yxatini yuklab bo'lmadi",
+  "calendarCreated": "Voqea qo'shildi",
+  "calendarErrTitle": "Voqea nomini yozing",
+  "calendarErrEnd": "Tugash vaqti boshlanishidan keyin bo'lsin",
+  "calendarCalcTitle": "Muddat kalkulyatori",
+  "calendarCalcKind": "Muddat turi",
+  "calendarCalcAppeal": "Apellyatsiya",
+  "calendarCalcDocument": "Hujjat topshirish",
+  "calendarCalcComplaint": "Shikoyat",
+  "calendarCalcGeneral": "Umumiy",
+  "calendarCalcRuleMonth": "1 oy",
+  "calendarCalcRuleDays": "{n} kun",
+  "@calendarCalcRuleDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarCalcBaseDate": "Asos sana",
+  "calendarCalcBaseDateNote": "Qaror yoki hujjat sanasi",
+  "calendarCalcPickDate": "Sanani tanlang",
+  "calendarCalcEventTitle": "Kalendar yozuvi nomi",
+  "calendarCalcEventTitleHint": "Masalan, Ivanov ishi bo'yicha apellyatsiya",
+  "calendarCalcAdd": "Kalendarga qo'shish",
+  "calendarCalcAddNote": "Eslatma 1 kun oldin",
+  "calendarCalcSubmit": "Hisoblash",
+  "calendarCalcResult": "Oxirgi muddat",
+  "calendarCalcAdded": "Kalendarga qo'shildi, eslatma rejalashtirildi.",
+  "calendarCalcNotAdded": "Kalendarga qo'shilmadi.",
+  "calendarCalcError": "Hisoblab bo'lmadi. Sanani tekshiring.",
+  "calendarCalcErrBase": "Asos sanani tanlang",
+  "calendarCalcShow": "Kalendarda ko'rish",
+  "calendarCaseSelected": "Tanlangan ish",
+  "calendarEditTitle": "Voqeani tahrirlash",
+  "calendarFormLead": "Sud majlisi, uchrashuv yoki muddatni kalendarga qo'shing.",
+  "calendarEditLead": "Saqlaganingizdan keyin voqea kalendarda yangilanadi.",
+  "calendarSectionType": "Voqea turi",
+  "calendarQuickTomorrow": "Ertaga",
+  "calendarQuickWeek": "Bir haftadan keyin",
+  "calendarReminderCaption": "Voqeadan qancha oldin eslatamiz",
+  "calendarReminderChipMinutes": "{n} daqiqa",
+  "@calendarReminderChipMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarReminderChipHours": "{n} soat",
+  "@calendarReminderChipHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarReminderChipDays": "{n} kun",
+  "@calendarReminderChipDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "calendarActionEdit": "Tahrirlash",
+  "calendarUpdated": "Voqea saqlandi",
+  "calendarUpcomingMore": "Yana ko'rsatish",
+  "calendarCalcToolLead": "Apellyatsiya, shikoyat va hujjat muddatlarini hisoblang",
+  "calendarCalcHeroLead": "Qaror yoki hujjat sanasidan oxirgi kunni hisoblaymiz.",
+  "calendarCalcRuleCaption": "Muddat: {rule}",
+  "@calendarCalcRuleCaption": {
+    "placeholders": {
+      "rule": {
+        "type": "String"
+      }
+    }
+  },
+  "calendarAddChoose": "Nima qo'shamiz?",
+  "calendarAddEventShort": "Voqea",
+  "calendarAddEventLead": "Sud majlisi, uchrashuv yoki muddat",
+  "calendarAddTask": "Vazifa",
+  "calendarAddTaskLead": "O'zingiz uchun. «Vazifalarim»da ham ko'rinadi",
+  "calendarDayTasks": "Vazifalar",
+  "calendarTaskCreated": "Vazifa qo'shildi",
+  "calendarTaskFailed": "Vazifani o'zgartirib bo'lmadi",
+  "calendarAdd": "Qo'shish",
+  "calendarTaskDone": "Bajarildi",
+  "calendarTaskReopen": "Qayta ochish"
+}

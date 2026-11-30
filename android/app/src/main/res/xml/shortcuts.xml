@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Assistant (App Actions, actions.intent.OPEN_APP_FEATURE): "Tezkor Himoya'da
+     shoshilinch yordamni och" kabi buyruqlar. Assistant mos buyruqning shortcutId'sini
+     `to` sifatida beradi → tezkorhimoya://open?to=<kalit> → LaunchPlugin (kanal
+     tezkor/launch) → Dart'dagi yagona darvoza. Mos kelmagan matn — bosh sahifa.
+
+     Shortcut'lar o'chiq (android:enabled="false"): launcher'da ko'rinmaydi — ilova
+     belgisidagi tezkor menyu dinamik (quick_actions, `qa_*` id'lar; bu id'lar ulardan
+     farq qilishi shart). App Actions faqat Google Play'dan o'rnatilgan ilovada ishlaydi. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <capability android:name="actions.intent.OPEN_APP_FEATURE">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="uz.tezkorhimoya.tezkor_himoya_app.MainActivity"
+            android:targetPackage="uz.tezkorhimoya.tezkor_himoya_app">
+            <url-template android:value="tezkorhimoya://open{?to}" />
+            <parameter
+                android:name="feature"
+                android:key="to" />
+        </intent>
+    </capability>
+
+    <shortcut
+        android:enabled="false"
+        android:shortcutId="sos"
+        android:shortcutShortLabel="@string/shortcut_sos">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/assistant_sos" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:enabled="false"
+        android:shortcutId="ai"
+        android:shortcutShortLabel="@string/shortcut_ai">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/assistant_ai" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:enabled="false"
+        android:shortcutId="urgent"
+        android:shortcutShortLabel="@string/shortcut_urgent">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/assistant_urgent" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:enabled="false"
+        android:shortcutId="orders"
+        android:shortcutShortLabel="@string/shortcut_orders">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/assistant_orders" />
+        </capability-binding>
+    </shortcut>
+
+    <shortcut
+        android:enabled="false"
+        android:shortcutId="chats"
+        android:shortcutShortLabel="@string/shortcut_chats">
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding
+                android:key="feature"
+                android:value="@array/assistant_chats" />
+        </capability-binding>
+    </shortcut>
+</shortcuts>

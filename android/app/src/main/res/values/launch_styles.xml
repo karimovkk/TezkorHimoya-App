@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bosh ekran vidjetlari (layout/widget_*.xml) uchun umumiy uslublar.
+     autoSize* — Android 8+ (eskisida e'tiborga olinmaydi): uzun so'z sig'masa shrift
+     kichrayadi, so'z o'rtasidan bo'linmaydi (ikki so'zli nomlar satr bilan ajratilgan —
+     values*/launch_strings.xml). -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="LaunchWidget" />
+
+    <!-- Vidjet: brend gradienti, launcher burchaklari. -->
+    <style name="LaunchWidget.Root">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:background">@drawable/widget_bg</item>
+        <item name="android:clipToOutline" tools:targetApi="31">true</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">@dimen/launch_widget_padding</item>
+    </style>
+
+    <!-- Sarlavha qatori: logo, (ilova nomi), "24/7". -->
+    <style name="LaunchWidget.Header">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:orientation">horizontal</item>
+    </style>
+
+    <style name="LaunchWidget.Logo">
+        <item name="android:layout_width">14dp</item>
+        <item name="android:layout_height">16dp</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:src">@drawable/widget_logo</item>
+        <item name="android:tint">@color/launch_on_brand</item>
+    </style>
+
+    <style name="LaunchWidget.Badge">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:background">@drawable/widget_badge</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="android:maxLines">1</item>
+        <item name="android:paddingStart">6dp</item>
+        <item name="android:paddingTop">1dp</item>
+        <item name="android:paddingEnd">6dp</item>
+        <item name="android:paddingBottom">1dp</item>
+        <item name="android:text">@string/launch_247</item>
+        <item name="android:textColor">@color/launch_on_brand</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- "Tezkor amallar" tugmasi: belgi va nomi plitka o'rtasida bitta blok. -->
+    <style name="LaunchWidget.Tile">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:background">@drawable/widget_tile</item>
+        <item name="android:gravity">center</item>
+        <item name="android:orientation">vertical</item>
+        <item name="android:padding">6dp</item>
+    </style>
+
+    <style name="LaunchWidget.Tile.Strong">
+        <item name="android:background">@drawable/widget_tile_strong</item>
+    </style>
+
+    <style name="LaunchWidget.Tile.Compact">
+        <item name="android:padding">4dp</item>
+    </style>
+
+    <style name="LaunchWidget.Tile.Compact.Strong">
+        <item name="android:background">@drawable/widget_tile_strong</item>
+    </style>
+
+    <style name="LaunchWidget.TileGlyph">
+        <item name="android:layout_width">30dp</item>
+        <item name="android:layout_height">30dp</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="android:scaleType">fitCenter</item>
+        <item name="android:tint">@color/launch_on_brand</item>
+    </style>
+
+    <style name="LaunchWidget.TileGlyph.Compact">
+        <item name="android:layout_width">20dp</item>
+        <item name="android:layout_height">20dp</item>
+    </style>
+
+    <!-- Nomga doim ikki qator joy: belgilar plitkalarda bir chiziqda turadi. -->
+    <style name="LaunchWidget.TileLabel">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">6dp</item>
+        <item name="android:autoSizeMaxTextSize" tools:targetApi="26">12sp</item>
+        <item name="android:autoSizeMinTextSize" tools:targetApi="26">8sp</item>
+        <item name="android:autoSizeTextType" tools:targetApi="26">uniform</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:gravity">center</item>
+        <item name="android:lines">2</item>
+        <item name="android:textColor">@color/launch_on_brand</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="LaunchWidget.TileLabel.Compact">
+        <item name="android:layout_marginTop">3dp</item>
+        <item name="android:autoSizeMaxTextSize" tools:targetApi="26">11sp</item>
+        <item name="android:textSize">11sp</item>
+    </style>
+</resources>

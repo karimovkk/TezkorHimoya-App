@@ -1,0 +1,12 @@
+{
+  "sellerV3KitTabServices": "Мои услуги",
+  "sellerV3KitLockOrdersTitle": "Заказы откроются после проверки",
+  "sellerV3KitLockOrdersText": "Когда аккаунт пройдёт проверку, клиенты смогут оформлять у вас заказы. Завершите оставшиеся шаги.",
+  "sellerV3KitLockChatsTitle": "Сообщения откроются после проверки",
+  "sellerV3KitLockChatsText": "Когда аккаунт подтвердят, здесь будет переписка с клиентами.",
+  "sellerV3KitLockChatsClosedTitle": "Сообщения пока закрыты",
+  "sellerV3KitLockChatsClosedText": "Сообщения для вашего аккаунта временно закрыты. Если есть вопросы, напишите в поддержку.",
+  "sellerV3KitLockSupportAction": "Написать в поддержку",
+  "sellerV3KitLockAiTitle": "TH AI откроется после проверки",
+  "sellerV3KitLockAiText": "Когда ваш аккаунт пройдёт проверку, TH AI поможет с вопросами по делам и законам. Завершите оставшиеся шаги."
+}

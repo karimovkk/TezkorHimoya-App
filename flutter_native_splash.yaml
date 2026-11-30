@@ -1,0 +1,12 @@
+# Tizim ochilish ekrani: faqat oq fon. Logo animatsiyasi (SplashScreen)
+# oq ekrandan boshlanadi — tizim ekranida logo ko'rsatilmaydi.
+# Qayta yasash: dart run flutter_native_splash:create
+flutter_native_splash:
+  color: "#FFFFFF"
+  color_dark: "#FFFFFF"
+  android_12:
+    # Android 12+ markazda belgi talab qiladi — shaffof rasm beramiz.
+    image: "assets/branding/splash_blank.png"
+    color: "#FFFFFF"
+    color_dark: "#FFFFFF"
+  fullscreen: false

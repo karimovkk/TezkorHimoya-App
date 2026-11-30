@@ -1,0 +1,178 @@
+{
+  "scannerTooltip": "Hujjatni skanerlash",
+  "scannerCameraTitle": "Kameraga ruxsat berilmagan",
+  "scannerCameraLead": "Hujjatni skanerlash uchun telefon sozlamalarida Tezkor Himoyaga kamerani yoqing.",
+  "scannerCameraShort": "Kameraga ruxsat berilmagan. Uni telefon sozlamalarida yoqing",
+  "scannerOpenSettings": "Sozlamalarni ochish",
+  "scannerCameraRestricted": "Bu telefonda kamera cheklangan, shuning uchun skanerlab bo'lmaydi",
+  "scannerUnavailable": "Bu telefonda hujjat skaneri yo'q",
+  "scannerNetwork": "Skaner birinchi ochilganda yuklab olinadi. Internetni yoqib, qayta urinib ko'ring",
+  "scannerFailed": "Skanerni ochib bo'lmadi. Qayta urinib ko'ring.",
+  "scannerWriteFailed": "Sahifalarni saqlab bo'lmadi. Telefonda joy borligini tekshirib, qayta urinib ko'ring.",
+  "scannerImportFailed": "Suratlarni ochib bo'lmadi",
+  "scannerDropped": "Bitta hujjatga ko'pi bilan {max} ta sahifa olinadi. Qolganlari qo'shilmadi",
+  "@scannerDropped": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerReviewTitle": "Yangi skan",
+  "scannerPages": "{count, plural, other{{count} sahifa}}",
+  "@scannerPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerNameLabel": "Hujjat nomi",
+  "scannerDefaultName": "Skan {date}",
+  "@scannerDefaultName": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "scannerAddPage": "Sahifa qo'shish",
+  "scannerAddCamera": "Kamera bilan skanerlash",
+  "scannerAddCameraHint": "Chetlari o'zi topiladi va to'g'rilanadi",
+  "scannerAddGallery": "Galereyadan",
+  "scannerAddGalleryHint": "Suratdagi hujjat chetlari o'zi kesiladi",
+  "scannerLimit": "Bitta hujjatga ko'pi bilan {max} ta sahifa",
+  "@scannerLimit": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerWriting": "Sahifalar tayyorlanmoqda",
+  "scannerSavePdf": "PDF saqlash",
+  "scannerShare": "Ulashish",
+  "scannerView": "Ko'rish",
+  "scannerSaved": "Skan saqlandi",
+  "scannerSavedAction": "Skanerlarim",
+  "scannerSaveFailed": "Saqlab bo'lmadi. Telefonda joy borligini tekshirib, qayta urinib ko'ring.",
+  "scannerBuildFailed": "PDF tayyorlab bo'lmadi. Qayta urinib ko'ring.",
+  "scannerPageTitle": "{n}-sahifa",
+  "@scannerPageTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerPageCounter": "{page} / {total}",
+  "@scannerPageCounter": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerPageRotate": "Burish",
+  "scannerPageDelete": "O'chirish",
+  "scannerPageMoveEarlier": "Oldinga surish",
+  "scannerPageMoveLater": "Keyinga surish",
+  "scannerPageActions": "Sahifa amallari",
+  "scannerPageDeleted": "{n}-sahifa o'chirildi",
+  "@scannerPageDeleted": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerUndo": "Qaytarish",
+  "scannerDiscardTitle": "Chiqib ketasizmi?",
+  "scannerDiscardLead": "Skan saqlanmaydi. Sahifalar o'chadi va ularni qaytarib bo'lmaydi.",
+  "scannerDiscard": "Saqlamasdan chiqish",
+  "scannerKeep": "Qolish",
+  "scannerEmptyReviewTitle": "Sahifa qolmadi",
+  "scannerEmptyReviewText": "Yangi sahifa qo'shing yoki chiqib keting.",
+  "scannerListTitle": "Skanerlarim",
+  "scannerMenu": "Skanerlarim",
+  "scannerPrivacy": "Skanerlangan hujjatlar faqat shu telefonda saqlanadi. Ular Tezkor Himoyaga yuklanmaydi va zaxira nusxalariga kirmaydi.",
+  "scannerPrivacyKeep": "Ilova o'chirilsa yoki telefon almashtirilsa, ular yo'qoladi. Keraklisini «Ulashish» orqali saqlab qo'ying.",
+  "scannerEmptyTitle": "Hali skan yo'q",
+  "scannerEmptyText": "Hujjatni kamera bilan skanerlang. Chetlari o'zi to'g'rilanadi va PDF bo'ladi.",
+  "scannerEmptyNoScanner": "Bu telefonda hujjat skaneri yo'q. Skanerlangan hujjatlar shu yerda ko'rinadi.",
+  "scannerNew": "Hujjatni skanerlash",
+  "scannerRename": "Nomini o'zgartirish",
+  "scannerRenameTitle": "Skan nomi",
+  "scannerRenameEmpty": "Nom yozing",
+  "scannerRenameFailed": "Nomini o'zgartirib bo'lmadi. Qayta urinib ko'ring.",
+  "scannerDeleteTitle": "Skanni o'chirish",
+  "scannerDeleteLead": "U shu telefondan butunlay o'chadi va uni qaytarib bo'lmaydi.",
+  "scannerDeleted": "Skan o'chirildi",
+  "scannerDeleteFailed": "O'chirib bo'lmadi. Qayta urinib ko'ring.",
+  "scannerMissing": "Skan fayli topilmadi",
+  "scannerOpenFailed": "Skanni ochib bo'lmadi",
+  "scannerPdfSubtitle": "Skan",
+  "scannerTotal": "Jami: {count} ta · {size}",
+  "@scannerTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "scannerToday": "Bugun",
+  "scannerYesterday": "Kecha",
+  "scannerEditHint": "Sahifani bosib tahrirlang. Tartibni o'zgartirish uchun bosib turib suring.",
+  "scannerToolCrop": "Kesish",
+  "scannerToolFilter": "Filtr",
+  "scannerToolText": "Matn",
+  "scannerFilterOriginal": "Asl",
+  "scannerFilterAuto": "Avto",
+  "scannerFilterBright": "Yorqin",
+  "scannerFilterGray": "Kulrang",
+  "scannerFilterBw": "Oq-qora",
+  "scannerFilterAll": "Hammasiga",
+  "scannerFilterAllDone": "Filtr hamma sahifaga qo'llandi",
+  "scannerCropTitle": "Chetlarni kesish",
+  "scannerCropAuto": "Avto",
+  "scannerCropFull": "To'liq",
+  "scannerCropApply": "Qo'llash",
+  "scannerCropHint": "Burchaklarni hujjat chetlariga suring",
+  "scannerCropInvalid": "Burchaklar noto'g'ri turibdi. Ularni hujjat chetlariga qo'ying",
+  "scannerCropArea": "Kesish maydoni",
+  "scannerTextTitle": "Sahifa matni",
+  "scannerTextReading": "Matn o'qilmoqda",
+  "scannerTextEmpty": "Bu sahifada matn topilmadi",
+  "scannerTextEmptyHint": "Sahifa tiniq va to'g'ri burilganini tekshiring.",
+  "scannerTextFailed": "Matnni o'qib bo'lmadi. Qayta urinib ko'ring.",
+  "scannerTextCopy": "Nusxa olish",
+  "scannerTextCopied": "Matn nusxalandi",
+  "scannerTextNote": "Matnni tekshirib oling. Ba'zi harflar xato o'qilishi mumkin.",
+  "scannerShareLead": "Hujjatni qanday yuboramiz?",
+  "scannerSharePdf": "PDF fayl",
+  "scannerSharePdfHint": "Bitta fayl · {size}",
+  "@scannerSharePdfHint": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "scannerShareImages": "Rasmlar (JPG)",
+  "scannerShareImagesHint": "{count, plural, other{{count} ta rasm}}",
+  "@scannerShareImagesHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerRenderFailed": "Sahifani ishlab bo'lmadi. U asl holida qoldi.",
+  "scannerExportFailed": "Rasmlarni tayyorlab bo'lmadi. Qayta urinib ko'ring."
+}

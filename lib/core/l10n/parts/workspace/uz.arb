@@ -1,0 +1,324 @@
+{
+  "workspaceTitle": "Fayllarim",
+  "workspaceCaseTitle": "Ish fayllari",
+  "workspaceSearchHints": "Fayl yoki papka nomini yozing\nFayl yoki papka nomi\nQidirish",
+  "workspaceSearchClear": "Qidiruvni tozalash",
+  "workspaceFilterRecent": "So'nggilar",
+  "workspaceFilterStarred": "Yulduzchali",
+  "workspacePathLabel": "Joylashuv",
+  "workspaceStorage": "Xotira: {used} / {total}",
+  "@workspaceStorage": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceStorageAlmost": "Xotira deyarli to'ldi: {used} / {total}",
+  "@workspaceStorageAlmost": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceStorageFull": "Xotira to'ldi: {used} / {total}",
+  "@workspaceStorageFull": {
+    "placeholders": {
+      "used": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceItems": "{count, plural, =0{Bo'sh} other{{count} ta element}}",
+  "@workspaceItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceScanPending": "Tekshirilmoqda",
+  "workspaceScanBlocked": "Xavfli fayl",
+  "workspaceScanPendingOpen": "Fayl xavfsizlik tekshiruvidan o'tmoqda. Birozdan keyin oching.",
+  "workspaceScanBlockedOpen": "Fayl xavfsizlik tekshiruvidan o'tmadi. Uni ochib bo'lmaydi.",
+  "workspaceNewFolder": "Yangi papka",
+  "workspaceNewFolderLead": "Papka «{place}» ichida yaratiladi.",
+  "@workspaceNewFolderLead": {
+    "placeholders": {
+      "place": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceUpload": "Yuklash",
+  "workspaceUploadTitle": "Fayl qo'shish",
+  "workspaceUploadScan": "Hujjatni skanerlash",
+  "workspaceUploadScanHint": "Kamera bilan, PDF bo'lib saqlanadi",
+  "workspaceUploadGallery": "Galereyadan",
+  "workspaceUploadGalleryHint": "Bir nechta rasm tanlash mumkin",
+  "workspaceUploadFiles": "Fayl tanlash",
+  "workspaceUploadFilesHint": "Bir nechta fayl, har biri {mb} MB gacha",
+  "@workspaceUploadFilesHint": {
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceScanName": "Skan {date}",
+  "@workspaceScanName": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceUploading": "Yuklanmoqda · {done} / {total}",
+  "@workspaceUploading": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceUploadStop": "To'xtatish",
+  "workspaceUploaded": "{count, plural, other{{count} ta fayl yuklandi}}",
+  "@workspaceUploaded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceUploadFailed": "{count, plural, other{{count} ta fayl yuklanmadi}}",
+  "@workspaceUploadFailed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceErrQuota": "Xotira chegarasi to'ldi. Keraksiz fayllarni o'chirib, qayta urinib ko'ring.",
+  "workspaceErrType": "Bu turdagi fayl qabul qilinmaydi",
+  "workspaceErrTooBig": "Fayl {mb} MB dan katta",
+  "@workspaceErrTooBig": {
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceErrEmpty": "Fayl bo'sh",
+  "workspaceErrStopped": "To'xtatildi",
+  "workspaceErrPicker": "Faylni tanlab bo'lmadi. Qayta urinib ko'ring.",
+  "workspaceEmptyRoot": "Hali fayl yo'q",
+  "workspaceEmptyRootText": "Ish hujjatlarini shu yerda saqlang: skanerlang, galereyadan yoki telefondagi fayllardan yuklang.",
+  "workspaceEmptyFolder": "Papka bo'sh",
+  "workspaceEmptyFolderText": "Fayl yuklang yoki ichida yangi papka yarating.",
+  "workspaceRecentEmpty": "So'nggi fayllar yo'q",
+  "workspaceRecentEmptyText": "Eng oxirgi yuklangan 10 ta fayl shu yerda ko'rinadi.",
+  "workspaceStarredEmpty": "Yulduzchali fayllar yo'q",
+  "workspaceStarredEmptyText": "Muhim fayl va papkalarni «⋮» orqali yulduzcha bilan belgilang.",
+  "workspaceSearchEmpty": "«{query}» bo'yicha hech narsa topilmadi",
+  "@workspaceSearchEmpty": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceSearchEmptyText": "Boshqa so'z bilan qidirib ko'ring.",
+  "workspaceForbiddenTitle": "Hali ochilmagan",
+  "workspaceForbiddenText": "Fayllar bo'limi hisobingiz tasdiqlangandan keyin ochiladi.",
+  "workspaceActions": "Amallar",
+  "workspaceMenuShare": "Ulashish",
+  "workspaceMenuComments": "Izohlar",
+  "workspaceMenuVersions": "Versiyalar",
+  "workspaceMenuRename": "Nomini o'zgartirish",
+  "workspaceMenuStar": "Yulduzcha qo'yish",
+  "workspaceMenuUnstar": "Yulduzchani olib tashlash",
+  "workspaceMenuMove": "Boshqa papkaga ko'chirish",
+  "workspaceFolderName": "Papka nomi",
+  "workspaceFileName": "Fayl nomi",
+  "workspaceCreate": "Yaratish",
+  "workspaceNameEmpty": "Nomni yozing",
+  "workspaceMoveTitle": "Qayerga ko'chiramiz?",
+  "workspaceMoveTop": "Eng yuqori daraja",
+  "workspaceMoved": "«{name}» ko'chirildi",
+  "@workspaceMoved": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceSelectMove": "Ko'chirish",
+  "workspaceMovedMany": "{n, plural, other{{n} ta fayl ko'chirildi}}",
+  "@workspaceMovedMany": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceMovedTo": "«{name}» «{folder}» papkasiga ko'chirildi",
+  "@workspaceMovedTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "folder": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceMoveNewFolderHint": "Yaratib, shu papkaga ko'chirish",
+  "workspaceMoveSomeFailed": "{n, plural, other{{n} ta faylni ko'chirib bo'lmadi}}",
+  "@workspaceMoveSomeFailed": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceDropHere": "Shu papkaga tashlang",
+  "workspaceDeleteTitle": "«{name}» o'chirilsinmi?",
+  "@workspaceDeleteTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceDeleteFileLead": "Fayl butunlay o'chadi. Buni qaytarib bo'lmaydi.",
+  "workspaceDeleteFolderLead": "Papka ichidagi hamma narsa bilan o'chadi. Buni qaytarib bo'lmaydi.",
+  "workspaceDeleteInside": "Ichida: {list}",
+  "@workspaceDeleteInside": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceFoldersCount": "{count, plural, other{{count} ta papka}}",
+  "@workspaceFoldersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceFilesCount": "{count, plural, other{{count} ta fayl}}",
+  "@workspaceFilesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceDeleted": "«{name}» o'chirildi",
+  "@workspaceDeleted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceActionFailed": "Amalni bajarib bo'lmadi",
+  "workspaceOpenFailed": "Faylni ochib bo'lmadi",
+  "workspaceShareFailed": "Faylni ulashib bo'lmadi",
+  "workspaceOpening": "Ochilmoqda",
+  "workspaceFileTitle": "Fayl haqida",
+  "workspaceFileAdded": "Qo'shilgan: {date}",
+  "@workspaceFileAdded": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "workspaceCommentsCount": "{count, plural, =0{Hali izoh yo'q} other{{count} ta izoh}}",
+  "@workspaceCommentsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceCommentsHint": "Fayl haqida eslatma yozing",
+  "workspaceCommentsEmptyText": "Masalan: qaysi sud majlisi uchun kerak yoki mijoz nimani so'radi.",
+  "workspaceCommentAdd": "Qo'shish",
+  "workspaceVersionsCount": "{count, plural, =0{Hali versiya yo'q} other{{count} ta versiya}}",
+  "@workspaceVersionsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceVersionNumber": "{number}-versiya",
+  "@workspaceVersionNumber": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceVersionUnnamed": "Versiya",
+  "workspaceVersionAdd": "Versiyani saqlash",
+  "workspaceVersionAddLead": "Faylning hozirgi holati izoh bilan versiyalar tarixiga yoziladi.",
+  "workspaceVersionNote": "Izoh (ixtiyoriy)",
+  "workspaceVersionSaved": "Versiya saqlandi",
+  "workspaceVersionsEmptyText": "Muhim o'zgarishdan oldin versiyani saqlab qo'ying.",
+  "workspaceSizeUnits": "B|KB|MB|GB",
+  "@workspaceSizeUnits": {
+    "description": "Fayl hajmi birliklari: bayt|kilobayt|megabayt|gigabayt (| bilan ajratilgan, tartib o'zgarmaydi)"
+  },
+  "workspaceScansFolder": "Skanerlangan hujjatlar",
+  "workspaceScansCount": "{n} ta skan · faqat shu telefonda",
+  "@workspaceScansCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceScansEmpty": "Hujjatni kamera bilan skanerlang",
+  "workspaceEmptyShowAll": "Hammasini ko'rish",
+  "workspaceClientFolderTag": "Mijoz papkasi",
+  "workspaceClientsRootTag": "Har bir mijozga alohida papka",
+  "workspaceChatFiles": "Chatdagi fayllar",
+  "workspaceChatFilesFailed": "Hozircha o'qib bo'lmadi",
+  "workspaceChatFilesEmpty": "Chatda hali fayl yo'q",
+  "workspaceChatVoices": "{count, plural, other{{count} ta ovozli}}",
+  "@workspaceChatVoices": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "workspaceChatDocs": "Hujjatlar",
+  "workspaceChatImages": "Rasmlar",
+  "workspaceChatVoicesTab": "Ovozli",
+  "workspaceChatFilesNone": "Bu turda fayl yo'q",
+  "workspaceChatFromClient": "Mijoz yubordi",
+  "workspaceChatFromMe": "Siz yubordingiz",
+  "workspaceChatVoiceNote": "Ovozli xabar",
+  "workspaceChatOpenChat": "Chatni ochish",
+  "workspaceChatTranscribing": "Matnga o'girilmoqda…",
+  "workspaceChatTranscribe": "Matnga o'girish"
+}

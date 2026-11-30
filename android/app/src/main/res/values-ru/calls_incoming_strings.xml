@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_incoming_channel">Входящие звонки</string>
+    <string name="call_incoming_channel_description">Когда приложение в фоне, входящий звонок звонит и появляется на экране.</string>
+    <string name="call_incoming_audio">Входящий аудиозвонок</string>
+    <string name="call_incoming_video">Входящий видеозвонок</string>
+    <string name="call_incoming_meeting">Приглашение на встречу</string>
+    <string name="call_incoming_support">Звонок из службы поддержки</string>
+    <string name="call_incoming_answer">Принять</string>
+    <string name="call_incoming_decline">Отклонить</string>
+    <string name="call_incoming_public">Входящий звонок</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- O'zbekcha (kirill): values-uz/call_device_strings.xml ning UzTranslit.latToCyr nusxasi.
+     values-uz o'zgarsa — shu fayl ham. Qurilma tili o'zbek (kirill) bo'lsa values-uz
+     mos kelmaydi (Android uni lotin deb hisoblaydi). -->
+<resources>
+    <string name="call_ongoing_channel">Давом этаётган қўнғироқ</string>
+    <string name="call_ongoing_channel_description">Илова фонда бўлганда қўнғироқ вақти ва бошқарув тугмалари.</string>
+    <string name="call_ongoing_audio">Аудио қўнғироқ</string>
+    <string name="call_ongoing_video">Видео қўнғироқ</string>
+    <string name="call_ongoing_muted">овозингиз ўчиқ</string>
+    <string name="call_ongoing_mute">Овозни ўчириш</string>
+    <string name="call_ongoing_unmute">Овозни ёқиш</string>
+    <string name="call_ongoing_end">Тугатиш</string>
+    <string name="call_ongoing_public">Қўнғироқ давом этмоқда</string>
+    <string name="call_ongoing_fallback_title">Қўнғироқ</string>
+</resources>

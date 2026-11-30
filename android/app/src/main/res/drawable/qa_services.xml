@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tezkor menyu belgisi (Android 7.1): oq doira, markazda brend ko'k glif.
+     tool/launch_assets.dart yasaydi — qo'lda tahrirlamang. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/launch_qa_background" />
+        </shape>
+    </item>
+    <item
+        android:bottom="80px"
+        android:left="80px"
+        android:right="80px"
+        android:top="80px">
+        <bitmap
+            android:gravity="fill"
+            android:src="@drawable/glyph_services"
+            android:tint="@color/launch_brand" />
+    </item>
+</layer-list>

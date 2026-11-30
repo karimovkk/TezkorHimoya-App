@@ -1,0 +1,14 @@
+{
+  "docFiltersCategory": "Yo'nalish",
+  "docFiltersValue": "{name}: {value}",
+  "@docFiltersValue": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  }
+}

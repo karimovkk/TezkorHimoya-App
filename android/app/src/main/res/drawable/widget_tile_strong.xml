@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ajratilgan vidjet tugmasi (Shoshilinch yordam): oq plitka. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <solid android:color="@color/launch_widget_strong" />
+    <corners android:radius="@dimen/launch_widget_inner_radius" />
+</shape>

@@ -1,0 +1,45 @@
+{
+  "newOrderArrivedTitle": "Sizga yangi buyurtma keldi",
+  "newOrderOfferTitle": "Sizga mos yangi buyurtma",
+  "newOrderSoonTitle": "Javob uchun {minutes} daqiqa qoldi",
+  "@newOrderSoonTitle": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "newOrderLater": "Keyinroq",
+  "newOrderOthers": "Yana {count} ta yangi buyurtma",
+  "@newOrderOthers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "newOrderGoneTitle": "Endi javob kerak emas",
+  "newOrderGoneText": "Buyurtma boshqa joyda hal bo'ldi",
+  "newOrderBannerTitle": "Yangi buyurtma",
+  "newOrderBannerOpen": "Ko'rish",
+  "newOrderUrgentTitle": "Sizga Tezkor so'rov biriktirildi",
+  "newOrderUrgentText": "Ochib, mijoz bilan bog'laning",
+  "newOrderDocTitle": "Yangi hujjat so'rovi",
+  "newOrderDocText": "Birinchi olgan advokat bajaradi",
+  "newOrderLiveAccepted": "Buyurtma qabul qilindi",
+  "newOrderLiveDeclined": "Buyurtma rad etildi",
+  "newOrderLiveTaken": "Buyurtmani boshqa mutaxassis oldi",
+  "newOrderLiveReassigned": "Buyurtma boshqa mutaxassisga o'tdi",
+  "newOrderRevokedText": "Endi bu buyurtmaga javob berish shart emas.",
+  "newOrderLiveCancelled": "Buyurtma bekor qilindi",
+  "newOrderLiveClosed": "Endi javob kerak emas",
+  "newOrderLiveMore": "+{count} buyurtma",
+  "@newOrderLiveMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "newOrderLiveAnswer": "Javob berish"
+}

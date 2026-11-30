@@ -1,0 +1,21 @@
+{
+  "callBackgroundTitle": "Background effects",
+  "callBackgroundBlurSection": "Blur",
+  "callBackgroundImageSection": "Backgrounds",
+  "callBackgroundNone": "Off",
+  "callBackgroundBlurLight": "Light",
+  "callBackgroundBlurStrong": "Strong",
+  "callBackgroundStudio": "Studio",
+  "callBackgroundOffice": "Office",
+  "callBackgroundBrand": "Blue",
+  "callBackgroundWarm": "Warm",
+  "callBackgroundOff": "Off",
+  "callBackgroundBlurLightName": "Light blur",
+  "callBackgroundBlurStrongName": "Strong blur",
+  "callBackgroundImageName": "Background: {name}",
+  "callBackgroundCameraOff": "The background turns on with your camera.",
+  "callBackgroundBackCamera": "Backgrounds work with the front camera only.",
+  "callBackgroundFailed": "Couldn't apply the background. Try again.",
+  "callBackgroundPrivate": "The background is replaced on your phone. Others don't see your room.",
+  "callBackgroundHint": "Choose a blur or a background."
+}

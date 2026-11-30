@@ -1,0 +1,19 @@
+{
+  "langNameUz": "O'zbekcha",
+  "langNameUzLatn": "Özbekça",
+  "langNameUzCyrl": "Ўзбекча",
+  "langNameRu": "Русский",
+  "langNameEn": "English",
+  "langBadgeOld": "eski",
+  "langBadgeNew": "yangi",
+  "langHintUz": "Hozirgi lotin yozuvi",
+  "langHintUzLatn": "Yangi lotin alifbosi: {letters}",
+  "@langHintUzLatn": {
+    "placeholders": {
+      "letters": {
+        "type": "String"
+      }
+    }
+  },
+  "langHintUzCyrl": "Kirill yozuvi"
+}

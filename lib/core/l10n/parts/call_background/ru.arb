@@ -1,0 +1,21 @@
+{
+  "callBackgroundTitle": "Эффекты фона",
+  "callBackgroundBlurSection": "Размытие",
+  "callBackgroundImageSection": "Фон",
+  "callBackgroundNone": "Нет",
+  "callBackgroundBlurLight": "Слабое",
+  "callBackgroundBlurStrong": "Сильное",
+  "callBackgroundStudio": "Студия",
+  "callBackgroundOffice": "Офис",
+  "callBackgroundBrand": "Синий",
+  "callBackgroundWarm": "Тёплый",
+  "callBackgroundOff": "Выключены",
+  "callBackgroundBlurLightName": "Слабое размытие",
+  "callBackgroundBlurStrongName": "Сильное размытие",
+  "callBackgroundImageName": "Фон: {name}",
+  "callBackgroundCameraOff": "Фон включится вместе с камерой.",
+  "callBackgroundBackCamera": "Фон работает только с фронтальной камерой.",
+  "callBackgroundFailed": "Не удалось применить фон. Попробуйте ещё раз.",
+  "callBackgroundPrivate": "Фон меняется на вашем телефоне. Собеседник не видит вашу комнату.",
+  "callBackgroundHint": "Выберите размытие или фон."
+}

@@ -1,0 +1,247 @@
+{
+  "sellerStatsTitle": "Natijalarim",
+  "sellerStatsClients": "Mijozlar",
+  "sellerStatsOrders": "Buyurtmalar",
+  "sellerStatsRating": "Reyting",
+  "sellerStatsRatingNew": "Yangi",
+  "sellerStatsClientsA11y": "Mijozlar: {count}. So'nggi 8 haftada yangi mijozlar: {added}",
+  "@sellerStatsClientsA11y": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "added": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsOrdersA11y": "Buyurtmalar: {count}. So'nggi 8 haftada: {recent}",
+  "@sellerStatsOrdersA11y": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      },
+      "recent": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsRatingA11y": "Reyting: {rating}. Baholar soni: {reviews}",
+  "@sellerStatsRatingA11y": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      },
+      "reviews": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsRatingNewA11y": "Reyting: hali baholanmagan",
+  "sellerStatsRatingUnknownA11y": "Reyting: hozircha ma'lumot yo'q",
+  "sellerStatsPageClientsRecent": "So'nggi 8 haftada {count} ta yangi mijoz",
+  "@sellerStatsPageClientsRecent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsPageOrdersRecent": "So'nggi 8 haftada {count} ta buyurtma",
+  "@sellerStatsPageOrdersRecent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsPageWeeksAgo": "8 hafta oldin",
+  "sellerStatsPageThisWeek": "Shu hafta",
+  "sellerStatsPageClientsList": "Mijozlaringiz",
+  "sellerStatsPageOrdersList": "Buyurtmalaringiz",
+  "sellerStatsPageClientOrders": "{count} ta buyurtma",
+  "@sellerStatsPageClientOrders": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsPageClientLast": "So'nggisi: {date}",
+  "@sellerStatsPageClientLast": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerStatsPageClientNoName": "Mijoz",
+  "sellerStatsPageClientsEmptyTitle": "Hali mijoz yo'q",
+  "sellerStatsPageClientsEmptyText": "Birinchi buyurtmani qabul qilganingizdan keyin mijozlaringiz shu yerda ko'rinadi.",
+  "sellerStatsPageOrdersEmptyTitle": "Hali buyurtma yo'q",
+  "sellerStatsPageOrdersEmptyText": "Qabul qilgan buyurtmalaringiz shu yerda ko'rinadi.",
+  "sellerStatsPageRatingNote": "Reytingni Tezkor Himoya hisoblaydi: mijozlar baholari, yakunlangan ishlar, javob tezligi va tasdiqlangan tajriba asosida.",
+  "sellerStatsPageRatingNewNote": "Mijozlar ishingizni baholay boshlagach, reyting shu yerda ko'rinadi.",
+  "sellerStatsPageCappedNote": "Ro'yxatda so'nggi {count} ta buyurtma",
+  "@sellerStatsPageCappedNote": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsPageLocked": "Natijalar hisobingiz tasdiqlangach ochiladi.",
+  "sellerStatsPageOpenA11y": "{title}: batafsil",
+  "@sellerStatsPageOpenA11y": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerStatsBreakdownTitle": "Reyting tarkibi",
+  "sellerStatsBreakdownLead": "Reyting faqat haqiqiy va yakunlangan xizmatlardan hisoblanadi. Past omillarni yaxshilasangiz, ro'yxatda yuqoriroq chiqasiz.",
+  "sellerStatsFactorClientReviews": "Mijoz baholari",
+  "sellerStatsFactorCompletion": "Yakunlangan buyurtmalar",
+  "sellerStatsFactorAcceptance": "Qabul qilish darajasi",
+  "sellerStatsFactorResponse": "Javob tezligi",
+  "sellerStatsFactorExperience": "Tasdiqlangan tajriba",
+  "sellerStatsFactorAchievements": "Tasdiqlangan yutuqlar",
+  "sellerStatsFactorSla": "Muddatlarga rioya",
+  "sellerStatsFactorComplaints": "Asosli shikoyatlar",
+  "sellerStatsFactorCancellations": "Bekor qilish va javobsizlik",
+  "sellerStatsFactorOther": "Boshqa omil",
+  "sellerStatsHintClientReviews": "Yakunlangan xizmatlardan keyingi mijoz baholari",
+  "sellerStatsHintCompletion": "Boshlangan buyurtmalardan nechtasi yakunlangan",
+  "sellerStatsHintAcceptance": "Sizga yuborilgan buyurtmalardan nechtasini qabul qilgansiz",
+  "sellerStatsHintResponse": "Yangi buyurtmaga qanchalik tez javob berasiz",
+  "sellerStatsHintExperience": "Call-markaz tasdiqlagan kategoriya tajribasi",
+  "sellerStatsHintAchievements": "Call-markaz tasdiqlagan to'liq va qisman yutuqlar",
+  "sellerStatsWeight": "ulushi {percent}",
+  "@sellerStatsWeight": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerStatsFactorA11y": "{factor}: 100 balldan {score}",
+  "@sellerStatsFactorA11y": {
+    "placeholders": {
+      "factor": {
+        "type": "String"
+      },
+      "score": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsColdStart": "Baholar yetarli bo'lmaguncha «Mijoz baholari» ulushi boshqa omillar bo'yicha hisoblanadi. Birinchi buyurtmalaringizni vaqtida va sifatli bajaring.",
+  "sellerStatsPenalties": "Jarimalar",
+  "sellerStatsNoPenalties": "Jarima yo'q. Asosli shikoyatlar bo'lmagan.",
+  "sellerStatsPenComplaints": "Asosli shikoyatlar: {count}",
+  "@sellerStatsPenComplaints": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsPenPointsA11y": "{points} ball olib tashlandi",
+  "@sellerStatsPenPointsA11y": {
+    "placeholders": {
+      "points": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerStatsFactsTitle": "Ko'rsatkichlar",
+  "sellerStatsRanking": "Ro'yxatdagi o'rin bali",
+  "sellerStatsRankingNote": "Mutaxassislar ro'yxatidagi o'rningiz shu balga bog'liq",
+  "sellerStatsCompleted": "Yakunlangan buyurtmalar",
+  "sellerStatsCompletedValue": "{done} / {total}",
+  "@sellerStatsCompletedValue": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsCompletedNote": "Yopilgan buyurtmalardan nechtasi yakunlangan",
+  "sellerStatsResponse": "O'rtacha javob vaqti",
+  "sellerStatsMinutes": "{count} daqiqa",
+  "@sellerStatsMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsHours": "{hours} soat",
+  "@sellerStatsHours": {
+    "placeholders": {
+      "hours": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerStatsExperience": "Tasdiqlangan tajriba",
+  "sellerStatsYears": "{years} yil",
+  "@sellerStatsYears": {
+    "placeholders": {
+      "years": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerStatsNoExperience": "Hali tasdiqlanmagan",
+  "sellerStatsCalculatedAt": "Hisoblangan: {date}",
+  "@sellerStatsCalculatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerStatsPolicy": "Reyting qoidalari v{version}",
+  "@sellerStatsPolicy": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerStatsStarsRowA11y": "{stars} yulduz: {count} ta baho",
+  "@sellerStatsStarsRowA11y": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsReply": "Sizning javobingiz",
+  "sellerStatsOverview": "Umumiy",
+  "sellerStatsTotalOrders": "Jami buyurtmalar",
+  "sellerStatsTotalRecent": "{count, plural, other{8 haftada +{count}}}",
+  "@sellerStatsTotalRecent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerStatsStageNew": "Yangi",
+  "sellerStatsStageActive": "Jarayonda",
+  "sellerStatsStageDone": "Yakunlangan",
+  "sellerStatsStageCancelled": "Bekor qilingan",
+  "sellerStatsWeekly": "Haftalik buyurtmalar",
+  "sellerStatsDoneRate": "Bajarilish",
+  "sellerStatsEmptyChart": "Hali ma'lumot yo'q",
+  "sellerStatsPeriod": "So'nggi 8 hafta"
+}

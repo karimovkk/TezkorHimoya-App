@@ -1,0 +1,142 @@
+{
+  "commonAppName": "Tezkor Himoya",
+  "commonRetry": "Qayta urinish",
+  "commonCancel": "Bekor qilish",
+  "commonConfirm": "Tasdiqlash",
+  "commonSave": "Saqlash",
+  "commonClose": "Yopish",
+  "commonBack": "Orqaga",
+  "commonNext": "Keyingi",
+  "commonDone": "Tayyor",
+  "commonContinue": "Davom etish",
+  "commonSend": "Yuborish",
+  "commonDelete": "O'chirish",
+  "commonEdit": "Tahrirlash",
+  "commonAdd": "Qo'shish",
+  "commonSearch": "Qidirish",
+  "commonFilter": "Filtr",
+  "commonApply": "Qo'llash",
+  "commonReset": "Tozalash",
+  "commonAll": "Hammasi",
+  "commonYes": "Ha",
+  "commonNo": "Yo'q",
+  "commonOk": "Yaxshi",
+  "commonLoading": "Yuklanmoqda…",
+  "commonLoadMore": "Ko'proq yuklash",
+  "commonEmpty": "Hech narsa topilmadi",
+  "commonNone": "Yo'q",
+  "commonUntitled": "Nomsiz",
+  "commonRequired": "Bu maydonni to'ldiring",
+  "commonComingSoon": "Bu imkoniyat tez orada ishga tushadi.",
+  "commonCopy": "Nusxa olish",
+  "commonCopied": "Nusxa olindi",
+  "commonDetails": "Batafsil",
+  "commonOpen": "Ochish",
+  "commonDownload": "Yuklab olish",
+  "commonAttachFile": "Fayl biriktirish",
+  "commonFile": "Fayl",
+  "commonPhone": "Telefon raqami",
+  "commonPassword": "Parol",
+  "commonPhoneInvalid": "Telefon raqamini to'liq kiriting (9 ta raqam)",
+  "commonPasswordTooShort": "Parol kamida 8 belgidan iborat bo'lsin",
+  "commonOffline": "Telefoningiz internetga ulanmagan. Wi-Fi yoki mobil internetni yoqing va qayta urinib ko'ring.",
+  "commonOfflineTitle": "Internet aloqasi yo'q",
+  "commonServerError": "Xatolik yuz berdi. Qayta urinib ko'ring.",
+  "commonServiceUnavailable": "Xizmat vaqtincha ishlamayapti. Birozdan keyin qayta urinib ko'ring.",
+  "commonRateLimited": "Juda ko'p urinish. Bir ozdan so'ng qayta urining.",
+  "commonForbidden": "Bu amal uchun ruxsat yo'q.",
+  "commonNotFound": "Ma'lumot topilmadi.",
+  "commonConflict": "Holat o'zgargan, ma'lumot yangilandi.",
+  "commonLoginRequired": "Davom etish uchun tizimga kiring.",
+  "commonFileTooBig": "Fayl ruxsat etilgan hajmdan katta.",
+  "commonUnsupportedFile": "Fayl turi qo'llab-quvvatlanmaydi yoki fayl buzilgan.",
+  "commonContactBlocked": "Platformadan tashqarida bog'lanish ma'lumotini yozish mumkin emas. Muloqotni tizim ichida davom ettiring.",
+  "commonRequestId": "So'rov ID: {id}",
+  "@commonRequestId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "commonAccessChanged": "Ruxsatlaringiz o'zgardi. Endi foydalana olmaydigan amallar yashirildi.",
+  "commonPageClosed": "Bu bo'lim hisobingiz uchun yopilgan.",
+  "commonSessionExpired": "Uzoq vaqt faollik bo'lmagani uchun sessiya tugadi. Qaytadan kiring.",
+  "commonOtpChannelUnavailable": "Tasdiqlash kodini yuborib bo'lmadi: tanlangan usul vaqtincha ishlamayapti. Birozdan so'ng qayta urinib ko'ring.",
+  "commonFeatureUnavailable": "Bu imkoniyat hisobingizda hozircha yoqilmagan.",
+  "commonWaitSeconds": "{seconds} soniyadan keyin qayta urining",
+  "@commonWaitSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "commonOpenFailed": "Faylni ochib bo'lmadi.",
+  "commonLinkFailed": "Havolani ochib bo'lmadi.",
+  "commonDiscardTitle": "O'zgarishlar saqlanmasinmi?",
+  "commonDiscardText": "Kiritgan ma'lumotlaringiz saqlanmaydi.",
+  "commonDiscardConfirm": "Saqlamasdan yopish",
+  "commonDiscardCancel": "Davom etish",
+  "commonVerified": "Tasdiqlangan",
+  "commonStatusActive": "Faol",
+  "commonStatusCompleted": "Yakunlangan",
+  "commonStatusCancelled": "Bekor qilingan",
+  "commonStatusPending": "Kutilmoqda",
+  "commonErrCategoryNotFound": "Bu kategoriya endi mavjud emas. Boshqasini tanlang.",
+  "commonErrSubcategoryNotFound": "Bu subkategoriya endi mavjud emas. Boshqasini tanlang.",
+  "commonErrSubcategoryMismatch": "Bu subkategoriya boshqa kategoriyaga tegishli. Subkategoriyani qaytadan tanlang.",
+  "commonErrExperienceDatesInvalid": "Tugash sanasi boshlanish sanasidan oldin bo'lishi mumkin emas.",
+  "commonErrExperienceFutureDate": "Sana kelajakda bo'lishi mumkin emas.",
+  "commonErrEvidenceTooLarge": "Fayl 20 MB dan katta. Kichikroq fayl tanlang.",
+  "commonErrEvidenceType": "Bu turdagi fayl qabul qilinmaydi. PDF, JPEG, PNG, WebP, DOC yoki DOCX yuklang.",
+  "commonUseWebTitle": "Veb-saytdan foydalaning",
+  "commonLanguageUz": "O'zbekcha",
+  "commonLanguageRu": "Русский",
+  "commonLanguageEn": "English",
+  "commonLanguage": "Ilova tili",
+  "commonMenu": "Menyu",
+  "commonSupport": "Yordam",
+  "commonUserId": "ID {id}",
+  "@commonUserId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "commonMenuDocuments": "Hujjat tayyorlash",
+  "commonMenuServicesGroup": "Xizmatlar",
+  "commonMenuAccountGroup": "Hisob",
+  "commonMenuHelpGroup": "Yordam va hujjatlar",
+  "commonAppVersion": "Versiya {version}",
+  "@commonAppVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "commonErrPeopleSearchClosed": "Odam qidirish hisobingiz uchun yopiq.",
+  "commonErrCallNeedsActiveOrder": "Qo'ng'iroq va uchrashuv faqat faol buyurtma chatida ochiladi. Ularda faqat shu buyurtma mijozi qatnashadi.",
+  "commonErrInviteOrderClientOnly": "Faqat shu buyurtma mijozini taklif qilish mumkin.",
+  "commonErrRegionInvalid": "Viloyatni ro'yxatdan qayta tanlang.",
+  "commonImageEditDone": "Tayyor",
+  "commonImageEditUndo": "Orqaga",
+  "commonImageEditRedo": "Qaytarish",
+  "commonImageEditCrop": "Kesish",
+  "commonImageEditRotate": "Burish",
+  "commonImageEditDraw": "Chizish",
+  "commonImageEditRedact": "Yashirish",
+  "commonImageEditFailed": "Rasmni tahrirlab bo'lmadi",
+  "commonImageEditAction": "Tahrirlash",
+  "commonProAiApproval": "Bu imkoniyat tasdiqlangan advokat va yuristlar uchun.",
+  "commonProAiReadOnly": "Chat yakunlangan. Yangi variant tayyorlanmaydi.",
+  "commonProAiMessage": "Bu xabar uchun variant tayyorlab bo'lmaydi.",
+  "commonProAiOrder": "Buyurtma topilmadi.",
+  "commonProAiInvalid": "So'rovni bajarib bo'lmadi. Ilovani yangilab ko'ring.",
+  "commonProAiFailed": "TH AI hozir javob bermadi. Qayta urinib ko'ring.",
+  "commonProcessing": "Yuborilmoqda…",
+  "commonDoneTitle": "Muvaffaqiyatli!",
+  "commonDoneNice": "Ajoyib!"
+}

@@ -1,0 +1,17 @@
+# Ilova belgisi: dart run flutter_launcher_icons
+# Manba — assets/branding/app_icon.png.
+flutter_launcher_icons:
+  image_path: "assets/branding/app_icon.png"
+  android: "launcher_icon"
+  ios: true
+  remove_alpha_ios: true
+  # iOS 18+: bosh ekran qorong'i rejimda — qorong'i belgi (2026-11-20, foydalanuvchi tanlovi:
+  # qora #1C1C20 fon, oq-ko'k qalqon), "tusli" rejimda — uning kulrang varianti.
+  # Yorug' rejimda — avvalgi oq belgi.
+  image_path_ios_dark_transparent: "assets/branding/app_icon_dark.png"
+  image_path_ios_tinted_grayscale: "assets/branding/app_icon_dark.png"
+  desaturate_tinted_to_grayscale_ios: true
+  min_sdk_android: 24
+  # Android 8+ moslashuvchan belgi: oq fon + xavfsiz zonadagi qalqon.
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/branding/app_icon_foreground.png"

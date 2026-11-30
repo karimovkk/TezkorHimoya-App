@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_ongoing_channel">Davom etayotgan qo\'ng\'iroq</string>
+    <string name="call_ongoing_channel_description">Ilova fonda bo\'lganda qo\'ng\'iroq vaqti va boshqaruv tugmalari.</string>
+    <string name="call_ongoing_audio">Audio qo\'ng\'iroq</string>
+    <string name="call_ongoing_video">Video qo\'ng\'iroq</string>
+    <string name="call_ongoing_muted">ovozingiz o\'chiq</string>
+    <string name="call_ongoing_mute">Ovozni o\'chirish</string>
+    <string name="call_ongoing_unmute">Ovozni yoqish</string>
+    <string name="call_ongoing_end">Tugatish</string>
+    <string name="call_ongoing_public">Qo\'ng\'iroq davom etmoqda</string>
+    <string name="call_ongoing_fallback_title">Qo\'ng\'iroq</string>
+</resources>

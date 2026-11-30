@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_incoming_channel">Kiruvchi qo\'ng\'iroqlar</string>
+    <string name="call_incoming_channel_description">Ilova fonda bo\'lganda kiruvchi qo\'ng\'iroq jiringlaydi va ekranda ko\'rinadi.</string>
+    <string name="call_incoming_audio">Kiruvchi audio qo\'ng\'iroq</string>
+    <string name="call_incoming_video">Kiruvchi video qo\'ng\'iroq</string>
+    <string name="call_incoming_meeting">Uchrashuvga taklif</string>
+    <string name="call_incoming_support">Yordam xizmatidan qo\'ng\'iroq</string>
+    <string name="call_incoming_answer">Qabul qilish</string>
+    <string name="call_incoming_decline">Rad etish</string>
+    <string name="call_incoming_public">Kiruvchi qo\'ng\'iroq</string>
+</resources>

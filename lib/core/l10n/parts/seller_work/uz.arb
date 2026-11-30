@@ -1,0 +1,614 @@
+{
+  "sellerWorkTitle": "So'rovlar",
+  "sellerWorkMyCases": "Mening ishlarim",
+  "sellerWorkNotAvailable": "Bu bo'lim siz uchun mavjud emas.",
+  "sellerWorkFileUnavailable": "Bu faylni ilovada ochib bo'lmaydi.",
+  "sellerWorkRemove": "Olib tashlash",
+  "sellerWorkAccept": "Qabul qilish",
+  "sellerWorkDecline": "Rad etish",
+  "sellerWorkAccepted": "Qabul qilindi",
+  "sellerWorkDeclined": "Rad etildi",
+  "sellerWorkOrderTaken": "Bu buyurtmani boshqa ijrochi oldi",
+  "sellerWorkOrderExpired": "Javob berish vaqti tugadi. Buyurtma boshqa mutaxassisga beriladi",
+  "sellerWorkOrderForbidden": "Bu buyurtma bilan ishlashga ruxsatingiz yo'q",
+  "sellerWorkRespondOver": "Javob muddati tugadi",
+  "sellerWorkDeclineLead": "Sababni tanlang. Mijoz uni ko'rmaydi, u faqat tahlil uchun.",
+  "sellerWorkDeclineNote": "Izoh (ixtiyoriy)",
+  "sellerWorkDeclineNoteRequired": "Izoh (majburiy)",
+  "sellerWorkDeclineNotePh": "Qisqacha tushuntiring…",
+  "sellerWorkReasonCapacityOrConflict": "Bandlik yoki manfaatlar to'qnashuvi",
+  "sellerWorkReasonConflictOfInterest": "Manfaatlar to'qnashuvi",
+  "sellerWorkReasonNotMySpecialization": "Ixtisosligim emas",
+  "sellerWorkReasonBusy": "Bandman",
+  "sellerWorkReasonRegionFar": "Hudud uzoq",
+  "sellerWorkReasonDocumentsInsufficient": "Hujjatlar yetarli emas",
+  "sellerWorkReasonPriorDispute": "Bu mijoz bilan avval nizo bo'lgan",
+  "sellerWorkReasonSickOrVacation": "Kasallik / ta'til",
+  "sellerWorkReasonOther": "Boshqa",
+  "sellerWorkOfferTitle": "Buyurtma taklifi",
+  "sellerWorkOfferGone": "Bu taklif endi mavjud emas",
+  "sellerWorkOfferGoneText": "Buyurtma olingan yoki yopilgan bo'lishi mumkin.",
+  "sellerWorkOpenOrder": "Buyurtmani ochish",
+  "sellerWorkFactService": "Xizmat",
+  "sellerWorkFactArea": "Yo'nalish",
+  "sellerWorkFactRegion": "Hudud",
+  "sellerWorkFactCreated": "Yaratilgan",
+  "sellerWorkFactDeadline": "Javob muddati",
+  "sellerWorkStageNew": "Yangi",
+  "sellerWorkStageActive": "Faol",
+  "sellerWorkStageCompleted": "Yakunlangan",
+  "sellerWorkEmptyTab": "Bu bo'limda hech narsa yo'q",
+  "sellerWorkOrderTitle": "Buyurtma",
+  "sellerWorkOrderMissingTitle": "Buyurtma topilmadi",
+  "sellerWorkOrderMissingText": "Hali tasdiqlanmagan buyurtmalar ijrochiga ko'rinmaydi. Buyurtma tasdiqlangach shu yerda ochiladi.",
+  "sellerWorkPhasePending": "Tasdiq kutilmoqda",
+  "sellerWorkPhaseInProgress": "Ish jarayonida",
+  "sellerWorkPhaseReview": "Bekor qilish ko'rib chiqilmoqda",
+  "sellerWorkPhaseCompleted": "Yakunlandi",
+  "sellerWorkPhaseRated": "Baholandi",
+  "sellerWorkPhaseCancelled": "Bekor qilindi",
+  "sellerWorkPhaseAccepting": "Javobingiz kutilmoqda",
+  "sellerWorkResolutionNote": "Buyurtma bo'yicha call-markaz qarori kutilmoqda.",
+  "sellerWorkStartTitle": "Ishni boshlash",
+  "sellerWorkStartWhatTitle": "Boshlaganingizda nima bo'ladi",
+  "sellerWorkStartWhatChecklist": "Nazorat ro'yxati o'zgarmaydi",
+  "sellerWorkStartWhatChat": "Xizmat chati ochiladi",
+  "sellerWorkStartWhatDeadline": "Muddat hisoblana boshlaydi",
+  "sellerWorkStartWhatNotify": "Mijozga xabar boradi",
+  "sellerWorkStartDuration": "Bajarish muddati: {duration}",
+  "@sellerWorkStartDuration": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkStartConfirmTitle": "Ishni hozir boshlaysizmi?",
+  "sellerWorkStartConfirm": "Ha, boshlash",
+  "sellerWorkStartDoneTitle": "Ish boshlandi",
+  "sellerWorkStartDoneDue": "Topshirish muddati: {date}.",
+  "@sellerWorkStartDoneDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkStartError": "Ishni boshlab bo'lmadi. Qayta urinib ko'ring.",
+  "sellerWorkDurationMinute": "{n} daqiqa",
+  "@sellerWorkDurationMinute": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkDurationHour": "{n} soat",
+  "@sellerWorkDurationHour": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkDurationDay": "{n} kun",
+  "@sellerWorkDurationDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkDurationWeek": "{n} hafta",
+  "@sellerWorkDurationWeek": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkDurationMonth": "{n} oy",
+  "@sellerWorkDurationMonth": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkDurationBusiness": "ish kunlari (dushanba–juma)",
+  "sellerWorkDurationCalendar": "kalendar kunlari",
+  "sellerWorkDurationStarts": "Muddat ijrochi ishni boshlagan paytdan hisoblanadi.",
+  "sellerWorkChecklistTitle": "Nazorat ro'yxati",
+  "sellerWorkChecklistLead": "Har bir bandni bajaring yoki sababini yozib o'tkazing. Mijoz o'zgarishlarni darhol ko'radi.",
+  "sellerWorkChecklistProgress": "{done} / {total} bajarildi",
+  "@sellerWorkChecklistProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkChecklistProgressRequired": "Majburiy: {done} / {total}",
+  "@sellerWorkChecklistProgressRequired": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkChecklistLocked": "Buyurtma yakunlangan. Nazorat ro'yxati endi o'zgarmaydi.",
+  "sellerWorkChecklistPaused": "Bekor qilish so'rovi ko'rib chiqilguncha bandlarni o'zgartirib bo'lmaydi.",
+  "sellerWorkChecklistStatusPending": "Kutilmoqda",
+  "sellerWorkChecklistStatusDone": "Bajarildi",
+  "sellerWorkChecklistStatusSkipped": "Sabab bilan o'tkazildi",
+  "sellerWorkChecklistMarkRequired": "Majburiy",
+  "sellerWorkChecklistMarkComment": "Izoh kerak",
+  "sellerWorkChecklistMarkFile": "Fayl kerak",
+  "sellerWorkChecklistMarkImage": "Rasm kerak",
+  "sellerWorkChecklistStatusLabel": "Holat",
+  "sellerWorkChecklistOptDone": "Bajarildi",
+  "sellerWorkChecklistOptSkip": "O'tkazib yuborish",
+  "sellerWorkChecklistOptPending": "Hali bajarilmagan",
+  "sellerWorkChecklistComment": "Izoh",
+  "sellerWorkChecklistCommentRequired": "Izoh (majburiy)",
+  "sellerWorkChecklistReason": "O'tkazish sababi (majburiy)",
+  "sellerWorkChecklistCommentPh": "Masalan: shartnoma tekshirildi, 3 ta xavf topildi",
+  "sellerWorkChecklistReasonPh": "Masalan: mijoz bu hujjatni taqdim etmadi",
+  "sellerWorkChecklistFiles": "Fayllar",
+  "sellerWorkChecklistImages": "Rasmlar",
+  "sellerWorkChecklistAttach": "Fayl biriktirish",
+  "sellerWorkChecklistAttachImage": "Rasm qo'shish",
+  "sellerWorkChecklistFilesHint": "Fayllar buyurtma chatiga ham joylanadi. Har biri {mb} MB gacha.",
+  "@sellerWorkChecklistFilesHint": {
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkChecklistUploadHint": "Har bir fayl {mb} MB gacha.",
+  "@sellerWorkChecklistUploadHint": {
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkChecklistNoRoom": "Fayl biriktirish uchun buyurtma chati kerak.",
+  "sellerWorkChecklistNeedReason": "Bandni o'tkazish uchun sababini yozing.",
+  "sellerWorkChecklistNeedComment": "Bu band uchun izoh majburiy.",
+  "sellerWorkChecklistNeedFile": "Bu band uchun kamida bitta fayl biriktiring.",
+  "sellerWorkChecklistNeedImage": "Bu band uchun kamida bitta rasm qo'shing.",
+  "sellerWorkChecklistNoSkipRequired": "Majburiy bandni o'tkazib yuborib bo'lmaydi. Uni bajaring.",
+  "sellerWorkChecklistSaved": "«{title}» saqlandi",
+  "@sellerWorkChecklistSaved": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkChecklistSaveError": "Bandni saqlab bo'lmadi. Qayta urinib ko'ring.",
+  "sellerWorkTooBig": "{mb} MB dan katta fayllar qo'shilmadi.",
+  "@sellerWorkTooBig": {
+    "placeholders": {
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkPausedHint": "Ish vaqtincha to'xtatilgan",
+  "sellerWorkCompleteTitle": "Ishni natija bilan yakunlash",
+  "sellerWorkCompleteLead": "Mijozga natijani yozing yoki fayl biriktiring. Yakunlangach mijozda 15 daqiqa baholash oynasi ochiladi.",
+  "sellerWorkCompleteTextLabel": "Natija matni",
+  "sellerWorkCompleteTextPh": "Masalan: maslahat o'tkazildi, yozma xulosa tayyorlandi va biriktirildi",
+  "sellerWorkCompleteFilesLabel": "Natija fayllari",
+  "sellerWorkCompleteNoRoom": "Fayl biriktirish uchun buyurtma chati ochilgan bo'lishi kerak. Hozircha faqat matn yozing.",
+  "sellerWorkCompleteFilesHint": "{n} tagacha fayl, har biri {mb} MB gacha. Fayllar buyurtma chatiga ham joylanadi.",
+  "@sellerWorkCompleteFilesHint": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "mb": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkCompleteRequired": "Yakunlash uchun natija matnini yozing yoki fayl biriktiring.",
+  "sellerWorkCompleteCaption": "Ish natijasi",
+  "sellerWorkCompleteConfirm": "Natija bilan yakunlash",
+  "sellerWorkCompleteError": "Yakunlab bo'lmadi. Qayta urinib ko'ring.",
+  "sellerWorkCompletePendingTitle": "Yakunlashdan oldin majburiy bandlarni bajaring",
+  "sellerWorkCompletePendingCount": "{n} ta majburiy band hali bajarilmagan yoki sababi bilan o'tkazilmagan.",
+  "@sellerWorkCompletePendingCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkCompleteBlockedItem": "{n}-band",
+  "@sellerWorkCompleteBlockedItem": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkCompleteDone": "Buyurtma yakunlandi",
+  "sellerWorkCompleteDoneTitle": "Natija topshirildi",
+  "sellerWorkCompleteDoneText": "Mijoz natijani ko'rib chiqib, baho beradi.",
+  "sellerWorkCancelProblemTitle": "Muammo bormi?",
+  "sellerWorkCancelProblemLead": "Ishni davom ettirib bo'lmasa, bekor qilishni so'rang. So'rovni operator ko'rib chiqadi.",
+  "sellerWorkCancelRequest": "Bekor qilishni so'rash",
+  "sellerWorkCancelDialogTitle": "Buyurtmani bekor qilishni so'rash",
+  "sellerWorkCancelDialogLead": "Boshlangan ishni o'zingiz bekor qila olmaysiz. Sababini batafsil yozing. Operator ko'rib chiqadi, qaror chiqquncha muddat to'xtab turadi.",
+  "sellerWorkCancelReasonPh": "Masalan: mijoz kerakli hujjatlarni bermayapti, 3 marta so'radim",
+  "sellerWorkCancelReasonShort": "Sababni batafsilroq yozing: kamida {n} ta belgi.",
+  "@sellerWorkCancelReasonShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkCancelSubmit": "So'rov yuborish",
+  "sellerWorkCancelReviewTitle": "Bekor qilish so'rovi ko'rib chiqilmoqda",
+  "sellerWorkCancelReviewSeller": "So'rovingiz operatorga yuborildi. Qaror chiqquncha muddat to'xtatildi.",
+  "sellerWorkCancelReviewReason": "Sabab",
+  "sellerWorkCancelReviewSent": "Yuborilgan: {date}",
+  "@sellerWorkCancelReviewSent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkCancelResolvedNote": "Operator izohi",
+  "sellerWorkOutcomeContinue": "Ish davom etadi.",
+  "sellerWorkOutcomeCancel": "Buyurtma bekor qilindi.",
+  "sellerWorkOutcomeReassign": "Buyurtma boshqa ijrochiga o'tkazildi.",
+  "sellerWorkOutcomeOther": "Qaror tafsilotlarini buyurtmada ko'ring.",
+  "sellerWorkCancelGroupChatText": "Qaror alohida chatda muhokama qilinadi. Asosiy chat o'zgarmaydi.",
+  "sellerWorkCancelOpenGroupChat": "Operator bilan chatni ochish",
+  "sellerWorkCancelDiscussionClosed": "Call-markaz muhokamani yopdi. Tarixni o'qish mumkin, yangi xabar yozib bo'lmaydi.",
+  "sellerWorkCancelDiscussionHistory": "Muhokama tarixi",
+  "sellerWorkCancelOrderTitle": "Buyurtmani bekor qilish",
+  "sellerWorkCancelOrderLead": "Buyurtma bekor qilinadi. Keyingi qadamlar haqida alohida xabar beramiz.",
+  "sellerWorkCancelOrderConfirm": "Ha, bekor qilish",
+  "sellerWorkResultTitle": "Ish natijasi",
+  "sellerWorkFactClient": "Mijoz",
+  "sellerWorkFactPhone": "Telefon",
+  "sellerWorkPhoneHidden": "Yashirilgan",
+  "sellerWorkPhoneServiceClosed": "Xizmat yakunlangach yashirildi",
+  "sellerWorkFactPackage": "Paket",
+  "sellerWorkFactChannel": "Bog'lanish",
+  "sellerWorkFactContactSpeed": "Bog'lanish tezligi",
+  "sellerWorkFactTime": "Qulay vaqt",
+  "sellerWorkFactOrdered": "Buyurtma berilgan",
+  "sellerWorkFactStarted": "Ish boshlangan",
+  "sellerWorkFactDue": "Topshirish muddati",
+  "sellerWorkFactCompleted": "Yakunlangan",
+  "sellerWorkFactDuration": "Bajarish muddati",
+  "sellerWorkChannelChat": "Chat",
+  "sellerWorkChannelAudio": "Audio qo'ng'iroq",
+  "sellerWorkChannelVideo": "Video qo'ng'iroq",
+  "sellerWorkChannelMeeting": "Uchrashuv",
+  "sellerWorkOpenChat": "Chatni ochish",
+  "sellerWorkViewChat": "Chatni ko'rish",
+  "sellerWorkUrgentEmptyTitle": "Hozircha ish yo'q",
+  "sellerWorkUrgentEmptyText": "Sizni Tezkor Advokat so'roviga biriktirishsa, shu yerda ko'rinadi.",
+  "sellerWorkUrgentUnavailable": "Tezkor ishlar siz uchun mavjud emas.",
+  "sellerWorkKindVideoConsultation": "Advokat bilan videokonsultatsiya",
+  "sellerWorkKindExpressVideoConsultation": "Shoshilinch videokonsultatsiya",
+  "sellerWorkKindTrafficAccidentConsultation": "YTH bo'yicha konsultatsiya",
+  "sellerWorkKindChatConsultation": "Chat orqali konsultatsiya",
+  "sellerWorkKindSecondOpinionSingle": "Ikkinchi fikr — yakka advokat",
+  "sellerWorkKindSecondOpinionGroup": "Ikkinchi fikr — advokatlar guruhi",
+  "sellerWorkKindUrgentConsultation": "Shoshilinch konsultatsiya",
+  "sellerWorkUrgentReadOnly": "Faqat ko'rish",
+  "sellerWorkUrgentJoinMeeting": "Uchrashuvga kirish",
+  "sellerWorkUrgentJoinPending": "Operator uchrashuvni boshlashi bilan u shu yerda ochiladi.",
+  "sellerWorkUrgentScheduledFor": "Belgilangan vaqt: {when}",
+  "@sellerWorkUrgentScheduledFor": {
+    "placeholders": {
+      "when": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkUrgentScheduledLabel": "Belgilangan vaqt",
+  "sellerWorkUrgentClientHidden": "Mijoz ismi berilmagan",
+  "sellerWorkUrgentNoNeed": "Mijoz izoh qoldirmagan",
+  "sellerWorkUrgentDirections": "Yo'nalishlar",
+  "sellerWorkUrgentAttachments": "Biriktirilgan fayllar",
+  "sellerWorkUrgentVoice": "Ovozli xabar",
+  "sellerWorkUrgentSeconds": "{n} soniya",
+  "@sellerWorkUrgentSeconds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkUrgentPanel": "Advokatlar guruhi",
+  "sellerWorkUrgentLawyerCount": "{n} ta advokat",
+  "@sellerWorkUrgentLawyerCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkUrgentOperator": "Navbatchi advokat",
+  "sellerWorkUrgentAssigned": "Biriktirilgan advokat",
+  "sellerWorkUrgentMinutes": "{n} daqiqa",
+  "@sellerWorkUrgentMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkUrgentResult": "Natija",
+  "sellerWorkUrgentNextAction": "Keyingi qadam",
+  "sellerWorkUrgentSla": "Javob muddati",
+  "sellerWorkUrgentSlaOver": "Muddat o'tdi",
+  "sellerWorkUrgentCompleteChat": "Chatni yakunlash",
+  "sellerWorkUrgentCompleteConfirm": "Chatni yakunlaysizmi? Yakunlangach, bu chatga yangi xabar yuborib bo'lmaydi.",
+  "sellerWorkUrgentCompleteSummary": "Xulosa",
+  "sellerWorkUrgentCompleteSummaryPh": "Guruh chat konsultatsiyasi yakunlandi.",
+  "sellerWorkUrgentCompleted": "Chat yakunlandi",
+  "sellerWorkUrgentJoinFailed": "Uchrashuvga ulanib bo'lmadi.",
+  "sellerWorkStatusOpenPool": "Bo'sh navbatda",
+  "sellerWorkStatusClaimed": "Olingan",
+  "sellerWorkStatusScheduled": "Rejalashtirilgan",
+  "sellerWorkStatusInProgress": "Jarayonda",
+  "sellerWorkStatusMeetingActive": "Uchrashuv ketyapti",
+  "sellerWorkStatusCompleted": "Yakunlangan",
+  "sellerWorkStatusCancelled": "Bekor qilindi",
+  "sellerWorkStatusExpired": "Muddati o'tdi",
+  "sellerWorkStatusNew": "Yangi",
+  "sellerWorkStatusActive": "Faol",
+  "sellerWorkStatusInvestigation": "Tergov",
+  "sellerWorkStatusCourt": "Sud",
+  "sellerWorkStatusAppeal": "Apellyatsiya",
+  "sellerWorkStatusArchived": "Arxivlangan",
+  "sellerWorkOrderNew": "Yangi",
+  "sellerWorkOrderWaitingInfo": "Ma'lumot kutilmoqda",
+  "sellerWorkOrderWaitingDocs": "Hujjatlar kutilmoqda",
+  "sellerWorkOrderPending": "Ijrochi javobi kutilmoqda",
+  "sellerWorkOrderCancellationReview": "Bekor qilish ko'rib chiqilmoqda",
+  "sellerWorkOrderSellerSelection": "Ijrochi tanlanmoqda",
+  "sellerWorkOrderSentToSeller": "Ijrochiga yuborildi",
+  "sellerWorkOrderAccepted": "Qabul qilindi",
+  "sellerWorkOrderStarted": "Ish boshlandi",
+  "sellerWorkOrderInProgress": "Jarayonda",
+  "sellerWorkOrderResultReady": "Natija tayyor",
+  "sellerWorkOrderQualityCheck": "Sifat tekshiruvida",
+  "sellerWorkOrderDelivered": "Topshirildi",
+  "sellerWorkOrderClientConfirmation": "Mijoz tasdig'i kutilmoqda",
+  "sellerWorkOrderCompleted": "Yakunlandi",
+  "sellerWorkOrderRated": "Baholandi",
+  "sellerWorkOrderLost": "Bekor bo'ldi",
+  "sellerWorkOrderCancelled": "Bekor qilindi",
+  "sellerWorkOrderDeclined": "Rad etildi",
+  "sellerWorkOrderResolutionRequired": "Qaror kutilmoqda",
+  "sellerWorkOrderReassigned": "Boshqa mutaxassisga o'tkazildi",
+  "sellerWorkDocTitle": "Hujjat so'rovi",
+  "sellerWorkDocEmpty": "Hozircha so'rov yo'q",
+  "sellerWorkDocEmptyText": "Mijozlar \"Advokat bilan tayyorlash\"ni tanlaganda so'rovlar shu yerda ko'rinadi.",
+  "sellerWorkDocPoolEmpty": "Hozircha ochiq so'rov yo'q.",
+  "sellerWorkDocBadgeSent": "Yuborilgan",
+  "sellerWorkDocStatusFileReady": "Hujjat tayyor",
+  "sellerWorkFlowTemplate": "Shablon bo'yicha",
+  "sellerWorkFlowScratch": "Noldan tayyorlash",
+  "sellerWorkFlowReview": "Hujjatni tekshirish",
+  "sellerWorkDocService": "Xizmat",
+  "sellerWorkDocDocument": "Hujjat",
+  "sellerWorkDocCreated": "Yaratilgan vaqt",
+  "sellerWorkDocNeed": "Mijoz ehtiyoji",
+  "sellerWorkDocAnswers": "Mijoz to'ldirgan ma'lumotlar",
+  "sellerWorkDocTemplate": "Asl shablon",
+  "sellerWorkDocNoTemplate": "Shablon fayl topilmadi",
+  "sellerWorkDocClaim": "Ishni olish",
+  "sellerWorkDocClaimedOk": "Siz oldingiz",
+  "sellerWorkDocClaimedByOther": "Bu ishni boshqa advokat allaqachon oldi.",
+  "sellerWorkDocClaimError": "Ishni olib bo'lmadi. Qayta urining.",
+  "sellerWorkDocLocked": "Muharrir yopiq",
+  "sellerWorkDocChooseFile": "Fayl tanlash",
+  "sellerWorkDocFilePlaceholder": "Fayl tanlanmagan",
+  "sellerWorkDocInvalidFileType": "Faqat DOCX fayl yuklang",
+  "sellerWorkDocFulfillSubmit": "Mijozga yuborish",
+  "sellerWorkDocFulfilled": "Hujjat mijozga yuborildi",
+  "sellerWorkDocFulfillError": "Yuborib bo'lmadi. Qayta urinib ko'ring.",
+  "sellerWorkDocEditorFile": "Qoralama fayl",
+  "sellerWorkDocSaveDraft": "Qoralamani saqlash",
+  "sellerWorkDocDraftSavedAt": "Saqlandi: {time}",
+  "@sellerWorkDocDraftSavedAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkDocDraftError": "Saqlab bo'lmadi. Qayta urining.",
+  "sellerWorkDocFinalize": "Mijozga yuborish",
+  "sellerWorkDocFinalizeConfirmText": "Hujjat mijozga yuboriladi. Davom etasizmi?",
+  "sellerWorkDocFinalizeConfirmYes": "Ha, yuborish",
+  "sellerWorkDocFinalizeSent": "Mijozga yuborildi",
+  "sellerWorkDocFinalizeError": "Yakunlab bo'lmadi. Qayta urining.",
+  "sellerWorkDocFinalizeNotesDefault": "Hujjat tayyorlandi",
+  "sellerWorkDocFinalFile": "Tayyor hujjat",
+  "sellerWorkDocNoFinalYet": "Hali yakunlangan fayl yo'q.",
+  "sellerWorkDocNeedClaimTitle": "Bu ish hali olinmagan",
+  "sellerWorkDocNeedClaimLead": "Muharrirni ochish uchun avval ishni o'zingizga oling.",
+  "sellerWorkDocBlockedTitle": "Muharrir ochilmadi",
+  "sellerWorkDocBlockedFallback": "Bu so'rov uchun muharrir yopilgan. Sababi ko'rsatilmadi. Qayta urinib ko'ring yoki yordam xizmatiga yozing.",
+  "sellerWorkDocBlockedNoSystem": "Bu hujjat uchun tizim ichidagi muharrir qo'llab-quvvatlanmaydi. Faylni yuklab olib tahrirlang va tayyor variantni yuklang.",
+  "sellerWorkDocStartMeeting": "Uchrashuv boshlash",
+  "sellerWorkDocMeetingHint": "15 daqiqalik uchrashuv, kerak bo'lsa uzaytiriladi",
+  "sellerWorkDocMeetingTitle": "Hujjat bo'yicha uchrashuv",
+  "sellerWorkDocMeetingError": "Uchrashuvni boshlab bo'lmadi.",
+  "sellerWorkCasesEmptyTitle": "Hozircha ish yo'q",
+  "sellerWorkCasesEmptyText": "Ishlaringiz shu yerda ko'rinadi.",
+  "sellerWorkCaseNotFound": "Ish topilmadi",
+  "sellerWorkCaseStatus": "Holat",
+  "sellerWorkCaseStage": "Bosqich",
+  "sellerWorkCaseStagePh": "masalan, Tergov",
+  "sellerWorkCaseNextAction": "Keyingi qadam",
+  "sellerWorkCaseNextActionPh": "Keyingi ish",
+  "sellerWorkCaseSaved": "Ish yangilandi",
+  "sellerWorkCaseSaveFailed": "Ish saqlanmadi",
+  "sellerWorkCaseReadOnly": "Bu ishni o'zgartirishga ruxsatingiz yo'q.",
+  "sellerWorkFlowEmpty": "Hali status o'zgarishlari yo'q.",
+  "sellerWorkFlowNextStep": "Keyingi qadam",
+  "sellerWorkFlowMoved": "Holat yangilandi: {status}",
+  "@sellerWorkFlowMoved": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkFlowConflict": "Bu amalni hozir bajarib bo'lmaydi. Holat allaqachon o'zgargan.",
+  "sellerWorkFlowForbidden": "Bu buyurtma holatini o'zgartirishga ruxsatingiz yo'q.",
+  "sellerWorkFlowActionStarted": "Ishni boshlash",
+  "sellerWorkFlowActionInProgress": "Jarayonda",
+  "sellerWorkFlowActionResultReady": "Natija tayyor",
+  "sellerWorkFlowActionDelivered": "Mijozga topshirish",
+  "sellerWorkFlowActionWaitingInfo": "Ma'lumot so'rash",
+  "sellerWorkFlowActionWaitingDocs": "Hujjat so'rash",
+  "sellerWorkErrAssignmentNotAccepting": "Bu buyurtmani hozir qabul qilib bo'lmaydi.",
+  "sellerWorkErrAssignmentNotDeclinable": "Bu buyurtmani endi rad etib bo'lmaydi.",
+  "sellerWorkErrDeclineReasonRequired": "Rad etish sababini tanlang.",
+  "sellerWorkErrDeadlineExpired": "Javob berish muddati tugagan.",
+  "sellerWorkErrResultRequired": "Yakunlash uchun natija matnini yozing yoki fayl biriktiring.",
+  "sellerWorkErrChecklistIncomplete": "Majburiy bandlar hali bajarilmagan. Ularni bajaring yoki sababini yozib o'tkazib yuboring, so'ng qayta yakunlang.",
+  "sellerWorkErrActiveOrderNotFound": "Bu buyurtma hozir faol emas, shuning uchun bekor qilishni so'rab bo'lmaydi. Sahifani yangilang.",
+  "sellerWorkErrReviewAlreadyOpen": "Bu buyurtma bo'yicha bekor qilish so'rovi allaqachon ochiq.",
+  "sellerWorkErrCallcenterRoleRequired": "Bu navbat faqat Call-markaz operatorlari uchun. Kirish kerak bo'lsa, administratorga murojaat qiling.",
+  "sellerWorkAreaCriminal": "Jinoiy ishlar",
+  "sellerWorkAreaEconomic": "Iqtisodiy ishlar",
+  "sellerWorkAreaCivil": "Fuqarolik ishlari",
+  "sellerWorkAreaFamily": "Oila ishlari",
+  "sellerWorkAreaLabor": "Mehnat nizolari",
+  "sellerWorkAreaAdministrative": "Ma'muriy ishlar",
+  "sellerWorkAreaTax": "Soliq nizolari",
+  "sellerWorkKindUrgent": "Tezkor",
+  "sellerWorkKindDocuments": "Hujjatlar",
+  "sellerWorkDueOn": "Topshirish: {date}",
+  "@sellerWorkDueOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkOverdue": "Muddat o'tdi",
+  "sellerWorkOverdueSince": "Muddat o'tdi: {date}",
+  "@sellerWorkOverdueSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkDeadlinePaused": "Muddat to'xtatilgan",
+  "sellerWorkLeadInProgress": "Nazorat ro'yxatini to'ldiring va tayyor natijani mijozga topshiring.",
+  "sellerWorkClientRating": "Mijoz bahosi",
+  "sellerWorkDeliverLeft": "Yakunlashdan oldin {n} ta majburiy band qoldi",
+  "@sellerWorkDeliverLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkAcceptConfirmTitle": "Buyurtmani qabul qilasizmi?",
+  "sellerWorkAcceptConfirmText": "Qabul qilsangiz, buyurtma sizga biriktiriladi va mijoz bilan xavfsiz chat ochiladi.",
+  "sellerWorkAcceptConfirmYes": "Ha, qabul qilish",
+  "sellerWorkDetailsTitle": "Tafsilotlar",
+  "sellerWorkAcceptedText": "Buyurtma sizga biriktirildi. Ishni boshlashingiz mumkin.",
+  "sellerWorkDeclinedText": "Taklif boshqa mutaxassislarga yuboriladi.",
+  "sellerWorkUrgentStepDone": "Yakunlandi",
+  "sellerWorkDocDeliveredText": "Hujjat mijozga yuborildi. U uni ilovada yuklab olishi mumkin.",
+  "sellerWorkShowLess": "Yig'ish",
+  "sellerWorkCaseDue": "Muddat: {date}",
+  "@sellerWorkCaseDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkLiveHeadline": "Javob muddati",
+  "sellerWorkLiveTitle": "Buyurtmaga javob bering",
+  "sellerWorkLiveLeft": "qoldi",
+  "sellerWorkLiveAnswered": "Javob berildi",
+  "sellerWorkLiveExpired": "Javob muddati tugadi",
+  "sellerWorkOrdersEmptyTitle": "Hali buyurtma yo'q",
+  "sellerWorkAiQuestionsTitle": "Mijozga savollar · TH AI",
+  "sellerWorkAiQuestionsSummary": "Ish uchun qaysi ma'lumot kerakligini taklif qiladi",
+  "sellerWorkAiQuestionsLead": "TH AI buyurtma bo'yicha mijozga beriladigan aniqlovchi savollarni tayyorlaydi.",
+  "sellerWorkAiQuestionsMake": "Savollarni tayyorlash",
+  "sellerWorkAiQuestionsLoading": "TH AI savollarni tayyorlamoqda. Bu 20 soniyagacha davom etishi mumkin.",
+  "sellerWorkAiQuestionsHint": "Keraklisini belgilang. Ular chatdagi yozish maydoniga tushadi, tahrirlab o'zingiz yuborasiz.",
+  "sellerWorkAiQuestionsToChat": "Chatga qo'yish · {n}",
+  "@sellerWorkAiQuestionsToChat": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerWorkUrgentPanelOthers": "Guruhdagi boshqa advokatlar: {names}",
+  "@sellerWorkUrgentPanelOthers": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkUrgentPanelYou": "{name} (siz)",
+  "@sellerWorkUrgentPanelYou": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkToastReadyTitle": "Buyurtma tasdiqlandi",
+  "sellerWorkToastReadyText": "Buyurtmani ochib, keyingi qadamni ko'ring.",
+  "sellerWorkToastReworkTitle": "Ish qayta ochildi",
+  "sellerWorkToastReworkText": "Shikoyat asosli topildi. Buyurtma «Bajarilgan»dan «Jarayonda»ga qaytdi. Ishni qayta bajaring.",
+  "sellerWorkToastComplaintClosedTitle": "Shikoyat yopildi",
+  "sellerWorkToastComplaintClosedText": "Shikoyat asossiz topildi.",
+  "sellerWorkToastComplaintOtherTitle": "Shikoyat bo'yicha qaror chiqdi",
+  "sellerWorkToastComplaintOtherText": "Qarorni buyurtma sahifasida ko'ring.",
+  "sellerWorkToastReviewCreatedTitle": "Bekor qilish so'rovi ko'rib chiqilmoqda",
+  "sellerWorkToastReviewCreatedText": "Operator so'rovni ko'rib chiqadi. Muddat to'xtatildi.",
+  "sellerWorkToastReviewResolvedTitle": "Bekor qilish so'rovi hal qilindi",
+  "sellerWorkToastReviewContinue": "Ish davom etadi.",
+  "sellerWorkToastReviewCancel": "Buyurtma bekor qilindi.",
+  "sellerWorkToastReviewReassign": "Buyurtma boshqa ijrochiga o'tkazildi.",
+  "sellerWorkToastReviewOther": "Qaror tafsilotlarini buyurtmada ko'ring.",
+  "sellerWorkToastReviewChat": "Muhokama uchun operator bilan alohida chat ochildi.",
+  "sellerWorkToastChatOpenedTitle": "Muhokama ochildi",
+  "sellerWorkToastChatOpenedText": "Call-markaz bekor qilish bo'yicha alohida muhokama ochdi.",
+  "sellerWorkToastChatClosedTitle": "Muhokama yopildi",
+  "sellerWorkToastChatClosedText": "Muhokama tarixi o'qish uchun qoldi.",
+  "sellerWorkToastReassignTitle": "Buyurtma qayta biriktirildi",
+  "sellerWorkToastReassignText": "Operator buyurtmani qayta biriktirdi. Holatini buyurtma sahifasida ko'ring.",
+  "sellerWorkPhaseReady": "Ishga tayyor",
+  "sellerWorkOrderReady": "Ishga tayyor",
+  "sellerWorkOrderPreparing": "Tasdiq kutilmoqda",
+  "sellerWorkPhoneAfterConfirm": "Buyurtma tasdiqlangach ochiladi"
+}

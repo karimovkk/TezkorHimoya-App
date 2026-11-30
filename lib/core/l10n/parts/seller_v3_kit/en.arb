@@ -1,0 +1,12 @@
+{
+  "sellerV3KitTabServices": "My services",
+  "sellerV3KitLockOrdersTitle": "Orders open after verification",
+  "sellerV3KitLockOrdersText": "Once your account is verified, clients can place orders with you. Finish the remaining steps.",
+  "sellerV3KitLockChatsTitle": "Messages open after verification",
+  "sellerV3KitLockChatsText": "Once your account is verified, you will chat with clients here.",
+  "sellerV3KitLockChatsClosedTitle": "Messages are closed for now",
+  "sellerV3KitLockChatsClosedText": "Messages are temporarily closed for your account. If you have questions, contact support.",
+  "sellerV3KitLockSupportAction": "Contact support",
+  "sellerV3KitLockAiTitle": "TH AI opens after verification",
+  "sellerV3KitLockAiText": "Once your account is verified, TH AI will help with questions about your cases and the law. Finish the remaining steps."
+}

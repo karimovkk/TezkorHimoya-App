@@ -1,0 +1,139 @@
+{
+  "sellerMeritsAchTitle": "Kasbiy yutuqlar",
+  "sellerMeritsAchFilterLabel": "Yutuqlar holati bo'yicha",
+  "sellerMeritsAchLiveAi": "Yutuq hujjatlarini dastur tekshirib bo'ldi.",
+  "sellerMeritsAchLiveReviewed": "Yutuqingiz bo'yicha qaror chiqdi.",
+  "sellerMeritsAchLiveChat": "Tekshiruvchi yutuq bo'yicha chat ochdi.",
+  "sellerMeritsPublicText": "Mijozlar ko'radigan matn",
+  "sellerMeritsYourText": "Sizning izohingiz",
+  "sellerMeritsFilesTitle": "Yuklangan hujjatlar",
+  "sellerMeritsSentOn": "Yuborildi: {date}",
+  "@sellerMeritsSentOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerMeritsDecidedOn": "Qaror: {date}",
+  "@sellerMeritsDecidedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerMeritsAchFormLead": "Tergov yoki sud bosqichida erishgan natijangizni qo'shing.",
+  "sellerMeritsAchEditLead": "Yangi versiya tekshiruvga yuboriladi. Qaror chiqquncha oldingisi ko'rinib turadi.",
+  "sellerMeritsAchPromise": "Tasdiqlangan yutuq profilingizda shaxsiy ma'lumotlarsiz chiqadi va reytingingizni oshiradi.",
+  "sellerMeritsAchCheck": "Hujjatni avval dastur tekshiradi, keyin Tezkor Himoya operatori qaror qiladi.",
+  "sellerMeritsAchWhereWhen": "Soha va sana",
+  "sellerMeritsAchStory": "Natija haqida",
+  "sellerMeritsDescLabel": "Izoh",
+  "sellerMeritsDescLeft": "Yana kamida {n} ta belgi",
+  "@sellerMeritsDescLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerMeritsDescCount": "{n} / {max}",
+  "@sellerMeritsDescCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerMeritsCategoryLoading": "Ro'yxat yuklanmoqda",
+  "sellerMeritsCategoryFailed": "Ro'yxatni yuklab bo'lmadi.",
+  "sellerMeritsAddFile": "Fayl qo'shish",
+  "sellerMeritsFilesRange": "{min}–{max} ta fayl",
+  "@sellerMeritsFilesRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerMeritsFileUploading": "Yuklanmoqda · {percent}%",
+  "@sellerMeritsFileUploading": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerMeritsFileDone": "Yuklandi",
+  "sellerMeritsRemoveFile": "Faylni olib tashlash",
+  "sellerMeritsSectionDone": "Bu qism tayyor",
+  "sellerMeritsExpTitle": "Ish tajribasi",
+  "sellerMeritsExpLead": "Har bir ish joyini alohida qo'shing. Tezkor Himoya har bir yozuvni tekshiradi.",
+  "sellerMeritsExpFilterLabel": "Tajriba turi bo'yicha",
+  "sellerMeritsExpCategorySection": "Advokatlik faoliyati",
+  "sellerMeritsExpCategoryNote": "Xizmat sohasi bo'yicha tajriba. Tasdiqlangani reytingga ta'sir qiladi.",
+  "sellerMeritsExpPreSection": "Advokatlikdan oldingi faoliyat",
+  "sellerMeritsExpPreNote": "Davlat idorasi yoki kompaniyadagi ish joylaringiz. Ular advokatlik tajribasiga qo'shilmaydi.",
+  "sellerMeritsExpLiveReviewed": "Tajribangiz bo'yicha qaror chiqdi.",
+  "sellerMeritsExpLiveChat": "Tekshiruvchi tajriba bo'yicha chat ochdi.",
+  "sellerMeritsRevisions": "{n} ta tahrir",
+  "@sellerMeritsRevisions": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerMeritsExpPendingKeeps": "Yangi tahrir tekshirilguncha avvalgi tasdiqlangan ma'lumot amal qiladi.",
+  "sellerMeritsKindTitle": "Qaysi tajribani qo'shasiz?",
+  "sellerMeritsKindLead": "Ikkala turni ham Tezkor Himoya tekshiradi.",
+  "sellerMeritsKindCategoryText": "Advokat sifatidagi ish joyingiz va lavozimlaringiz.",
+  "sellerMeritsKindPreText": "Advokat bo'lishdan oldingi tashkilot va lavozimlar.",
+  "sellerMeritsPreFormLead": "Yozuvni Tezkor Himoya tekshiradi. Hujjatlar ommaga chiqmaydi.",
+  "sellerMeritsExpArea": "Soha",
+  "sellerMeritsSubsN": "{n} ta yo'nalish",
+  "@sellerMeritsSubsN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerMeritsExpWork": "Ish joyi va lavozimlar",
+  "sellerMeritsPreWork": "Tashkilot va lavozimlar",
+  "sellerMeritsPeriodNow": "Hozir ishlayman",
+  "sellerMeritsPeriodEnded": "Ish tugagan",
+  "sellerMeritsStillHere": "Hozirgacha davom etmoqda",
+  "sellerMeritsDutiesOptional": "Vazifalar (ixtiyoriy)",
+  "sellerMeritsRemovePosition": "{n}-lavozimni olib tashlash",
+  "@sellerMeritsRemovePosition": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerMeritsDurLess": "1 oydan kam",
+  "sellerMeritsParallelNote": "Boshqa joyda bir vaqtda ishlagan bo'lsangiz, uni alohida yozuv qilib qo'shing. Ustma-ust davrlar ikki marta hisoblanmaydi.",
+  "sellerMeritsPreParallelNote": "Har bir tashkilot uchun alohida yozuv qo'shing. Ustma-ust davrlarni tizim o'zi birlashtiradi.",
+  "sellerMeritsExpStory": "Tajriba mazmuni",
+  "sellerMeritsExpStoryHint": "Bu ish joyida nima qilganingizni qisqa yozing.",
+  "sellerMeritsPreStoryHint": "Bu tashkilotdagi faoliyatingiz haqida qisqa yozing.",
+  "sellerMeritsExpFilesHint": "Majburiy emas. Mehnat daftarchasi, buyruq yoki ma'lumotnoma bo'lsa, yuklang.",
+  "sellerMeritsWhyCheck": "Tezkor Himoya hujjatni ish joyi va sanalar bilan solishtiradi.",
+  "sellerMeritsWhyPrivate": "Fayllarni faqat siz va tekshiruvchi ko'radi.",
+  "sellerMeritsWhyGain": "Tasdiqlangan tajriba profilingizga ishonchni oshiradi.",
+  "sellerMeritsEmptyHint": "Qo'shish uchun pastdagi tugmani bosing.",
+  "sellerMeritsExpWorkHint": "Tashkilotni va undagi har bir lavozimingizni sanalari bilan yozing.",
+  "sellerMeritsPreWorkHint": "Bir tashkilotda bir nechta lavozim bo'lsa, hammasini qo'shing.",
+  "sellerMeritsExpDescHint": "Masalan: 2018 yildan oilaviy nizolar bo'yicha sudlarda mijozlar vakili bo'lganman.",
+  "sellerMeritsAchDescHint": "Masalan: apellyatsiyada ayblov yengillashdi, jazo shartli bo'ldi.",
+  "sellerMeritsPreDescHint": "Masalan: prokuraturada fuqarolik ishlari bo'yicha nazorat bilan shug'ullanganman."
+}

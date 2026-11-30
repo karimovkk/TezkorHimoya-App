@@ -1,0 +1,47 @@
+{
+  "sellerHomeCalls": "Qo'ng'iroqlarim",
+  "sellerHomeCalendarEvents": "{n} ta voqea",
+  "@sellerHomeCalendarEvents": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerHomeSections": "Bo'limlar",
+  "sellerHomeInProgress": "Jarayondagi ishlar",
+  "sellerHomeSeeAll": "Barchasi",
+  "sellerHomeActiveOrders": "Faol buyurtmalar",
+  "sellerHomeMyProfile": "Profilim",
+  "sellerHomeEmptyTitle": "Hozircha ish yo'q",
+  "sellerHomeEmptyText": "Mijoz buyurtma bersa, shu yerda ko'rinadi. Xizmatlaringiz ko'rinib turganini tekshiring.",
+  "sellerHomeEmptyWaitingText": "Qabul qilgan buyurtmalaringiz shu yerda ko'rinadi.",
+  "sellerHomeEmptyCta": "Xizmatlarimni ochish",
+  "sellerHomeVerifyTitle": "Tasdiqdan o'tish",
+  "sellerHomeVerifyLead": "{total} ta qadamdan {done} tasi bajarildi. Tasdiqlangach, mijozlar sizga buyurtma bera oladi.",
+  "@sellerHomeVerifyLead": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerHomeVerifyLeadPlain": "Profilingizni to'ldiring. Tasdiqlangach, mijozlar sizga buyurtma bera oladi.",
+  "sellerHomeVerifyReadyLead": "Hamma qadamlar bajarildi. Tekshiruvga yuboring. Tasdiqlangach, mijozlar sizga buyurtma bera oladi.",
+  "sellerHomeVerifySubmittedTitle": "Hisobingiz tekshiruvda",
+  "sellerHomeVerifySubmittedLead": "Arizangiz yuborildi, 24 soat ichida ko'rib chiqiladi. Tasdiqlangach, buyurtmalar ochiladi.",
+  "sellerHomeVerifyChangesTitle": "Tuzatish kerak",
+  "sellerHomeVerifyChangesLead": "Tekshiruvchi ba'zi ma'lumotlarni tuzatishni so'radi. Tuzating va qayta yuboring.",
+  "sellerHomeStepProfileText": "Ism, hudud va o'zingiz haqingizda yozing",
+  "sellerHomeStepIdentityText": "Veb-saytda tasdiqlanadi",
+  "sellerHomeStepDocumentsAdvocate": "Advokatlik guvohnomasini yuklang",
+  "sellerHomeStepDocumentsLawyer": "Diplomni yuklang",
+  "sellerHomeStepServicesText": "Ko'rsatadigan xizmatlaringizni tanlang",
+  "sellerHomeStepSetup": "Xizmat sozlamalari",
+  "sellerHomeStepSetupText": "Veb-kabinetda yakunlanadi",
+  "sellerHomeCalendarMonth": "Butun oyni ko'rsatish",
+  "sellerHomeCalendarWeek": "Faqat shu haftani ko'rsatish"
+}

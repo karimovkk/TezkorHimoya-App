@@ -1,0 +1,38 @@
+{
+  "sosTitle": "Shoshilinch yordam",
+  "sosLead": "Hibsga olinganda, tintuv yoki sud jarayonida shoshilinch yuridik yordam kerak bo'lsa, ishonch telefonimizga qo'ng'iroq qiling.",
+  "sosCallNow": "Hoziroq qo'ng'iroq qiling",
+  "sosCallFailed": "Qo'ng'iroq qilib bo'lmadi. Raqamni qo'lda tering: {phone}",
+  "@sosCallFailed": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "sosCatArrest": "Hibsga olindi",
+  "sosCatPolice": "Politsiya chaqirdi",
+  "sosCatCourt": "Sud jarayoni",
+  "sosCatSearch": "Tintuv",
+  "sosCatContract": "Shoshilinch shartnoma",
+  "sosCatOther": "Boshqa",
+  "sosOpenChat": "Chatni ochish",
+  "sosHistoryTitle": "Murojaatlarim",
+  "sosHistoryEmpty": "Hali murojaat yo'q.",
+  "sosHistoryLawyer": "Advokat: {name}",
+  "@sosHistoryLawyer": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sosStatusRinging": "Operator chaqirilmoqda",
+  "sosStatusAssigned": "Advokat biriktirildi",
+  "sosStatusOnTheWay": "Advokat yo'lda",
+  "sosStatusArrived": "Advokat yetib keldi",
+  "sosStatusInProgress": "Jarayonda",
+  "sosStatusDone": "Yakunlandi",
+  "sosStatusCancelled": "Bekor qilindi",
+  "sosStatusClosed": "Yopildi"
+}

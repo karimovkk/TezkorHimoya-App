@@ -1,0 +1,84 @@
+{
+  "sellerWorkV3UrgentPageTitle": "Tezkor so'rov",
+  "sellerWorkV3CaseTitle": "Ish",
+  "sellerWorkV3CreatedAt": "Yaratildi: {date}",
+  "@sellerWorkV3CreatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkV3RequestedAt": "So'rov: {date}",
+  "@sellerWorkV3RequestedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkV3ClientNeed": "Mijoz so'rovi",
+  "sellerWorkV3UrgentAssigned": "Sizga biriktirildi",
+  "sellerWorkV3UrgentChatText": "Mijoz chatda javobingizni kutmoqda",
+  "sellerWorkV3UrgentScheduled": "Uchrashuv belgilandi",
+  "sellerWorkV3UrgentActive": "Konsultatsiya davom etmoqda",
+  "sellerWorkV3UrgentDone": "Konsultatsiya yakunlandi",
+  "sellerWorkV3UrgentDetails": "So'rov tafsilotlari",
+  "sellerWorkV3Channel": "Aloqa turi",
+  "sellerWorkV3MeetingLength": "Uchrashuv davomiyligi",
+  "sellerWorkV3MeetingNote": "Uchrashuv izohi",
+  "sellerWorkV3ClientPhone": "Mijoz telefoni",
+  "sellerWorkV3History": "Jarayon tarixi",
+  "sellerWorkV3Optional": "Ixtiyoriy",
+  "sellerWorkV3Note": "Izoh",
+  "sellerWorkV3Completing": "Yakunlanmoqda…",
+  "sellerWorkV3Saving": "Saqlanmoqda…",
+  "sellerWorkV3Sending": "Yuborilmoqda…",
+  "sellerWorkV3DocNew": "Yangi so'rov",
+  "sellerWorkV3DocPrepare": "Hujjatni tayyorlang",
+  "sellerWorkV3DocPrepareText": "Shablonni yuklab oling, Word'da tayyorlang va mijozga yuboring",
+  "sellerWorkV3DocLegacyText": "Tayyor DOCX ni yuklang va mijozga yuboring",
+  "sellerWorkV3DocSteps": "Hujjatni topshirish",
+  "sellerWorkV3DocStep1": "Shablonni yuklab oling",
+  "sellerWorkV3DocStep1Text": "Word'da oching va mijoz ma'lumotlari bilan to'ldiring",
+  "sellerWorkV3DocStep2": "Tayyor DOCX ni tanlang",
+  "sellerWorkV3DocStep2Text": "Faqat .docx fayl qabul qilinadi",
+  "sellerWorkV3DocStep3": "Mijozga yuboring",
+  "sellerWorkV3DocStep3Text": "Hujjat darhol mijozning ilovasida chiqadi",
+  "sellerWorkV3DocChangeFile": "Boshqa fayl tanlash",
+  "sellerWorkV3DocClientData": "Mijoz ma'lumotlari",
+  "sellerWorkV3DocMeeting": "Mijoz bilan uchrashuv",
+  "sellerWorkV3DocEditor": "Muharrirdagi hujjat",
+  "sellerWorkV3DocEditorWeb": "Veb-saytdagi muharrir",
+  "sellerWorkV3DocEditorDraft": "Matnli qoralama",
+  "sellerWorkV3DocEditorWebText": "Hujjatni veb-saytdagi muharrirda tahrirlagan bo'lsangiz, uni shu yerdan mijozga yuboring.",
+  "sellerWorkV3DocEditorDraftText": "Matnni shu yerda yozib, mijozga yuborishingiz mumkin.",
+  "sellerWorkV3Draft": "Qoralama",
+  "sellerWorkV3CaseUpdate": "Holat va bosqichni yangilash",
+  "sellerWorkV3CaseDetails": "Ish tafsilotlari",
+  "sellerWorkV3CaseOrder": "Bog'langan buyurtma",
+  "sellerWorkV3CaseOrderSummary": "Holat tarixi va keyingi qadam",
+  "sellerWorkV3CaseMoveLead": "Buyurtma holati «{status}» ga o'zgaradi.",
+  "@sellerWorkV3CaseMoveLead": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerWorkV3NextStep": "Keyingi qadam",
+  "sellerWorkV3CaseType": "Ish turi",
+  "sellerWorkV3UrgentStepRequest": "So'rov",
+  "sellerWorkV3UrgentStepMeeting": "Vaqt",
+  "sellerWorkV3UrgentStepWork": "Jarayonda",
+  "sellerWorkV3UrgentStepResult": "Natija",
+  "sellerWorkV3DocStepNew": "Yangi",
+  "sellerWorkV3DocStepTaken": "Olindi",
+  "sellerWorkV3DocStepReady": "Tayyor",
+  "sellerWorkV3DocStepSent": "Mijozda",
+  "sellerWorkV3DocEditorSend": "Shu hujjatni yuborish",
+  "sellerWorkV3CaseTools": "Majlis, vazifa va fayllar",
+  "sellerWorkV3CaseToolsSummary": "Shu ish bo'yicha kalendar, vazifalar va fayllar",
+  "sellerWorkV3CaseHearingAdd": "Sud majlisini qo'shish",
+  "sellerWorkV3CaseTasks": "Ish vazifalari"
+}

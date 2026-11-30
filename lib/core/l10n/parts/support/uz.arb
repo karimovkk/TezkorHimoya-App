@@ -1,0 +1,260 @@
+{
+  "supportTitle": "Yordam markazi",
+  "supportNewChat": "Yangi suhbat",
+  "supportActiveSection": "Faol suhbatlar",
+  "supportClosedSection": "Yakunlangan suhbatlar",
+  "supportEmptyTitle": "Operator bilan hali yozishmagansiz",
+  "supportEmptyText": "Savolingiz bo'lsa, operatorga yozing. Javob shu yerda va bildirishnomalarda ko'rinadi.",
+  "supportUnavailable": "Yordam xizmati hozircha ishlamayapti. Birozdan keyin qayta urinib ko'ring.",
+  "supportUntitled": "Operator bilan chat",
+  "supportUnread": "O'qilmagan xabarlar: {count}",
+  "@supportUnread": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "supportTeamName": "Tezkor Himoya yordam",
+  "supportOperatorSoon": "Operator tez orada ulanadi",
+  "supportReplyFast": "Odatda tez javob beramiz",
+  "supportWaitingNote": "Operator tez orada ulanadi. Javobi shu suhbatda ko'rinadi.",
+  "supportUrgent": "Shoshilinch",
+  "supportUrgentHint": "Masala kechiktirib bo'lmaydigan bo'lsa yoqing",
+  "supportOpened": "Ochilgan: {date}",
+  "@supportOpened": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "supportStatusAiHandling": "AI javob bermoqda",
+  "supportStatusWaitingOperator": "Operator kutilmoqda",
+  "supportStatusClaimed": "Operator ulandi",
+  "supportStatusTransferred": "O'tkazilgan",
+  "supportStatusWaitingConfirm": "Tasdiq kutilmoqda",
+  "supportStatusReopened": "Qayta ochilgan",
+  "supportStatusClosed": "Yakunlangan",
+  "supportStatusResolved": "Hal qilingan",
+  "supportStatusCancelled": "Bekor qilingan",
+  "supportStatusInProgress": "Jarayonda",
+  "supportStatusOpen": "Ochiq",
+  "supportStatusNew": "Yangi",
+  "supportCategoryGeneral": "Umumiy",
+  "supportCategoryMarketplace": "Advokat topish",
+  "supportCategoryDocuments": "Hujjatlar",
+  "supportCategoryUrgent": "Tezkor advokat",
+  "supportCategoryAccount": "Hisob",
+  "supportCategoryTechnical": "Texnik muammo",
+  "supportRoleOperator": "Operator",
+  "supportRoleAi": "AI instruktor",
+  "supportRoleSystem": "Tizim",
+  "supportRoleManager": "Menejer",
+  "supportRoleAdmin": "Admin",
+  "supportRoleSales": "Sotuv bo'limi",
+  "supportNewLead": "Muammoni yozing. Operator shu suhbatda javob beradi.",
+  "supportFieldCategory": "Nima haqida?",
+  "supportCategoryAuto": "Matndan aniqlansin",
+  "supportCategoryAutoHint": "Mavzuni tanlamasangiz, uni matndan aniqlaymiz.",
+  "supportCategoryDetected": "Mavzu matndan aniqlandi: {topic}",
+  "@supportCategoryDetected": {
+    "placeholders": {
+      "topic": {
+        "type": "String"
+      }
+    }
+  },
+  "supportFieldMessage": "Muammoni qisqacha yozing",
+  "supportMessageHint": "Masalan: hujjat yuklanmayapti",
+  "supportMessageTooShort": "Kamida {min} ta belgi yozing",
+  "@supportMessageTooShort": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "supportSubmit": "Chatni boshlash",
+  "supportCreated": "Suhbat ochildi: {id}",
+  "@supportCreated": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "supportCreatedPlain": "Suhbat ochildi",
+  "supportProcessText": "Murojaatingizni operatorga yetkazyapmiz.",
+  "supportDoneTitle": "Murojaat yuborildi",
+  "supportDoneText": "Murojaat raqami: {id}. Operator javobini shu suhbatda ko'rasiz.",
+  "@supportDoneText": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "supportDoneTextPlain": "Operator javobini shu suhbatda ko'rasiz.",
+  "supportFbProcessText": "Fikringizni jamoamizga yetkazyapmiz.",
+  "supportFbDoneText": "Murojaat raqami: {id}. Ko'rib chiqib, javob beramiz.",
+  "@supportFbDoneText": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "supportFbDoneTextPlain": "Ko'rib chiqib, javob beramiz.",
+  "supportLoadOlder": "Oldingi xabarlar",
+  "supportNoMessages": "Hali xabar yo'q",
+  "supportNoMessagesText": "Savolingizni yozing. Operator shu suhbatda javob beradi.",
+  "supportComposerHint": "Xabaringizni yozing…",
+  "supportToday": "Bugun",
+  "supportYesterday": "Kecha",
+  "supportClosedTitle": "Suhbat yakunlandi",
+  "supportClosedAt": "Yakunlangan vaqti: {date}",
+  "@supportClosedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "supportResolution": "Yakuniy xulosa",
+  "supportNoResolution": "Operator yakuniy xulosa qoldirmagan.",
+  "supportReopen": "Qayta ochish",
+  "supportReopenReason": "Nima hal bo'lmadi? (ixtiyoriy)",
+  "supportReopenHint": "Masalan: muammo hali ham hal bo'lmadi",
+  "supportReopenDo": "Suhbatni qayta ochish",
+  "supportReopened": "Suhbat qayta ochildi. Operatorga yozishingiz mumkin",
+  "supportReadOnly": "Bu suhbat sizga tegishli emas. Uni faqat ko'rish mumkin.",
+  "supportMissingTitle": "Suhbat topilmadi",
+  "supportMissingText": "Bu suhbat o'chirilgan yoki sizga tegishli emas.",
+  "supportFileUnavailable": "Bu faylni ilovada ochib bo'lmaydi.",
+  "supportLiveHeadline": "Yordam",
+  "supportLiveStepSent": "Yuborildi",
+  "supportLiveStepOperator": "Operator ulandi",
+  "supportLiveStepResolved": "Hal qilindi",
+  "supportLiveWaiting": "Operator kutilmoqda",
+  "supportLiveWaitingTimer": "kutilmoqda",
+  "supportLiveAi": "AI yordamchi javob bermoqda",
+  "supportLiveClaimed": "Operator ulandi",
+  "supportLiveTransferred": "Boshqa operatorga o'tkazildi",
+  "supportLiveReplied": "Operator javob berdi",
+  "supportLiveConfirm": "Yechimni tasdiqlang",
+  "supportLiveClosed": "Murojaat yakunlandi",
+  "supportCallCenter": "Qo'ng'iroq markazi",
+  "supportHoursOpen": "Hozir ish vaqti",
+  "supportHoursClosed": "Hozir ish vaqti emas",
+  "supportHoursDayOff": "Bugun dam olish kuni",
+  "supportHoursSchedule": "{days}, {start}–{end} (Toshkent vaqti)",
+  "@supportHoursSchedule": {
+    "placeholders": {
+      "days": {
+        "type": "String"
+      },
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "supportDayMon": "Du",
+  "supportDayTue": "Se",
+  "supportDayWed": "Cho",
+  "supportDayThu": "Pa",
+  "supportDayFri": "Ju",
+  "supportDaySat": "Sha",
+  "supportDaySun": "Ya",
+  "supportCallUs": "Qo'ng'iroq qilish",
+  "supportCallUsFailed": "Qo'ng'iroqni ochib bo'lmadi. Raqamni o'zingiz tering.",
+  "supportSearchHint": "Suhbatlardan qidirish",
+  "supportSearchClear": "Qidiruvni tozalash",
+  "supportSearchEmptyTitle": "Mos suhbat topilmadi",
+  "supportSearchEmptyText": "Boshqa so'z bilan qidiring yoki qidiruvni tozalang.",
+  "supportCallIncoming": "Kiruvchi qo'ng'iroq",
+  "supportCallAudio": "Operator audio qo'ng'iroq qilmoqda",
+  "supportCallVideo": "Operator video qo'ng'iroq qilmoqda",
+  "supportCallJoin": "Qo'shilish",
+  "supportCallDismiss": "Yopish",
+  "supportCallJoinFailed": "Qo'ng'iroqqa ulanib bo'lmadi. Qayta urinib ko'ring.",
+  "supportFbTitle": "Xato va takliflar",
+  "supportFbHeading": "Xato yoki taklif yuborish",
+  "supportFbLead": "Ilovada nimadir noto'g'ri ishlasa yoki g'oyangiz bo'lsa, yozing. Har bir murojaatga raqam beriladi, javob yordam bo'limiga keladi.",
+  "supportFbKind": "Murojaat turi",
+  "supportFbKindBug": "Xato",
+  "supportFbKindBugSub": "Nimadir ishlamayapti",
+  "supportFbKindIdea": "Taklif",
+  "supportFbKindIdeaSub": "Yangi g'oya yoki yaxshilash",
+  "supportFbKindOther": "Boshqa",
+  "supportFbKindOtherSub": "Savol yoki fikr",
+  "supportFbSection": "Qaysi bo'lim?",
+  "supportFbSubject": "Qisqa mavzu",
+  "supportFbSubjectHint": "Masalan: buyurtma sahifasi ochilmayapti",
+  "supportFbDetails": "Batafsil yozing",
+  "supportFbDetailsHint": "Nima qildingiz, nima kutdingiz va nima bo'ldi?",
+  "supportFbNeedSubject": "Mavzuni yozing (kamida 3 belgi)",
+  "supportFbNeedDetails": "Batafsil yozing (kamida 10 belgi)",
+  "supportFbShot": "Skrinshot (ixtiyoriy)",
+  "supportFbShotPick": "Rasm biriktiring",
+  "supportFbShotHint": "Galereyadan tanlang. Rasm siqib yuboriladi.",
+  "supportFbShotChoose": "Rasm tanlash",
+  "supportFbShotRemove": "Olib tashlash",
+  "supportFbShotBadType": "Bu rasmni ochib bo'lmadi. Boshqa rasm tanlang.",
+  "supportFbShotTooBig": "Rasm juda katta (20 MB dan ortiq).",
+  "supportFbNotify": "Javob tayyor bo'lganda bildirishnoma yuborilsin",
+  "supportFbEta": "Odatda 1 ish kunida javob beramiz.",
+  "supportFbSend": "Yuborish",
+  "supportFbClear": "Tozalash",
+  "supportFbSent": "Murojaatingiz yuborildi: {id}",
+  "@supportFbSent": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "supportFbSentPlain": "Murojaatingiz yuborildi",
+  "supportFbList": "Yuborilgan murojaatlar",
+  "supportFbListEmpty": "Hali murojaat yubormagansiz",
+  "supportFbListEmptyText": "Yuborganingizdan keyin holati va javobi shu yerda ko'rinadi.",
+  "supportFbListError": "Murojaatlarni yuklab bo'lmadi",
+  "supportFbInReview": "Ko'rib chiqilmoqda",
+  "supportFbResolved": "Hal qilindi",
+  "supportFbTipsTitle": "Yaxshi murojaat qanday yoziladi",
+  "supportFbTip1": "Qaysi sahifada va qaysi tugmani bosganingizni yozing.",
+  "supportFbTip2": "Kutgan natija va aslida nima bo'lganini ajrating.",
+  "supportFbTip3": "Iloji bo'lsa, skrinshot biriktiring. Shunda tezroq hal qilamiz.",
+  "supportFbModDashboard": "Bosh sahifa",
+  "supportFbModSos": "Shoshilinch yordam",
+  "supportFbModUrgent": "Tezkor navbatchi advokat",
+  "supportFbModUrgentSeller": "Tezkor so'rovlar",
+  "supportFbModServices": "Xizmatlar",
+  "supportFbModServicesSeller": "Xizmatlarim",
+  "supportFbModLawyers": "Mutaxassislar",
+  "supportFbModAi": "TH AI",
+  "supportFbModWorks": "Ishlarim",
+  "supportFbModOrders": "Buyurtmalar",
+  "supportFbModDocRequests": "Yuridik hujjatlarim",
+  "supportFbModDocRequestsSeller": "Hujjat so'rovlari",
+  "supportFbModMessages": "Xabarlar",
+  "supportFbModSupport": "Yordam",
+  "supportFbModProfile": "Profil",
+  "supportFbModNewOrders": "Yangi buyurtmalar",
+  "supportFbModCases": "Mening ishlarim",
+  "supportFbModClients": "Mijozlar",
+  "supportFbModCalendar": "Kalendar",
+  "supportFbModTasks": "Vazifalar",
+  "supportFbModFiles": "Fayllar",
+  "supportFbModOrganization": "Tashkilot",
+  "supportFbModDocuments": "Hujjatlar",
+  "supportFbModMeetings": "Uchrashuvlar",
+  "supportHelpTooltip": "Yordam",
+  "supportHelpTitle": "Tushunmayapsizmi?",
+  "supportHelpLead": "Operator shu sahifa bo'yicha savolingizga javob beradi.",
+  "supportHelpOperator": "Operator bilan bog'lanish",
+  "supportHelpFeedback": "Xato yoki taklif yuborish"
+}

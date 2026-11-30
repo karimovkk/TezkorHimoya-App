@@ -1,0 +1,53 @@
+{
+  "lawyerTemplatesTitle": "Hujjat shablonlari",
+  "lawyerTemplatesLead": "Tayyor shablonlar: qidiring, yo'nalishni tanlang va kerakli faylni oching.",
+  "lawyerTemplatesSearchHints": "Hujjat nomi, masalan, ariza yoki shartnoma\nHujjat nomini yozing\nQidirish",
+  "lawyerTemplatesSearchClear": "Qidiruvni tozalash",
+  "lawyerTemplatesAreas": "Yo'nalish",
+  "lawyerTemplatesCount": "{count, plural, other{{count} ta shablon}}",
+  "@lawyerTemplatesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerTemplatesCatCivil": "Fuqarolik",
+  "lawyerTemplatesCatEconomic": "Iqtisodiy",
+  "lawyerTemplatesCatAdministrative": "Ma'muriy",
+  "lawyerTemplatesCatCriminal": "Jinoyat",
+  "lawyerTemplatesLangUzCyrl": "O'zbekcha (kirill)",
+  "lawyerTemplatesLangUzLatn": "O'zbekcha (lotin)",
+  "lawyerTemplatesLangRu": "Ruscha",
+  "lawyerTemplatesLangEn": "Inglizcha",
+  "lawyerTemplatesDocx": "DOCX",
+  "lawyerTemplatesMore": "Yana {count} ta · qolgan {left}",
+  "@lawyerTemplatesMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "left": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerTemplatesMoreFailed": "Davomini yuklab bo'lmadi",
+  "lawyerTemplatesEmpty": "Hozircha shablon yo'q",
+  "lawyerTemplatesEmptyText": "Mavjud hujjat shablonlari shu yerda ko'rinadi.",
+  "lawyerTemplatesNoMatch": "«{query}» bo'yicha hech narsa topilmadi",
+  "@lawyerTemplatesNoMatch": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyerTemplatesNoMatchText": "Boshqa so'z bilan qidirib ko'ring yoki yo'nalishni o'zgartiring.",
+  "lawyerTemplatesOpenFailed": "Shablon faylini ochib bo'lmadi",
+  "lawyerTemplatesNoFile": "Bu shablonning fayli hali yo'q",
+  "lawyerTemplatesOpening": "Ochilmoqda",
+  "lawyerTemplatesSubtitle": "Shablon",
+  "lawyerTemplatesShare": "Ulashish",
+  "lawyerTemplatesShareFailed": "Faylni ulashib bo'lmadi"
+}

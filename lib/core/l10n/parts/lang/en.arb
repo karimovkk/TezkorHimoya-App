@@ -1,0 +1,12 @@
+{
+  "langNameUz": "O'zbekcha",
+  "langNameUzLatn": "Özbekça",
+  "langNameUzCyrl": "Ўзбекча",
+  "langNameRu": "Русский",
+  "langNameEn": "English",
+  "langBadgeOld": "old",
+  "langBadgeNew": "new",
+  "langHintUz": "Current Latin script",
+  "langHintUzLatn": "New Latin alphabet: {letters}",
+  "langHintUzCyrl": "Cyrillic script"
+}

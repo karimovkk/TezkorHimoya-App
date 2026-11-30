@@ -1,0 +1,26 @@
+{
+  "@@locale": "uz",
+  "sellerServicesCfgGateTitle": "{count, plural, other{{count} ta qoida qabul qilinmagan}}",
+  "@sellerServicesCfgGateTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerServicesCfgGateText": "Qabul qilmaguningizcha xizmatni yoqib bo'lmaydi.",
+  "sellerServicesCfgGateAction": "Ko'rib chiqish",
+  "sellerServicesCfgGateError": "Qoidalar holatini yuklab bo'lmadi. Xizmatni yoqayotganda u yana tekshiriladi.",
+  "sellerServicesCfgReviewLead": "Qoidalarni har bir sotuvchi o'zi qabul qiladi. Yangi versiya chiqsa, uni qabul qilmaguningizcha xizmatlarni yoqib bo'lmaydi.",
+  "sellerServicesCfgReviewDoneText": "Avval faol bo'lgan xizmatlaringiz o'zi tiklanadi.",
+  "sellerServicesCfgReviewDevice": "Qabul qilish shu qurilma nomi bilan yoziladi: {device}",
+  "@sellerServicesCfgReviewDevice": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgOwnerRulesNote": "A'zo yangi xizmat qoidalarini o'zi qabul qilishi kerak. U qabul qilmaguncha xizmatni yoqib bo'lmaydi.",
+  "sellerServicesCfgSearchHint": "Xizmatlarim ichidan qidirish"
+}

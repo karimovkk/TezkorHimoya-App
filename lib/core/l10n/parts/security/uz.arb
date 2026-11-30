@@ -1,0 +1,138 @@
+{
+  "securityTitle": "Xavfsizlik",
+  "securityStatusBoth": "2FA va ilova qulfi yoqilgan",
+  "securityStatusTfa": "2FA yoqilgan",
+  "securityStatusLock": "Ilova qulfi yoqilgan",
+  "securityStatusOff": "Himoya yoqilmagan",
+  "securityLockGroup": "Ilova qulfi",
+  "securityLockLead": "Telefoningiz boshqa birovning qo'liga tushsa ham, ilovadagi ma'lumotlaringiz yopiq qoladi.",
+  "securityPinSwitch": "PIN-kod bilan qulflash",
+  "securityPinSwitchHint": "Ilovaga kirganda 4 xonali PIN-kod so'raladi",
+  "securityBioRowFace": "Face ID bilan kirish",
+  "securityBioRowTouch": "Touch ID bilan kirish",
+  "securityBioNameFace": "Face ID",
+  "securityBioNameTouch": "Touch ID",
+  "securityBioNameFinger": "Barmoq izi bilan kirish",
+  "securityBioNameFaceUnlock": "Yuz bilan kirish",
+  "securityBioNameBoth": "Barmoq izi yoki yuz bilan kirish",
+  "securityBioNameOther": "Biometrik kirish",
+  "securityBioHint": "PIN-kodsiz, bir zumda",
+  "securityBioUnavailable": "Telefon sozlamalarida yoqilmagan yoki ruxsat berilmagan",
+  "securityBioWeak": "Bu telefondagi biometrik tasdiq yetarlicha ishonchli emas",
+  "securityBioOpenSettings": "Sozlamalarni ochish",
+  "securityAutoLock": "Avtomatik qulflash",
+  "securityAutoLockSheet": "Ilovadan chiqqach qachon qulflansin?",
+  "securityAutoLockNow": "Darhol",
+  "securityAutoLockNowHint": "Ilovadan chiqishingiz bilan",
+  "securityAutoLockMinutes": "{n, plural, other{{n} daqiqadan keyin}}",
+  "@securityAutoLockMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "securityChangePin": "PIN-kodni o'zgartirish",
+  "securityStoredNote": "PIN-kod faqat shu telefonda, himoyalangan holda saqlanadi. Hisobdan chiqsangiz, qulf o'chadi.",
+  "securityLockOffDone": "Ilova qulfi o'chirildi",
+  "securityBioEnableFailed": "Tasdiqlanmadi. Qaytadan urinib ko'ring",
+  "securitySaveFailed": "Sozlamani saqlab bo'lmadi. Qaytadan urinib ko'ring",
+  "securityLoadFailed": "Qulf sozlamalarini o'qib bo'lmadi",
+  "securityPinCreateTitle": "PIN-kod o'ylab toping",
+  "securityPinCreateText": "Faqat o'zingiz biladigan 4 ta raqam",
+  "securityPinRepeatTitle": "PIN-kodni takrorlang",
+  "securityPinRepeatText": "Adashmaslik uchun yana bir marta kiriting",
+  "securityPinMismatch": "PIN-kodlar mos kelmadi. Qaytadan o'ylab toping",
+  "securityPinWeak": "Bu PIN-kodni topish oson. Boshqasini tanlang",
+  "securityPinCurrentTitle": "Joriy PIN-kodni kiriting",
+  "securityPinNewTitle": "Yangi PIN-kod o'ylab toping",
+  "securityPinOffTitle": "Qulfni o'chirish uchun PIN-kodni kiriting",
+  "securityPinVerifyTitle": "Davom etish uchun PIN-kodni kiriting",
+  "securityPinDoneTitle": "Ilova qulfi yoqildi",
+  "securityPinDoneText": "Endi ilovaga kirganda PIN-kod so'raladi.",
+  "securityBioOfferText": "Keyingi safar kod kiritmasdan, bir zumda kirishingiz mumkin.",
+  "securityBioEnableFace": "Face ID'ni yoqish",
+  "securityBioEnableTouch": "Touch ID'ni yoqish",
+  "securityBioEnableOther": "Biometrik kirishni yoqish",
+  "securityLater": "Keyinroq",
+  "securityPinChangedTitle": "PIN-kod o'zgartirildi",
+  "securityPinChangedText": "Keyingi safar yangi PIN-kodni kiriting.",
+  "securityLockTitle": "PIN-kodni kiriting",
+  "securityLockA11y": "Ilova qulflangan",
+  "securityLockDigitsA11y": "PIN-kod: {count} / {total}",
+  "@securityLockDigitsA11y": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "securityLockVerifying": "Tekshirilmoqda",
+  "securityLockWrong": "Noto'g'ri PIN-kod",
+  "securityLockWarnSignOut": "{n, plural, =1{Oxirgi urinish: xato bo'lsa, hisobdan chiqasiz} other{Yana {n} marta xato kiritilsa, hisobdan chiqasiz}}",
+  "@securityLockWarnSignOut": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "securityLockCooldown": "Urinishlar juda ko'p. Biroz kuting",
+  "securityLockCooldownA11y": "{time} dan keyin qayta urining",
+  "@securityLockCooldownA11y": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "securityVerifyFailed": "Tekshirib bo'lmadi. Qaytadan kiriting",
+  "securityLockForgot": "PIN-kodni unutdingizmi?",
+  "securityForgotTitle": "PIN-kodni tiklash",
+  "securityForgotText": "Hisobdan chiqib, telefon raqamingiz va parolingiz bilan qayta kirasiz. Ilova qulfi o'chadi. Uni «Xavfsizlik» bo'limida qayta yoqishingiz mumkin.",
+  "securityForgotConfirm": "Chiqish va qayta kirish",
+  "securitySignedOutTitle": "Hisobdan chiqildi",
+  "securitySignedOutText": "{n, plural, other{PIN-kod {n} marta noto'g'ri kiritildi}}. Ma'lumotlaringiz himoyasi uchun hisobdan chiqildi. Telefon raqamingiz va parolingiz bilan qayta kiring.",
+  "@securitySignedOutText": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "securityGotIt": "Tushunarli",
+  "securityReadErrorTitle": "Qulfni tekshirib bo'lmadi",
+  "securityReadErrorText": "Xavfsizlik uchun hisobdan chiqib, qayta kiring.",
+  "securityBioFailed": "Tasdiqlanmadi. PIN-kodni kiriting",
+  "securityBioLocked": "{method} vaqtincha bloklangan. PIN-kodni kiriting",
+  "@securityBioLocked": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "securityBioGone": "{method} mavjud emas. PIN-kodni kiriting",
+  "@securityBioGone": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "securityBioChanged": "Telefondagi biometrik ma'lumotlar o'zgargan. Xavfsizlik uchun {method} o'chirildi. PIN-kodni kiriting.",
+  "@securityBioChanged": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "securityBioReasonUnlock": "Ilovaga kirish uchun tasdiqlang",
+  "securityBioReasonEnable": "Biometrik kirishni yoqish uchun tasdiqlang",
+  "securityBioUsePin": "PIN-kodni kiritish",
+  "securityLockIncomingCall": "Kiruvchi qo'ng'iroq. Javob berish uchun qulfni oching"
+}

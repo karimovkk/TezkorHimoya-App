@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Davom etayotgan qo'ng'iroq bildirishnomasi (calls/CallForegroundService.kt).
+     Standart — inglizcha; values-uz, values-ru — tarjimalar; values-b+uz+Cyrl —
+     values-uz ning kirill nusxasi (UzTranslit.latToCyr bilan tekshirilgan).
+     Matnlar qurilma tilida (Android resurslari). Bildirishnomada faqat
+     suhbatdosh ismi va qo'ng'iroq turi ko'rinadi. -->
+<resources>
+    <!-- Bildirishnoma kanali (sozlamalarda ko'rinadi). -->
+    <string name="call_ongoing_channel">Ongoing call</string>
+    <string name="call_ongoing_channel_description">Call timer and controls while the app is in the background.</string>
+    <!-- Ism ostidagi qator. -->
+    <string name="call_ongoing_audio">Audio call</string>
+    <string name="call_ongoing_video">Video call</string>
+    <!-- Mikrofon o'chiq bo'lsa qator oxiriga " · " bilan qo'shiladi. -->
+    <string name="call_ongoing_muted">muted</string>
+    <!-- Tugmalar (Android 12+ da "Tugatish"ni tizim o'zi yozadi). -->
+    <string name="call_ongoing_mute">Mute</string>
+    <string name="call_ongoing_unmute">Unmute</string>
+    <string name="call_ongoing_end">Hang up</string>
+    <!-- Qulf ekrani ("maxfiy matnni yashirish" yoqilgan bo'lsa) — ismsiz. -->
+    <string name="call_ongoing_public">Call in progress</string>
+    <!-- Suhbatdosh ismi kelmagan bo'lsa. -->
+    <string name="call_ongoing_fallback_title">Call</string>
+</resources>

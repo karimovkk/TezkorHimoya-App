@@ -1,0 +1,51 @@
+{
+  "transcriptQueued": "Navbatda",
+  "transcriptProcessing": "Matnga o'girilmoqda",
+  "transcriptLongNote": "Uzun yozuv bir necha daqiqa olishi mumkin. Ilovani yopsangiz ham bo'ladi. Tayyor bo'lgach xabar beramiz.",
+  "transcriptMachineNote": "Avtomatik matn. Xatolar bo'lishi mumkin.",
+  "transcriptNoSpeech": "Yozuvda nutq topilmadi.",
+  "transcriptErrUnreadable": "Yozuv buzilgan yoki formati mos emas.",
+  "transcriptErrTooLong": "Yozuv juda uzun. 4 soatgacha bo'lgan yozuv matnga o'giriladi.",
+  "transcriptErrMissing": "Yozuv endi mavjud emas.",
+  "transcriptErrStale": "Matnga o'girish juda uzoq davom etdi. Qayta urinib ko'ring.",
+  "transcriptErrBusy": "Xizmat hozir band. Birozdan keyin qayta urinib ko'ring.",
+  "transcriptErrFailed": "Matnga o'girib bo'lmadi. Qayta urinib ko'ring.",
+  "transcriptFailedTitle": "Matnga o'girib bo'lmadi",
+  "transcriptLangTitle": "Yozuv qaysi tilda?",
+  "transcriptLangAuto": "Avtomatik",
+  "transcriptLangAutoNote": "Tilni Tezkor Himoya o'zi aniqlaydi",
+  "transcriptLangUz": "O'zbekcha",
+  "transcriptLangRu": "Русский",
+  "transcriptLangHint": "Yozuv rus tilida bo'lsa, «Русский»ni tanlang.",
+  "transcriptCallTitle": "Qo'ng'iroq matni",
+  "transcriptCallAction": "Matnga o'girish",
+  "transcriptCallIntroTitle": "Qo'ng'iroq yozuvini matnga o'girish",
+  "transcriptCallIntroText": "Matnni Tezkor Himoya tayyorlaydi. Mijoz bu matnni ko'rmaydi.",
+  "transcriptErrInProgress": "Yozuv to'xtagach matnga o'girish mumkin.",
+  "transcriptBlockInProgressTitle": "Yozuv davom etmoqda",
+  "transcriptErrNotStored": "Telefonda yozilgan bo'lsa, uni «Fayllar»ga yuklang va o'sha yerda matnga o'giring.",
+  "transcriptBlockNotStoredTitle": "Yozuv hali Tezkor Himoya'da yo'q",
+  "transcriptErrForbidden": "Qo'ng'iroq matni faqat advokat va yuristlarga ochiq.",
+  "transcriptErrNotParticipant": "Siz bu qo'ng'iroq ishtirokchisi emassiz.",
+  "transcriptBlockDeniedTitle": "Ruxsat yo'q",
+  "transcriptErrCallNotFound": "Qo'ng'iroq topilmadi.",
+  "transcriptBlockNotFoundTitle": "Qo'ng'iroq topilmadi",
+  "transcriptRecheck": "Qayta tekshirish",
+  "transcriptCopy": "Nusxa olish",
+  "transcriptCopied": "Matndan nusxa olindi",
+  "transcriptShare": "Ulashish",
+  "transcriptLangNameUz": "O'zbekcha",
+  "transcriptLangNameUzCyrl": "O'zbekcha (kirill)",
+  "transcriptLangNameRu": "Ruscha",
+  "transcriptSegmentA11y": "{time}: {text}",
+  "@transcriptSegmentA11y": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "text": {
+        "type": "String"
+      }
+    }
+  }
+}

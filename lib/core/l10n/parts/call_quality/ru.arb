@@ -1,0 +1,13 @@
+{
+  "callQualityVideoPaused": "Слабый интернет, видео временно выключено",
+  "callQualityVideoBack": "Связь восстановилась, видео снова включено",
+  "callQualitySharing": "{name} показывает экран",
+  "callQualityScreenOf": "Экран: {name}",
+  "callQualityCameraOf": "Камера: {name}",
+  "callQualityZoomReset": "Исходный размер",
+  "callQualityLayoutGrid": "Сетка",
+  "callQualityLayoutSpeaker": "Докладчик",
+  "callQualityPin": "Показать крупно",
+  "callQualityUnpin": "Открепить",
+  "callQualityPinned": "Закреплено"
+}

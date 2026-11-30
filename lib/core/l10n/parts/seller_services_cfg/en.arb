@@ -1,0 +1,12 @@
+{
+  "@@locale": "en",
+  "sellerServicesCfgGateTitle": "{count, plural, one{{count} rule not accepted} other{{count} rules not accepted}}",
+  "sellerServicesCfgGateText": "You can't turn a service on until you accept them.",
+  "sellerServicesCfgGateAction": "Review",
+  "sellerServicesCfgGateError": "Couldn't load the rules status. It's checked again when you turn a service on.",
+  "sellerServicesCfgReviewLead": "Each seller accepts the rules personally. While a new version isn't accepted, services can't be turned on.",
+  "sellerServicesCfgReviewDoneText": "Services that were active before come back by themselves.",
+  "sellerServicesCfgReviewDevice": "Acceptance is recorded with this device name: {device}",
+  "sellerServicesCfgOwnerRulesNote": "The member has to accept new service rules personally. Until then the service can't be turned on.",
+  "sellerServicesCfgSearchHint": "Search my services"
+}

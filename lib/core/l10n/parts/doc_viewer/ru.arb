@@ -1,0 +1,17 @@
+{
+  "docViewerModePages": "Лист",
+  "docViewerModePagesAt": "Лист · {page}/{total}",
+  "docViewerModeReading": "Чтение",
+  "docViewerModeLabel": "Вид документа",
+  "docViewerPageCounter": "{page} / {total}",
+  "docViewerPages": "{count, plural, one{{count} страница} few{{count} страницы} many{{count} страниц} other{{count} страницы}}",
+  "docViewerPageOf": "Страница {page} из {total}",
+  "docViewerEmpty": "В документе нет текста",
+  "docViewerPageError": "Не удалось показать страницу",
+  "docViewerFileErrorTitle": "Не удалось открыть файл",
+  "docViewerFileUnsupported": "Файл такого типа нельзя показать в приложении.",
+  "docViewerFileEncrypted": "Файл защищён паролем.",
+  "docViewerFileDamaged": "Файл повреждён или загружен не полностью.",
+  "docViewerFileTooLarge": "Документ слишком большой для просмотра в приложении.",
+  "docViewerFileShareHint": "Чтобы открыть его в другом приложении, нажмите «Поделиться»."
+}

@@ -1,0 +1,101 @@
+{
+  "voiceTextAction": "Matnga o'girish",
+  "voiceTextLangTitle": "Ovozli xabar qaysi tilda?",
+  "voiceTextLangLead": "Matn telefonning o'zida tayyorlanadi. Ovozli xabar internetga yuborilmaydi.",
+  "voiceTextLangUz": "O'zbekcha",
+  "voiceTextLangUzLatin": "O'zbekcha (lotin)",
+  "voiceTextLangUzCyrl": "O'zbekcha (kirill)",
+  "voiceTextLangRu": "Ruscha",
+  "voiceTextLangEn": "Inglizcha",
+  "voiceTextLangSoon": "Tez orada",
+  "voiceTextLangMissing": "Bu telefonda yo'q",
+  "voiceTextLangDownload": "Bir marta yuklab olinadi",
+  "voiceTextLangSetup": "Telefon sozlamasi kerak",
+  "voiceTextLoadingAudio": "Ovozli xabar yuklanmoqda…",
+  "voiceTextModel": "{lang}: til modeli yuklanmoqda",
+  "@voiceTextModel": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceTextModelNote": "Faqat til modeli bir marta yuklanadi. Ovozli xabar internetga yuborilmaydi.",
+  "voiceTextRunning": "Matnga o'girilmoqda…",
+  "voiceTextWaitNote": "Uzun ovozli xabar bir necha daqiqa olishi mumkin.",
+  "voiceTextPercent": "{percent}%",
+  "@voiceTextPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "voiceTextQueued": "Navbatda",
+  "voiceTextOnDevice": "Telefonda o'girildi",
+  "voiceTextAutoNote": "Avtomatik matn, xatolar bo'lishi mumkin",
+  "voiceTextLowConfidence": "Matn noaniq chiqdi. Til to'g'ri tanlanganmi?",
+  "voiceTextChangeLang": "Tilni almashtirish",
+  "voiceTextHide": "Matnni yashirish",
+  "voiceTextShow": "Matnni ko'rsatish",
+  "voiceTextMore": "Ko'proq",
+  "voiceTextCopy": "Nusxa olish",
+  "voiceTextCopied": "Matndan nusxa olindi",
+  "voiceTextA11y": "Telefonda o'girildi: {text}",
+  "@voiceTextA11y": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceTextErrUzbek": "O'zbekcha nutqni matnga o'girish tez orada qo'shiladi.",
+  "voiceTextErrLang": "Bu tilni telefon matnga o'gira olmaydi.",
+  "voiceTextErrSetup": "Telefonda diktovka tili o'rnatilmagan ({lang}): Sozlamalar → Umumiy → Klaviatura → Diktovka tillari.",
+  "@voiceTextErrSetup": {
+    "placeholders": {
+      "lang": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceTextErrDictationOff": "Telefonda diktovka o'chirilgan: Sozlamalar → Umumiy → Klaviatura → «Diktovkani yoqish».",
+  "voiceTextErrModelOffline": "Til modelini yuklab olish uchun bir marta internet kerak.",
+  "voiceTextErrFormat": "Bu ovozli xabar formatini o'qib bo'lmadi.",
+  "voiceTextErrEmpty": "Ovozli xabarda nutq topilmadi.",
+  "voiceTextErrTooLong": "Ovozli xabar juda uzun. Faqat {minutes} daqiqagacha bo'lgani matnga o'giriladi.",
+  "@voiceTextErrTooLong": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "voiceTextErrPermission": "Nutqni tanishga ruxsat berilmagan.",
+  "voiceTextOpenSettings": "Sozlamalarni ochish",
+  "voiceTextErrBusy": "Telefon band. Birozdan keyin qayta urinib ko'ring.",
+  "voiceTextErrFailed": "Matnga o'girib bo'lmadi.",
+  "voiceTextLangLeadServer": "O'zbekcha va ruscha matnni Tezkor Himoya tayyorlaydi. Ovozli xabar suhbatda allaqachon saqlangan.",
+  "voiceTextByServer": "Tezkor Himoya o'girdi",
+  "voiceTextA11yServer": "Tezkor Himoya o'girdi: {text}",
+  "@voiceTextA11yServer": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceTextErrNotParticipant": "Siz bu suhbat ishtirokchisi emassiz. Shuning uchun matnga o'girib bo'lmaydi.",
+  "voiceTextErrRateLimited": "So'rovlar juda ko'p bo'ldi. Birozdan keyin qayta urinib ko'ring.",
+  "voiceTextErrSttUnavailable": "Matnga o'girish vaqtincha ishlamayapti. Birozdan keyin qayta urinib ko'ring.",
+  "voiceTextRetryIn": "Qayta urinish · {time}",
+  "@voiceTextRetryIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "voiceTextErrNotFound": "Ovozli xabar topilmadi. U o'chirilgan bo'lishi mumkin.",
+  "voiceTextErrLangRejected": "Bu tilda matnga o'girib bo'lmaydi. Boshqa tilni tanlang."
+}

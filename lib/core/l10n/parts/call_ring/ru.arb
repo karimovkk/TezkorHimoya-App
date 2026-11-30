@@ -1,0 +1,7 @@
+{
+  "callRingMissed": "Пропущенный звонок",
+  "callRingMissedFrom": "Пропущенный звонок: {name}",
+  "callRingSupport": "Служба поддержки Tezkor Himoya",
+  "callRingMeetingMissed": "Встреча продолжается. Приглашение от {name}.",
+  "callRingMeetingMissedNoName": "Встреча продолжается. Вы ещё не присоединились."
+}

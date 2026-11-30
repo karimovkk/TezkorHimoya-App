@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bosh ekran vidjeti "Shoshilinch yordam" (2×2): butun vidjet — bitta tugma
+     (SosWidgetProvider → tezkorhimoya://open?to=sos). Tepada logo va "24/7",
+     o'rtada SOS belgisi (joy kam bo'lsa kichrayadi, ko'p bo'lsa 56 dp dan oshmaydi),
+     pastda nomi va izohi. Past vidjet uchun — widget_sos_compact.xml. Matnlar XML'da
+     (@string): qurilma tili o'zgarsa launcher o'zi yangilaydi. -->
+<!-- RemoteViews: vidjetni launcher AppCompat'siz chizadi — belgi rangi faqat android:tint
+     bilan (lint taklif qiladigan app:tint bu yerda ishlamaydi). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
+    style="@style/LaunchWidget.Root"
+    tools:ignore="UseAppTint">
+
+    <LinearLayout style="@style/LaunchWidget.Header">
+
+        <ImageView style="@style/LaunchWidget.Logo" />
+
+        <FrameLayout
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView style="@style/LaunchWidget.Badge" />
+    </LinearLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="4dp"
+        android:layout_weight="1">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_gravity="start|center_vertical"
+            android:adjustViewBounds="true"
+            android:importantForAccessibility="no"
+            android:maxWidth="56dp"
+            android:scaleType="fitCenter"
+            android:src="@drawable/glyph_sos"
+            android:tint="@color/launch_on_brand" />
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autoSizeMaxTextSize="15sp"
+        android:autoSizeMinTextSize="10sp"
+        android:autoSizeTextType="uniform"
+        android:ellipsize="end"
+        android:lines="2"
+        android:text="@string/widget_sos_title"
+        android:textColor="@color/launch_on_brand"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="1dp"
+        android:autoSizeMaxTextSize="11sp"
+        android:autoSizeMinTextSize="8sp"
+        android:autoSizeTextType="uniform"
+        android:ellipsize="end"
+        android:lines="1"
+        android:text="@string/widget_sos_subtitle"
+        android:textColor="@color/launch_on_brand_soft"
+        android:textSize="11sp" />
+</LinearLayout>

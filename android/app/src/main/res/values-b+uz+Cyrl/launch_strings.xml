@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- O'zbekcha (kirill): tool/launch_assets.dart values-uz dan yasaydi — qo'lda tahrirlamang. -->
+<resources>
+    <string name="widget_sos_title">Шошилинч\nёрдам</string>
+    <string name="widget_sos_subtitle">Навбатчи адвокат</string>
+    <string name="widget_sos_label">Шошилинч ёрдам</string>
+    <string name="widget_sos_description">Навбатчи адвокатга бир босишда уланинг.</string>
+    <string name="widget_actions_label">Тезкор амаллар</string>
+    <string name="widget_actions_description">AI, шошилинч ёрдам ва тезкор адвокат — бир босишда.</string>
+    <string name="widget_ai">AI\'га савол</string>
+    <string name="widget_urgent">Тезкор\nадвокат</string>
+
+    <string name="shortcut_sos">Шошилинч ёрдам</string>
+    <string name="shortcut_ai">AI\'га савол</string>
+    <string name="shortcut_urgent">Тезкор адвокат</string>
+    <string name="shortcut_orders">Буюртмаларим</string>
+    <string name="shortcut_chats">Хабарлар</string>
+
+    <string-array name="assistant_sos">
+        <item>шошилинч ёрдам</item>
+        <item>SOS</item>
+    </string-array>
+    <string-array name="assistant_ai">
+        <item>AI</item>
+        <item>сунъий интеллект</item>
+    </string-array>
+    <string-array name="assistant_urgent">
+        <item>навбатчи адвокат</item>
+        <item>тезкор адвокат</item>
+    </string-array>
+    <string-array name="assistant_orders">
+        <item>буюртмаларим</item>
+        <item>буюртмалар</item>
+    </string-array>
+    <string-array name="assistant_chats">
+        <item>хабарлар</item>
+        <item>чатлар</item>
+    </string-array>
+</resources>

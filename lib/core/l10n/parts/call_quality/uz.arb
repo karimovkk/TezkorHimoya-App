@@ -1,0 +1,34 @@
+{
+  "callQualityVideoPaused": "Internet sust, video vaqtincha o'chirildi",
+  "callQualityVideoBack": "Internet tiklandi, video qaytdi",
+  "callQualitySharing": "{name} ekranini ko'rsatmoqda",
+  "@callQualitySharing": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callQualityScreenOf": "{name} ekrani",
+  "@callQualityScreenOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callQualityCameraOf": "{name} kamerasi",
+  "@callQualityCameraOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callQualityZoomReset": "Asl o'lcham",
+  "callQualityLayoutGrid": "Panjara ko'rinishi",
+  "callQualityLayoutSpeaker": "So'zlovchi ko'rinishi",
+  "callQualityPin": "Katta ko'rsatish",
+  "callQualityUnpin": "Mahkamlashni olib tashlash",
+  "callQualityPinned": "Mahkamlangan"
+}

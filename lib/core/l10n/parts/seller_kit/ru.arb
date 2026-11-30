@@ -1,0 +1,17 @@
+{
+  "sellerKitMenuUrgent": "Срочные запросы",
+  "sellerKitMenuDocuments": "Запросы документов",
+  "sellerKitMenuVerify": "Пройти проверку",
+  "sellerKitSourceAssignment": "Отправлено вам",
+  "sellerKitSourceOffer": "Предложение",
+  "sellerKitSourceDocument": "Запрос документа",
+  "sellerKitAnswerNow": "Ответьте",
+  "sellerKitAnswerOverText": "Теперь заказом займётся оператор",
+  "sellerKitReadOnlyTitle": "Приём заказов закрыт",
+  "sellerKitReadOnlyText": "Ответить нельзя. Когда время выйдет, заказ перейдёт к оператору",
+  "sellerKitDeclineTitle": "Почему отказываетесь?",
+  "sellerKitDeclineNoteNeeded": "Для причины «Другое» напишите комментарий",
+  "sellerKitDocHint": "Выполнит тот, кто возьмёт первым",
+  "sellerKitLiveTitle": "Встреча идёт",
+  "sellerKitLiveLead": "Клиент ждёт вас в комнате"
+}

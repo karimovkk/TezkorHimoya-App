@@ -1,0 +1,13 @@
+{
+  "coreKitReadMore": "Read more",
+  "coreKitReadLess": "Show less",
+  "coreKitNowAt": "now {time}",
+  "coreKitStepDone": "done",
+  "coreKitStepCurrent": "current step",
+  "coreKitHour": "Hour",
+  "coreKitMinute": "Minute",
+  "coreKitDay": "Day",
+  "coreKitMonth": "Month",
+  "coreKitYear": "Year",
+  "coreKitMonths": "January,February,March,April,May,June,July,August,September,October,November,December"
+}

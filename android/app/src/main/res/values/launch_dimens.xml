@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bosh ekran vidjetlari o'lchamlari. Android 12+ — tizim burchaklari
+     (values-v31/launch_dimens.xml). -->
+<resources>
+    <dimen name="launch_widget_radius">16dp</dimen>
+    <dimen name="launch_widget_inner_radius">12dp</dimen>
+    <dimen name="launch_widget_padding">12dp</dimen>
+</resources>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kiruvchi qo'ng'iroq bildirishnomasi (calls/IncomingCallNotifier.kt) — ilova fonda bo'lganda.
+     Standart — inglizcha; values-uz, values-ru — tarjimalar; values-b+uz+Cyrl — values-uz ning
+     kirill nusxasi (UzTranslit.latToCyr bilan). Matnlar qurilma tilida (Android resurslari).
+     Bildirishnomada faqat chaqiruvchining ismi va qo'ng'iroq turi ko'rinadi. -->
+<resources>
+    <!-- Ism kelmagan bo'lsa (brend, tarjima qilinmaydi). -->
+    <string name="call_incoming_brand" translatable="false">Tezkor Himoya</string>
+    <!-- Bildirishnoma kanali (sozlamalarda ko'rinadi). -->
+    <string name="call_incoming_channel">Incoming calls</string>
+    <string name="call_incoming_channel_description">Rings and shows the call on screen while the app is in the background.</string>
+    <!-- Ism ostidagi qator. -->
+    <string name="call_incoming_audio">Incoming audio call</string>
+    <string name="call_incoming_video">Incoming video call</string>
+    <string name="call_incoming_meeting">Meeting invitation</string>
+    <string name="call_incoming_support">Call from support</string>
+    <!-- Tugmalar (Android 12+ da to'liq ekranli bildirishnomada tizim o'zi yozadi). -->
+    <string name="call_incoming_answer">Accept</string>
+    <string name="call_incoming_decline">Decline</string>
+    <!-- Qulf ekrani ("maxfiy matnni yashirish" yoqilgan bo'lsa) — ismsiz. -->
+    <string name="call_incoming_public">Incoming call</string>
+</resources>

@@ -1,0 +1,229 @@
+{
+  "profileTitle": "Profil",
+  "profilePhotoUpdated": "Profil rasmi yangilandi.",
+  "profileNotSet": "Kiritilmagan",
+  "profileLoadError": "Profilni yuklab bo'lmadi",
+  "profileMenuPersonal": "Shaxsiy ma'lumotlar",
+  "profileMenuLanguage": "Til va mavzu",
+  "profileMenuOtpChannel": "Tasdiqlash kodlari",
+  "profileMenuSessions": "Faol sessiyalar",
+  "profileMenuNotifications": "Xabarnoma sozlamalari",
+  "profileMenuLegal": "Huquqiy hujjatlar",
+  "profileMenuOrders": "Xizmat buyurtmalarim",
+  "profileMenuDocumentRequests": "Yuridik hujjatlarim",
+  "profileMenuUrgentRequests": "Tezkor Advokat so'rovlarim",
+  "profileMenuReviews": "Baholash va sharhlar",
+  "profileTfaOff": "O'chirilgan",
+  "profileSignOut": "Chiqish",
+  "profileSignOutTitle": "Hisobdan chiqasizmi?",
+  "profileSignOutText": "Qayta kirish uchun telefon raqamingiz va parolingiz kerak bo'ladi.",
+  "profileDataSoon": "Hali mavjud emas",
+  "profileDataDownloadTitle": "Ma'lumotlarimni yuklab olish",
+  "profileEditTitle": "Profilni tahrirlash",
+  "profileName": "Ism",
+  "profileNamePh": "Ismingiz",
+  "profileEmail": "Email",
+  "profileEmailPh": "you@email.com",
+  "profilePhone": "Telefon",
+  "profilePhotoHint": "JPG yoki PNG, 512×512 gacha",
+  "profilePhotoRemove": "Rasmni olib tashlash",
+  "profilePhotoFailed": "Rasmni o'qib bo'lmadi. Boshqa rasm tanlang.",
+  "profileNameShort": "Kamida 2 ta harf kiriting",
+  "profileEmailInvalid": "Email noto'g'ri, masalan: ism@mail.uz",
+  "profileSaved": "Saqlandi.",
+  "profileSaveFailed": "Saqlab bo'lmadi",
+  "profileLanguageSection": "Ilova tili",
+  "profileThemeSection": "Mavzu",
+  "profileThemeSystem": "Qurilma bo'yicha",
+  "profileThemeLight": "Yorug'",
+  "profileThemeDark": "Qorong'i",
+  "profileTfaTitle": "Ikki bosqichli himoya (2FA)",
+  "profileTfaDesc": "Har kirishda tasdiq kodi siz tanlagan usulda keladi: Telegram bot, SMS, Telegram Verification Codes yoki Authenticator ilova. Shunda hisobingiz xavfsizroq bo'ladi.",
+  "profileTfaEnabledBadge": "Yoqilgan",
+  "profileTfaCurrentMethod": "Joriy usul",
+  "profileTfaMethodTotp": "Authenticator ilova",
+  "profileTfaMethodTotpText": "Kod Authenticator ilovasida (Google/Microsoft Authenticator) har 30 soniyada yangilanadi.",
+  "profileTfaMethodCode": "Bir martalik kod",
+  "profileTfaMethodCodeText": "Har kirishda 6 xonali kod «Tasdiqlash kodlari» bo'limida tanlangan usulda yuboriladi.",
+  "profileTfaMandatory": "Sizning rolingiz uchun ikki bosqichli himoya majburiy. Uni o'chirib bo'lmaydi.",
+  "profileTfaMandatoryEnable": "Sizning rolingiz uchun ikki bosqichli himoya majburiy. Uni hozir yoqing: Authenticator ilova yoki bir martalik kod orqali.",
+  "profileTfaSwitchToTotp": "Authenticator ilovaga o'tish",
+  "profileTfaDisable": "O'chirish",
+  "profileTfaDisableTitle": "2FA o'chirilsinmi?",
+  "profileTfaDisableText": "Kirishda faqat parol so'raladi.",
+  "profileTfaEnabled": "2FA yoqildi.",
+  "profileTfaDisabled": "2FA o'chirildi.",
+  "profileTfaErrStart": "Amalni bajarib bo'lmadi. Qayta urining.",
+  "profileTfaErrVerify": "Kod noto'g'ri yoki muddati o'tgan. Qayta urining.",
+  "profileTfaCodeLabel": "Sizga yuborilgan kod",
+  "profileTfaTotpSetupTitle": "Authenticator ilovasini ulash",
+  "profileTfaScanHint": "QR kodni Google Authenticator, Authy yoki shunga o'xshash ilovada skanerlang, so'ng 6 xonali kodni kiriting.",
+  "profileTfaSecretLabel": "Yoki kalitni qo'lda kiriting",
+  "profileTfaTotpCodeLabel": "Ilovadagi 6 xonali kod",
+  "profileTfaOpenInApp": "Authenticator ilovasida ochish",
+  "profileTfaQrUnavailable": "QR kodni ko'rsatib bo'lmadi. Kalitni qo'lda kiriting yoki ilovada oching.",
+  "profileTfaVerify": "Tasdiqlash",
+  "profileOtpExpiresIn": "Kod yana {time} amal qiladi",
+  "@profileOtpExpiresIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpExpired": "Kod muddati tugadi. Yangisini so'rang.",
+  "profileOtpBlockedFor": "Kodni {time} dan keyin qayta kiritish mumkin.",
+  "@profileOtpBlockedFor": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpResend": "Kodni qayta yuborish",
+  "profileOtpResendIn": "Qayta yuborish: {time}",
+  "@profileOtpResendIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpResent": "Yangi kod yuborildi. Oldingi kod endi amal qilmaydi.",
+  "profileOtpResendError": "Kodni qayta yuborib bo'lmadi. Birozdan so'ng urinib ko'ring.",
+  "profileOtpNewCode": "Yangi kod olish",
+  "profileOtpChannelDesc": "Kirish, 2FA va muhim amallar uchun kodlar qaysi usulda kelishini tanlang. Yangi usul shu usulda kelgan kodni tasdiqlaganingizdan keyingina yoqiladi.",
+  "profileOtpChannelCurrent": "Joriy usul",
+  "profileOtpChannelChoose": "Usullar",
+  "profileOtpChannelCurrentBadge": "Joriy",
+  "profileOtpChannelDefaultBadge": "Standart",
+  "profileOtpChannelPickOther": "O'zgartirish uchun boshqa usulni tanlang.",
+  "profileOtpChannelSend": "Tasdiqlash kodini yuborish",
+  "profileOtpChannelModalTitle": "Yangi usulni tasdiqlang",
+  "profileOtpChannelCodeLabel": "Tasdiqlash kodi",
+  "profileOtpChannelConfirm": "Tasdiqlash",
+  "profileOtpChannelSuccessTitle": "Usul o'zgartirildi",
+  "profileOtpChannelSuccess": "Endi tasdiqlash kodlari {method} orqali keladi.",
+  "@profileOtpChannelSuccess": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpChannelIncorrect": "Kod noto'g'ri yoki muddati o'tgan. Qayta urinib ko'ring.",
+  "profileOtpChannelNotFound": "Bu tasdiqlash so'rovi topilmadi yoki allaqachon ishlatilgan. Yangi kod so'rang.",
+  "profileOtpChannelInvalid": "Bu usulni tanlab bo'lmaydi. Boshqa usulni tanlang.",
+  "profileOtpChannelSessionExpired": "Sessiya muddati tugadi. Qaytadan kiring.",
+  "profileOtpChannelError": "Amalni bajarib bo'lmadi. Qayta urining.",
+  "profileOtpChannelNoOther": "Hozircha boshqa usul mavjud emas.",
+  "profileOtpChannelUnavailable": "{method} orqali kod yuborib bo'lmadi. Bu usul vaqtincha ishlamayapti. Boshqa usulni tanlang yoki birozdan so'ng qayta urining.",
+  "@profileOtpChannelUnavailable": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpChannelOpenBot": "Telegram botni ochish",
+  "profileOtpChannelMissing": "Bu sozlama hozircha mavjud emas.",
+  "profileOtpMethodTelegramBot": "Tezkor Himoya Telegram boti",
+  "profileOtpMethodTelegramBotDesc": "Kod Tezkor Himoya Verification Codes Telegram botidan keladi.",
+  "profileOtpMethodSms": "SMS",
+  "profileOtpMethodSmsDesc": "Kod shu telefon raqamiga SMS bo'lib keladi.",
+  "profileOtpMethodGateway": "Telegram Verification Codes",
+  "profileOtpMethodGatewayDesc": "Kod Telegramning rasmiy tasdiqlash xizmati orqali keladi.",
+  "profileOtpSentTelegramBot": "Kod Tezkor Himoya Telegram botiga yuborildi. Botni oching va kelgan 6 xonali kodni kiriting.",
+  "profileOtpSentSms": "Kod {phone} raqamiga SMS orqali yuborildi.",
+  "@profileOtpSentSms": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpSentGateway": "Kod {phone} raqamiga Telegram Verification Codes orqali yuborildi.",
+  "@profileOtpSentGateway": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "profileSessionsEmpty": "Faol sessiyalar yo'q.",
+  "profileSessionDevice": "Qurilma",
+  "profileSessionThisDevice": "Shu qurilma",
+  "profileSessionRevoke": "Chiqarish",
+  "profileSessionRevokeTitle": "Sessiyani yakunlaysizmi?",
+  "profileSessionRevokeText": "Shu qurilmadagi kirish yopiladi.",
+  "profileSessionRevokeCurrentText": "Bu siz hozir foydalanayotgan qurilma. Yakunlasangiz, hisobdan chiqasiz.",
+  "profileSessionRevokeFailed": "Sessiyani yakunlab bo'lmadi",
+  "profileReviewsPendingTitle": "Baholanmagan ishlar",
+  "profileReviewsPendingLead": "Yakunlangan ishlaringizni baholang.",
+  "profileReviewsRate": "Baholash",
+  "profileReviewsMineTitle": "Mening sharhlarim",
+  "profileReviewsEmpty": "Baholanmagan ish yo'q. Ish yakunlangach shu yerda ko'rinadi.",
+  "profileReviewsNoPending": "Baholanmagan ish yo'q",
+  "profileReviewsNoMine": "Qoldirgan sharhlaringiz shu yerda ko'rinadi.",
+  "profileReviewsModalTitle": "Ishni baholash",
+  "profileReviewsRatingLabel": "Bahoyingiz",
+  "profileReviewsCommentLabel": "Izoh",
+  "profileReviewsCommentPh": "Tajribangiz haqida yozing…",
+  "profileReviewsThanks": "Sharhingiz uchun rahmat!",
+  "profileReviewsSendFailed": "Bahoni yuborib bo'lmadi",
+  "profileRating1": "Juda yomon",
+  "profileRating2": "Yomon",
+  "profileRating3": "O'rtacha",
+  "profileRating4": "Yaxshi",
+  "profileRating5": "A'lo",
+  "profileRatingStar": "{n} yulduz",
+  "@profileRatingStar": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "profileAppVersion": "Versiya {version}",
+  "@profileAppVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "profilePhotoChange": "Rasmni almashtirish",
+  "profilePhotoAdd": "Rasm qo'shish",
+  "profilePhoneHint": "Telefon raqami hisobingizga bog'langan. Uni o'zgartirib bo'lmaydi.",
+  "profileSessionsHint": "Notanish qurilmani ko'rsangiz, uni darhol chiqaring.",
+  "profileTfaChooseMethod": "Usulni tanlang",
+  "profileTfaRecommended": "Tavsiya etiladi",
+  "profileSecuritySignIn": "Kirish va qurilmalar",
+  "profileSecurityEventsTitle": "Xavfsizlik hodisalari",
+  "profileSecurityEventsLead": "Yangi qurilma yoki IP'dan kirish va kod urinishlari shu yerda ko'rinadi.",
+  "profileSecurityEventsEmpty": "Shubhali hodisalar yo'q",
+  "profileLogPrivate": "Bu ma'lumot faqat sizga ko'rinadi.",
+  "profileLogLogin": "Tizimga kirish",
+  "profileLogLogout": "Tizimdan chiqish",
+  "profileLogSuspiciousLogin": "Shubhali kirish (IP o'zgardi)",
+  "profileLogPasswordChanged": "Parol o'zgartirildi",
+  "profileLogTwoFactorEnabled": "2FA yoqildi",
+  "profileLogTwoFactorDisabled": "2FA o'chirildi",
+  "profileLogNewDeviceLogin": "Yangi qurilmadan kirish",
+  "profileLogNewIpLogin": "Yangi IP manzildan kirish",
+  "profileLogFailedLogin": "Kirish urinishi muvaffaqiyatsiz",
+  "profileLogOtpFailed": "Noto'g'ri kod kiritildi",
+  "profileLogSessionRevoked": "Sessiya yopildi",
+  "profileLogPasswordReset": "Parol tiklandi",
+  "profileLogTelegramLinked": "Telegram ulandi",
+  "profileLogOtpDeliveryChanged": "Kod yuborish usuli o'zgartirildi",
+  "profileDataDeleteButton": "Hisobni o'chirish",
+  "profileDataDeleteText": "Nima o'chirilishi va nima saqlanishini ko'ring, so'ng so'rov yuboring.",
+  "profileDeleteSheetTitle": "Hisobingizni o'chirmoqchimisiz?",
+  "profileDeleteSheetLead": "So'rov veb-saytdagi sahifadan yuboriladi. Natija haqida sizga xabar beramiz.",
+  "profileDeleteRemoved": "Hisob yopiladi. Ism, telefon raqami, chatlardagi xabarlar va fayllar o'chiriladi.",
+  "profileDeleteKept": "Buyurtma yozuvlari qonun talabiga ko'ra saqlanadi.",
+  "profileDeleteActive": "Tugallanmagan buyurtmangiz bo'lsa, u bo'yicha yordam beramiz.",
+  "profileDeleteFinal": "O'chirilgan hisobni tiklab bo'lmaydi.",
+  "profileDeleteContinue": "So'rov yuborishga o'tish"
+}

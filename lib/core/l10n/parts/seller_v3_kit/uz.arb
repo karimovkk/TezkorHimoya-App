@@ -1,0 +1,12 @@
+{
+  "sellerV3KitTabServices": "Xizmatlarim",
+  "sellerV3KitLockOrdersTitle": "Buyurtmalar tasdiqdan keyin ochiladi",
+  "sellerV3KitLockOrdersText": "Hisobingiz tekshiruvdan o'tgach, mijozlar sizga buyurtma bera oladi. Qolgan qadamlarni bajaring.",
+  "sellerV3KitLockChatsTitle": "Xabarlar tasdiqdan keyin ochiladi",
+  "sellerV3KitLockChatsText": "Hisobingiz tasdiqlangach, mijozlar bilan shu yerda yozishasiz.",
+  "sellerV3KitLockChatsClosedTitle": "Xabarlar hozircha yopiq",
+  "sellerV3KitLockChatsClosedText": "Xabarlar hisobingiz uchun vaqtincha yopilgan. Savolingiz bo'lsa, yordamga yozing.",
+  "sellerV3KitLockSupportAction": "Yordamga yozish",
+  "sellerV3KitLockAiTitle": "TH AI tasdiqdan keyin ochiladi",
+  "sellerV3KitLockAiText": "Hisobingiz tekshiruvdan o'tgach, TH AI ish va qonun bo'yicha savollaringizga yordam beradi. Qolgan qadamlarni bajaring."
+}

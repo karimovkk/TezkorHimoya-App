@@ -1,0 +1,17 @@
+{
+  "sellerKitMenuUrgent": "Urgent requests",
+  "sellerKitMenuDocuments": "Document requests",
+  "sellerKitMenuVerify": "Get verified",
+  "sellerKitSourceAssignment": "Sent to you",
+  "sellerKitSourceOffer": "Offer",
+  "sellerKitSourceDocument": "Document request",
+  "sellerKitAnswerNow": "Please reply",
+  "sellerKitAnswerOverText": "An operator now handles the order",
+  "sellerKitReadOnlyTitle": "Taking orders is off",
+  "sellerKitReadOnlyText": "You can't reply. When time runs out, the order goes to an operator",
+  "sellerKitDeclineTitle": "Why are you declining?",
+  "sellerKitDeclineNoteNeeded": "Add a note for the “Other” reason",
+  "sellerKitDocHint": "The first lawyer to take it does the work",
+  "sellerKitLiveTitle": "Meeting in progress",
+  "sellerKitLiveLead": "The client is waiting in the room"
+}

@@ -1,0 +1,60 @@
+{
+  "recordingsTitle": "Uchrashuv yozuvlari",
+  "recordingsMenu": "Uchrashuv yozuvlari",
+  "recordingsPrivacy": "Yozuvlar faqat shu telefonda saqlanadi. Ular Tezkor Himoyaga yuklanmaydi va zaxira nusxalariga kirmaydi.",
+  "recordingsPrivacyKeep": "Ilova o'chirilsa yoki telefon almashtirilsa, yozuvlar yo'qoladi. Keraklisini «Ulashish» orqali saqlab qo'ying.",
+  "recordingsEmptyTitle": "Hali yozuv yo'q",
+  "recordingsEmptyText": "Qo'ng'iroq paytida yuqoridagi yozib olish tugmasini bosing.",
+  "recordingsRecovered": "Tiklangan",
+  "recordingsRecoveredHint": "Yozuv paytida ilova yopilib qolgan. Oxirgi soniyalar yozilmagan bo'lishi mumkin.",
+  "recordingsConsentBy": "Rozilik: {names}",
+  "@recordingsConsentBy": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "recordingsAllowedBy": "Ruxsat: {names}",
+  "@recordingsAllowedBy": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "recordingsNotified": "Xabardor qilingan: {names}",
+  "@recordingsNotified": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "recordingsPlay": "Tinglash",
+  "recordingsShare": "Ulashish",
+  "recordingsDelete": "O'chirish",
+  "recordingsDeleteTitle": "Yozuvni o'chirish",
+  "recordingsDeleteLead": "U shu telefondan butunlay o'chadi va uni qaytarib bo'lmaydi.",
+  "recordingsDeleteFailed": "O'chirib bo'lmadi. Qayta urinib ko'ring.",
+  "recordingsDeleted": "Yozuv o'chirildi",
+  "recordingsNoApp": "Bu faylni ochadigan ilova topilmadi. Uni «Ulashish» orqali oching.",
+  "recordingsMissing": "Yozuv fayli topilmadi",
+  "recordingsShareFailed": "Ulashib bo'lmadi",
+  "recordingsTotal": "Jami: {count} ta · {size}",
+  "@recordingsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "recordingsUntitled": "Uchrashuv",
+  "recordingsToday": "Bugun",
+  "recordingsYesterday": "Kecha",
+  "recordingsToFiles": "Fayllarimga yuklash",
+  "recordingsToFilesHint": "Mijoz papkasiga qo'ying, u yerda matnga o'girsa bo'ladi"
+}

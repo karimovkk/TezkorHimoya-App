@@ -1,0 +1,317 @@
+{
+  "notificationsTitle": "Bildirishnomalar",
+  "notificationsSettings": "Xabarnoma sozlamalari",
+  "notificationsMarkAll": "Barchasini o‘qilgan",
+  "notificationsMarkShown": "Ko'rsatilganlarni o'qilgan",
+  "notificationsEmpty": "Bildirishnomalar yo‘q.\nIshlaringiz haqidagi yangiliklar shu yerda ko‘rinadi.",
+  "notificationsNoMatch": "Bu bo'limda bildirishnoma yo'q.\nBoshqa bo'limni tanlang.",
+  "notificationsUnreadCount": "{count} ta o'qilmagan",
+  "@notificationsUnreadCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "notificationsCatAll": "Hammasi",
+  "notificationsCatOrders": "Buyurtmalar",
+  "notificationsCatChat": "Xabarlar",
+  "notificationsCatDocuments": "Hujjatlar",
+  "notificationsCatSystem": "Tezkor Himoya",
+  "notificationsVia": "{list} orqali",
+  "@notificationsVia": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsChannelInApp": "Ilova ichida",
+  "notificationsChannelPush": "Push",
+  "notificationsChannelTelegram": "Telegram",
+  "notificationsChannelEmail": "Email",
+  "notificationsChannelSms": "SMS",
+  "notificationsChannelSecureChat": "Maxfiy chat",
+  "notificationsChannelMeetingInvite": "Uchrashuv taklifi",
+  "notificationsDeliveryDelivered": "Yetkazildi",
+  "notificationsDeliveryPending": "Yetkazilishi kutilmoqda",
+  "notificationsDeliveryFailed": "Yetkazilmadi",
+  "notificationsDeliveryUnknown": "Holati noma'lum",
+  "notificationsChatBlocked": "Xabar moderatsiya tekshiruviga yuborildi.",
+  "notificationsPrefsChannels": "Kanallar",
+  "notificationsPrefsChannelsLead": "Xabarnomalar qayerga kelsin",
+  "notificationsPrefsTopics": "Mavzular",
+  "notificationsPrefsTopicsLead": "Nimalar haqida xabar beraylik",
+  "notificationsPrefPush": "Push",
+  "notificationsPrefSms": "SMS",
+  "notificationsPrefTelegram": "Telegram",
+  "notificationsPrefEmail": "Email",
+  "notificationsPrefOrders": "Buyurtmalar",
+  "notificationsPrefMessages": "Xabarlar",
+  "notificationsPrefTelegramHint": "Telegram ulanmagan",
+  "notificationsPrefSmsHint": "SMS faqat muhim hodisalar uchun zaxira kanal sifatida ishlatiladi.",
+  "notificationsPrefSaveFailed": "Saqlab bo'lmadi",
+  "notificationsEvServiceRequestRejectedTitle": "Xizmat so'rovi bekor qilindi",
+  "notificationsEvServiceRequestRejectedBody": "«{service}»: so'rov bekor qilindi.",
+  "@notificationsEvServiceRequestRejectedBody": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvMarketplaceNewOrderTitle": "Yangi buyurtma",
+  "notificationsEvMarketplaceNewOrderBody": "Yangi ish: {body}",
+  "@notificationsEvMarketplaceNewOrderBody": {
+    "placeholders": {
+      "body": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvServiceRequestApprovedTitle": "Xizmat faollashtirildi",
+  "notificationsEvServiceRequestApprovedBody": "«{service}»: buyurtma tasdiqlandi, chat ochildi.",
+  "@notificationsEvServiceRequestApprovedBody": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvServiceRequestSentTitle": "Xizmat so'rovi yuborildi",
+  "notificationsEvServiceRequestSentBody": "«{service}»: so'rov qabul qilindi.",
+  "@notificationsEvServiceRequestSentBody": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvOrderCreatedTitle": "Buyurtma yaratildi",
+  "notificationsEvOrderCreatedBody": "«{service}» bo'yicha {order} buyurtma yaratildi. Holati: {status}.",
+  "@notificationsEvOrderCreatedBody": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      },
+      "order": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvOrderAssignedTitle": "Yangi buyurtma",
+  "notificationsEvOrderAssignedBody": "Sizga yangi buyurtma keldi: «{service}» ({order}).",
+  "@notificationsEvOrderAssignedBody": {
+    "placeholders": {
+      "service": {
+        "type": "String"
+      },
+      "order": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvOrderAcceptedTitle": "Buyurtma qabul qilindi",
+  "notificationsEvOrderAcceptedBody": "Ijrochi {order} buyurtmangizni qabul qildi.",
+  "@notificationsEvOrderAcceptedBody": {
+    "placeholders": {
+      "order": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvOrderDeclinedTitle": "Buyurtma rad etildi",
+  "notificationsEvOrderDeclinedBody": "Ijrochi {order} buyurtmangizni rad etdi. Boshqa mutaxassis tanlashingiz mumkin.",
+  "@notificationsEvOrderDeclinedBody": {
+    "placeholders": {
+      "order": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvOrderStatusChangedTitle": "Buyurtma holati yangilandi",
+  "notificationsEvOrderStatusChangedBody": "{order} buyurtma holati: {status}.",
+  "@notificationsEvOrderStatusChangedBody": {
+    "placeholders": {
+      "order": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvDocumentRequestCreatedTitle": "Hujjat so'rovi yaratildi",
+  "notificationsEvDocumentRequestCreatedBody": "«{doc}» so'rovi qabul qilindi. Holati: {status}.",
+  "@notificationsEvDocumentRequestCreatedBody": {
+    "placeholders": {
+      "doc": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvDocumentRequestFileReadyTitle": "Hujjat tayyor",
+  "notificationsEvDocumentRequestFileReadyBody": "«{doc}» hujjati tayyor. Uni yuklab olishingiz mumkin.",
+  "@notificationsEvDocumentRequestFileReadyBody": {
+    "placeholders": {
+      "doc": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvContractSignatureOtpTitle": "Imzolash kodi",
+  "notificationsEvContractSignatureOtpBody": "Shartnomani imzolash uchun tasdiqlash kodi yuborildi.",
+  "notificationsEvSecureChatMessageTitle": "Yangi xabar",
+  "notificationsEvMeetingInviteTitle": "Video uchrashuvga taklif",
+  "notificationsEvMeetingInviteBody": "{caller} sizni uchrashuvga taklif qildi.",
+  "@notificationsEvMeetingInviteBody": {
+    "placeholders": {
+      "caller": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvCallMissedTitle": "O'tkazib yuborilgan qo'ng'iroq",
+  "notificationsEvCallMissedBodyAudio": "{caller} sizga audio qo'ng'iroq qildi.",
+  "@notificationsEvCallMissedBodyAudio": {
+    "placeholders": {
+      "caller": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvCallMissedBodyVideo": "{caller} sizga video qo'ng'iroq qildi.",
+  "@notificationsEvCallMissedBodyVideo": {
+    "placeholders": {
+      "caller": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvMeetingInProgressTitle": "Uchrashuv davom etmoqda",
+  "notificationsEvMeetingInProgressBody": "Siz hali qo'shilmagansiz.",
+  "notificationsEvCalendarEventCreatedTitle": "Kalendar voqeasi qo'shildi",
+  "notificationsEvCalendarEventCreatedBody": "«{eventTitle}» kalendaringizga qo'shildi.",
+  "@notificationsEvCalendarEventCreatedBody": {
+    "placeholders": {
+      "eventTitle": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvCalendarEventUpdatedTitle": "Kalendar voqeasi yangilandi",
+  "notificationsEvCalendarEventUpdatedBody": "«{eventTitle}» yangilandi. Holati: {status}.",
+  "@notificationsEvCalendarEventUpdatedBody": {
+    "placeholders": {
+      "eventTitle": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvUrgentAdvokatGroupAssignedTitle": "Guruh uchrashuviga tanlandingiz",
+  "notificationsEvSosRequestTitle": "SOS so'rovi",
+  "notificationsEvSosRequestBody": "Yangi SOS so'rovi: {sos}.",
+  "@notificationsEvSosRequestBody": {
+    "placeholders": {
+      "sos": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsEvSellerRegisterApprovedTitle": "Ariza tasdiqlandi",
+  "notificationsEvSellerRegisterApprovedBody": "Profilingiz admin tomonidan tasdiqlandi. Endi kabinetning barcha imkoniyatlari ochiq.",
+  "notificationsEvSellerRegisterRejectedTitle": "Ariza rad etildi",
+  "notificationsEvSellerRegisterRejectedBody": "Arizangiz rad etildi. Sabab: {reason}",
+  "@notificationsEvSellerRegisterRejectedBody": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsOrderStatusNew": "Yangi",
+  "notificationsOrderStatusWaitingInfo": "Ma'lumot kutilmoqda",
+  "notificationsOrderStatusWaitingDocs": "Hujjatlar kutilmoqda",
+  "notificationsOrderStatusPending": "Ijrochi javobi kutilmoqda",
+  "notificationsOrderStatusCancellationReview": "Bekor qilish ko'rib chiqilmoqda",
+  "notificationsOrderStatusSellerSelection": "Ijrochi tanlanmoqda",
+  "notificationsOrderStatusSentToSeller": "Ijrochiga yuborildi",
+  "notificationsOrderStatusAccepted": "Qabul qilindi",
+  "notificationsOrderStatusStarted": "Ish boshlandi",
+  "notificationsOrderStatusInProgress": "Jarayonda",
+  "notificationsOrderStatusResultReady": "Natija tayyor",
+  "notificationsOrderStatusQualityCheck": "Sifat tekshiruvida",
+  "notificationsOrderStatusDelivered": "Topshirildi",
+  "notificationsOrderStatusClientConfirmation": "Tasdiqlashingiz kutilmoqda",
+  "notificationsOrderStatusCompleted": "Yakunlandi",
+  "notificationsOrderStatusRated": "Baholandi",
+  "notificationsOrderStatusLost": "Bekor bo'ldi",
+  "notificationsOrderStatusCancelled": "Bekor qilindi",
+  "notificationsOrderStatusDeclined": "Rad etildi",
+  "notificationsOrderStatusResolutionRequired": "Qaror kutilmoqda",
+  "notificationsOrderStatusReassigned": "Boshqa mutaxassisga o'tkazildi",
+  "notificationsOrderStatusClosed": "Yopilgan",
+  "notificationsToday": "Bugun",
+  "notificationsYesterday": "Kecha",
+  "notificationsEarlier": "Avvalroq",
+  "notificationsTgConnect": "Ulash",
+  "notificationsTgHintClient": "Ulanmagan. Ilova yopiq bo'lsa ham muhim xabarlar Telegram'ga keladi.",
+  "notificationsTgHintSeller": "Ulanmagan. Ilova yopiq bo'lsa ham yangi buyurtma va javob muddati haqida Telegram'da xabar olasiz.",
+  "notificationsTgLinkedBadge": "Ulangan",
+  "notificationsTgRelink": "Boshqa Telegram hisobini ulash",
+  "notificationsTgLinkTitle": "Botda «Start»ni bosing",
+  "notificationsTgLinkText": "Havolani oching va Tezkor Himoya botida «Start» tugmasini bosing. Hisobingiz o'zi ulanadi.",
+  "notificationsTgRelinkHint": "Boshqa Telegram hisobidan botda «Start»ni bosing, so'ng «Tayyor»ni bosing.",
+  "notificationsTgOpen": "Telegram'da ochish",
+  "notificationsTgCopy": "Havoladan nusxa olish",
+  "notificationsTgCopied": "Havoladan nusxa olindi",
+  "notificationsTgOtherDevice": "Telegram boshqa qurilmada bo'lsa, havoladan nusxa olib, o'sha yerda oching.",
+  "notificationsTgTimeLeft": "Havola yana {time} amal qiladi",
+  "@notificationsTgTimeLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsTgWaiting": "Telegram'dan tasdiq kutilmoqda",
+  "notificationsTgExpiredTitle": "Havolaning muddati tugadi",
+  "notificationsTgExpiredText": "Yangi havola oling. U 10 daqiqa amal qiladi.",
+  "notificationsTgRegenerate": "Yangi havola olish",
+  "notificationsTgCancel": "Bekor qilish",
+  "notificationsTgDone": "Tayyor",
+  "notificationsTgLinkedMsg": "Telegram hisobingiz ulandi",
+  "notificationsTgErrStart": "Havolani olib bo'lmadi. Qayta urinib ko'ring.",
+  "notificationsTgErrUnavailable": "Telegram bot hozircha ishlamayapti. Keyinroq urinib ko'ring.",
+  "notificationsTgRetryIn": "Qayta urinish mumkin: {time}",
+  "@notificationsTgRetryIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "notificationsSearchHint": "Bildirishnomalardan qidirish",
+  "notificationsSearchClear": "Qidiruvni tozalash",
+  "notificationsSearchEmptyTitle": "Mos bildirishnoma topilmadi",
+  "notificationsSearchEmptyText": "Boshqa so'z bilan qidiring yoki qidiruvni tozalang.",
+  "notificationsSearchLoadedOnly": "Qidiruv yuklangan bildirishnomalar ichida. Eskilari uchun pastdagi «Ko'proq yuklash»ni bosing.",
+  "notificationsTgOpenFailed": "Telegram'ni ochib bo'lmadi. Havoladan nusxa olib, Telegram'da oching.",
+  "notificationsTgConnectFull": "Telegram'ni ulash",
+  "notificationsEvTranscriptionCallReadyTitle": "Qo'ng'iroq matni tayyor",
+  "notificationsEvTranscriptionCallReadyBody": "Qo'ng'iroq yozuvi matnga o'girildi.",
+  "notificationsEvTranscriptionFileReadyTitle": "Fayl matni tayyor",
+  "notificationsEvTranscriptionFileReadyBody": "Fayl matnga o'girildi.",
+  "notificationsEvTranscriptionCallFailedTitle": "Qo'ng'iroqni matnga o'girib bo'lmadi",
+  "notificationsEvTranscriptionFileFailedTitle": "Faylni matnga o'girib bo'lmadi",
+  "notificationsEvTranscriptionFailedBody": "Qayta urinib ko'ring."
+}

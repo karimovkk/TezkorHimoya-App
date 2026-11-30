@@ -1,0 +1,24 @@
+{
+  "shareTargetTitle": "Qayerga saqlaymiz?",
+  "shareTargetScans": "Skanerlarimga",
+  "shareTargetScansHint": "Faqat shu telefonda",
+  "shareTargetFiles": "Fayllarimga",
+  "shareTargetFilesHint": "Ish fayllari — papkani tanlaysiz",
+  "shareTargetChatSeller": "Mijozga yuborish (chat)",
+  "shareTargetChatClient": "Chatga yuborish",
+  "shareTargetChatHint": "Chatni tanlaysiz, fayl yuborishga tayyor turadi",
+  "shareIncomingTitle": "Fayl qabul qilindi",
+  "shareIncomingCount": "{count, plural, other{{count} ta fayl}}",
+  "shareFolderBar": "Papkani tanlang",
+  "shareUploadHere": "Shu yerga yuklash",
+  "shareChatsBar": "Fayl yuboriladigan chatni tanlang",
+  "shareCancel": "Bekor qilish",
+  "shareSignInFirst": "Faylni yuborish uchun avval hisobingizga kiring",
+  "@shareIncomingCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+/* Siri iboralari (App Shortcuts) — ruscha. Inglizchasi kodda: LaunchIntents.swift
+   (TezkorShortcuts). Har iborada ${applicationName} bo'lishi shart. Siri o'zbek
+   tilini bilmaydi. AppShortcuts.xcstrings faqat iOS 17+ uchun, ilova esa iOS 15+ —
+   shuning uchun eski .strings ko'rinishi. */
+
+"Get emergency help in ${applicationName}" = "Срочная помощь в ${applicationName}";
+"Connect to a duty lawyer in ${applicationName}" = "Свяжи с дежурным адвокатом в ${applicationName}";
+"${applicationName} SOS" = "${applicationName} SOS";
+"Open ${applicationName} AI" = "Открой ${applicationName} AI";
+"Ask ${applicationName} AI" = "Спроси ${applicationName} AI";
+"Ask ${applicationName} a legal question" = "Задай юридический вопрос в ${applicationName}";
+"Open the duty lawyer in ${applicationName}" = "Дежурный адвокат в ${applicationName}";
+"Show my orders in ${applicationName}" = "Покажи мои заказы в ${applicationName}";
+"Open my messages in ${applicationName}" = "Открой сообщения в ${applicationName}";

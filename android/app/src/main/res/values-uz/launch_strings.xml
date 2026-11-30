@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_sos_title">Shoshilinch\nyordam</string>
+    <string name="widget_sos_subtitle">Navbatchi advokat</string>
+    <string name="widget_sos_label">Shoshilinch yordam</string>
+    <string name="widget_sos_description">Navbatchi advokatga bir bosishda ulaning.</string>
+    <string name="widget_actions_label">Tezkor amallar</string>
+    <string name="widget_actions_description">AI, shoshilinch yordam va tezkor advokat — bir bosishda.</string>
+    <string name="widget_ai">AI\'ga savol</string>
+    <string name="widget_urgent">Tezkor\nadvokat</string>
+
+    <string name="shortcut_sos">Shoshilinch yordam</string>
+    <string name="shortcut_ai">AI\'ga savol</string>
+    <string name="shortcut_urgent">Tezkor advokat</string>
+    <string name="shortcut_orders">Buyurtmalarim</string>
+    <string name="shortcut_chats">Xabarlar</string>
+
+    <string-array name="assistant_sos">
+        <item>shoshilinch yordam</item>
+        <item>SOS</item>
+    </string-array>
+    <string-array name="assistant_ai">
+        <item>AI</item>
+        <item>sun\'iy intellekt</item>
+    </string-array>
+    <string-array name="assistant_urgent">
+        <item>navbatchi advokat</item>
+        <item>tezkor advokat</item>
+    </string-array>
+    <string-array name="assistant_orders">
+        <item>buyurtmalarim</item>
+        <item>buyurtmalar</item>
+    </string-array>
+    <string-array name="assistant_chats">
+        <item>xabarlar</item>
+        <item>chatlar</item>
+    </string-array>
+</resources>

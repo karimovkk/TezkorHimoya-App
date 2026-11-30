@@ -1,0 +1,146 @@
+{
+  "scannerCaptureModesTitle": "Nimani skanerlaymiz?",
+  "scannerCaptureModesLead": "Turini tanlang. Qolganini ilova o'zi qiladi.",
+  "scannerCaptureModeDocument": "Hujjat",
+  "scannerCaptureModeDocumentHint": "Bir yoki bir nechta sahifa",
+  "scannerCaptureModeIdCard": "ID karta",
+  "scannerCaptureModeIdCardHint": "Ikki tomoni bitta A4 varaqda",
+  "scannerCaptureModeBook": "Kitob",
+  "scannerCaptureModeBookHint": "Ochiq ikki bet alohida sahifa bo'ladi",
+  "scannerCaptureModeText": "Matn",
+  "scannerCaptureModeTextHint": "Rasmdagi yozuv matnga aylanadi",
+  "scannerCaptureModeIdPhoto": "Hujjat uchun surat",
+  "scannerCaptureModeIdPhotoHint": "3×4 va boshqa o'lchamlar, oq fon",
+  "scannerCaptureCamera": "Kamera",
+  "scannerCaptureGallery": "Galereya",
+  "scannerCaptureRetake": "Qayta olish",
+  "scannerCaptureAgain": "Qayta skanerlash",
+  "scannerCaptureEmptyTitle": "Sahifalar kelmadi",
+  "scannerCaptureEmptyText": "Qayta skanerlab ko'ring.",
+  "scannerCaptureComposeFailed": "Varaqni tayyorlab bo'lmadi. Qayta urinib ko'ring.",
+  "scannerCaptureIdHeadline": "Ikki tomonini oling",
+  "scannerCaptureIdLead": "Ikkala tomon bitta A4 varaqqa haqiqiy o'lchamda joylanadi.",
+  "scannerCaptureIdFront": "Old tomoni",
+  "scannerCaptureIdBack": "Orqa tomoni",
+  "scannerCaptureIdFrontPrompt": "Kartani old tomoni bilan qo'ying",
+  "scannerCaptureIdBackPrompt": "Endi kartani ag'daring",
+  "scannerCaptureIdBackWait": "Avval old tomonini oling",
+  "scannerCaptureIdFrontOnly": "Orqa tomoni bo'lmasa, varaqqa faqat old tomoni joylanadi.",
+  "scannerCaptureBookLead": "Chiziqni betlar orasidagi bukilgan joyga suring.",
+  "scannerCaptureBookCounter": "{index} / {count}",
+  "@scannerCaptureBookCounter": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerCaptureBookSpread": "{n}-yoyilma",
+  "@scannerCaptureBookSpread": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerCaptureBookLeft": "Chap bet",
+  "scannerCaptureBookRight": "O'ng bet",
+  "scannerCaptureBookCenter": "O'rtaga",
+  "scannerCaptureBookSplit": "Betlarga bo'lish",
+  "scannerCaptureBookResult": "{count, plural, other{{count} sahifa bo'ladi}}",
+  "@scannerCaptureBookResult": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerCaptureBookLine": "Bo'lish chizig'i",
+  "scannerCaptureBookLoading": "Yoyilmalar tayyorlanmoqda",
+  "scannerCaptureTextProgress": "{done} / {total} sahifa o'qildi",
+  "@scannerCaptureTextProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerCaptureTextWords": "{count, plural, other{{count} so'z}}",
+  "@scannerCaptureTextWords": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerCaptureTextSaveAll": "Hammasini saqlash",
+  "scannerCaptureTextSaveHint": "Sahifalar PDF bo'lib «Skanerlarim»ga tushadi.",
+  "scannerCaptureTextSaved": "Saqlandi",
+  "scannerCaptureTextFile": "Fayl sifatida",
+  "scannerCaptureTextFileLead": "Matn qaysi formatda yuborilsin?",
+  "scannerCaptureTextWord": "Word hujjati",
+  "scannerCaptureTextWordHint": "DOCX · tahrirlasa bo'ladi",
+  "scannerCaptureTextTxt": "Matn fayli",
+  "scannerCaptureTextTxtHint": "TXT · har qanday ilovada ochiladi",
+  "scannerCaptureTextFileFailed": "Faylni tayyorlab bo'lmadi. Qayta urinib ko'ring.",
+  "scannerCaptureTextPageFailed": "Bu sahifani o'qib bo'lmadi",
+  "scannerCaptureTextPageEmpty": "Bu sahifada matn yo'q",
+  "scannerCaptureTextCopyPage": "Sahifa matnini nusxalash",
+  "scannerCaptureTextUnavailable": "Bu telefonda matnni o'qib bo'lmaydi",
+  "scannerCaptureTextModel": "Matnni o'qish uchun model yuklab olinadi. Internetni yoqib, qayta urinib ko'ring.",
+  "scannerCapturePhotoHeadline": "Surat oling yoki tanlang",
+  "scannerCapturePhotoLead": "Kameraga to'g'ri qarang. Yorug'lik yuzga tekis tushsin.",
+  "scannerCapturePhotoTake": "Suratga olish",
+  "scannerCapturePhotoTakeHint": "Kamera ochiladi",
+  "scannerCapturePhotoPick": "Galereyadan tanlash",
+  "scannerCapturePhotoPickHint": "Tayyor suratdan",
+  "scannerCapturePhotoPreparing": "Surat tayyorlanmoqda",
+  "scannerCapturePhotoNoPerson": "Suratda odam topilmadi. Boshqa surat tanlang.",
+  "scannerCapturePhotoNoBackground": "Bu telefonda fon almashtirilmaydi. Kesish va o'lcham ishlaydi.",
+  "scannerCapturePhotoSize": "O'lcham",
+  "scannerCapturePhotoBackground": "Fon rangi",
+  "scannerCapturePhotoBgWhite": "Oq",
+  "scannerCapturePhotoBgBlue": "Och ko'k",
+  "scannerCapturePhotoBgGrey": "Kulrang",
+  "scannerCapturePhotoSize3x4": "3×4 sm",
+  "scannerCapturePhotoSize35x45": "3,5×4,5 sm",
+  "scannerCapturePhotoSize5x5": "5×5 sm",
+  "scannerCapturePhotoSize4x6": "4×6 sm",
+  "scannerCapturePhotoSize3x4Hint": "Ko'p hujjatlar uchun",
+  "scannerCapturePhotoSize35x45Hint": "Pasport va viza",
+  "scannerCapturePhotoSize5x5Hint": "AQSh vizasi, 2×2 dyuym",
+  "scannerCapturePhotoSize4x6Hint": "Guvohnoma va shaxsiy ish",
+  "scannerCapturePhotoGuide": "Boshni oval ichiga joylang. Suring yoki ikki barmoq bilan kattalashtiring.",
+  "scannerCapturePhotoFit": "Avto",
+  "scannerCapturePhotoChange": "Boshqa surat",
+  "scannerCapturePhotoResultTitle": "Surat tayyor",
+  "scannerCapturePhotoResultLead": "Bitta surat yoki chop etish varag'ini tanlang.",
+  "scannerCapturePhotoSingle": "Bitta surat",
+  "scannerCapturePhotoSingleHint": "JPG · {size}",
+  "@scannerCapturePhotoSingleHint": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "scannerCapturePhotoSheetA4": "A4 varaq",
+  "scannerCapturePhotoSheet10x15": "10×15 sm surat qog'ozi",
+  "scannerCapturePhotoCopies": "{count, plural, other{{count} ta surat}}",
+  "@scannerCapturePhotoCopies": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerCapturePhotoSaveScans": "Skanerlarimga saqlash",
+  "scannerCapturePhotoFailed": "Suratni tayyorlab bo'lmadi. Qayta urinib ko'ring.",
+  "scannerCapturePhotoFrame": "Surat ramkasi"
+}

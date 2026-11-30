@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="call_ongoing_channel">Текущий звонок</string>
+    <string name="call_ongoing_channel_description">Таймер и управление звонком, когда приложение в фоне.</string>
+    <string name="call_ongoing_audio">Аудиозвонок</string>
+    <string name="call_ongoing_video">Видеозвонок</string>
+    <string name="call_ongoing_muted">микрофон выключен</string>
+    <string name="call_ongoing_mute">Выкл. микрофон</string>
+    <string name="call_ongoing_unmute">Вкл. микрофон</string>
+    <string name="call_ongoing_end">Завершить</string>
+    <string name="call_ongoing_public">Идёт звонок</string>
+    <string name="call_ongoing_fallback_title">Звонок</string>
+</resources>

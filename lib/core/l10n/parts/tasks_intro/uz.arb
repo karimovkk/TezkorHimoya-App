@@ -1,0 +1,24 @@
+{
+  "tasksIntroHelp": "Vazifalar qanday ishlaydi",
+  "tasksIntroTitle": "Bu sizning ish daftaringiz",
+  "@tasksIntroTitle": {
+    "description": "Vazifalarim tanishtiruvi: robotli pastki oyna sarlavhasi (robotning gapi)."
+  },
+  "tasksIntroText": "Har bir ish bo'yicha nima qilish kerakligini shu yerga yozasiz. Men qisqacha ko'rsatib beraman.",
+  "tasksIntroGives": "Sizga nima beradi:",
+  "tasksIntroMemoryTitle": "Hech narsa esdan chiqmaydi",
+  "tasksIntroMemoryText": "Hujjat yig'ish, qo'ng'iroqlar va sudga tayyorgarlik bir joyda turadi.",
+  "tasksIntroDeadlineTitle": "Muddatlar ko'z oldida",
+  "tasksIntroDeadlineText": "Muddati o'tgan vazifa qizil bo'ladi va ro'yxat boshida turadi.",
+  "tasksIntroCaseTitle": "Har bir ish tartibda",
+  "tasksIntroCaseText": "Vazifani ishga bog'laysiz. Ish sahifasidan uning vazifalari ochiladi.",
+  "tasksIntroStagesTitle": "To'rt bosqich",
+  "tasksIntroStagesText": "Bajarilishi kerak, Jarayonda, Tekshiruvda va Bajarildi. Vazifa bir tugma bilan keyingi bosqichga o'tadi.",
+  "tasksIntroStart": "Qani, ko'rsating",
+  "tasksIntroNext": "Keyingisi",
+  "tasksIntroDone": "Tushunarli",
+  "tasksIntroStepAdd": "Yangi vazifani shu tugma bilan qo'shasiz. Nomini, muddatini va muhimligini yozing. Uni ishga bog'lab, kichik bandlarga bo'lish mumkin.",
+  "tasksIntroStepStages": "Har bir vazifa to'rt bosqichdan o'tadi: Bajarilishi kerak, Jarayonda, Tekshiruvda va Bajarildi. «Bugun»da bugungi va muddati o'tgan vazifalar turadi.",
+  "tasksIntroStepMove": "Bu tugma vazifani keyingi bosqichga o'tkazadi. Kartadagi uch nuqta orqali uni orqaga qaytarasiz, to'xtatib qo'yasiz yoki tahrirlaysiz.",
+  "tasksIntroStepHelp": "Bu tushuntirishni istalgan payt shu tugmadan qayta ochasiz."
+}

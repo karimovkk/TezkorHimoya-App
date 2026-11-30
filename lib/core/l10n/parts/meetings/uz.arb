@@ -1,0 +1,218 @@
+{
+  "meetingsTitle": "Uchrashuvlar",
+  "meetingsNew": "Yangi uchrashuv",
+  "meetingsFilterActive": "Faol",
+  "meetingsFilterScheduled": "Rejalashtirilgan",
+  "meetingsFilterPast": "O'tgan",
+  "meetingsHistory": "Qo'ng'iroqlar tarixi",
+  "meetingsEmptyTitle": "Hali uchrashuv yo'q",
+  "meetingsEmptyText": "Boshlagan yoki taklif qilingan uchrashuvlaringiz shu yerda ko'rinadi.",
+  "meetingsEmptyActive": "Hozir faol uchrashuv yo'q.",
+  "meetingsEmptyScheduled": "Rejalashtirilgan uchrashuv yo'q.",
+  "meetingsEmptyPast": "Tugagan uchrashuvlar shu yerda ko'rinadi.",
+  "meetingsUnavailableTitle": "Uchrashuvlar hozircha mavjud emas",
+  "meetingsUnavailableText": "Birozdan keyin qayta urinib ko'ring.",
+  "meetingsClosed": "Uchrashuvlar hisobingiz tasdiqlangandan keyin ochiladi.",
+  "meetingsUntitled": "Nomsiz uchrashuv",
+  "meetingsHostedByYou": "Siz tashkilotchisiz",
+  "meetingsHostedBy": "Tashkilotchi: {name}",
+  "@meetingsHostedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "meetingsParticipants": "{n} ishtirokchi",
+  "@meetingsParticipants": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "meetingsJoin": "Qo'shilish",
+  "meetingsRejoin": "Qayta kirish",
+  "meetingsStateLive": "Faol",
+  "meetingsSince": "{time} dan beri",
+  "@meetingsSince": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "meetingsOpensAt": "{time} da ochiladi",
+  "@meetingsOpensAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "meetingsOpensOn": "{date} da ochiladi",
+  "@meetingsOpensOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "meetingsStartsInMin": "{n} daqiqadan keyin",
+  "@meetingsStartsInMin": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "meetingsStartsInHour": "{n} soatdan keyin",
+  "@meetingsStartsInHour": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "meetingsStartsInDay": "{n} kundan keyin",
+  "@meetingsStartsInDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "meetingsJoinClosed": "Hozir qo'shilib bo'lmaydi",
+  "meetingsReady": "Boshlanish vaqti keldi",
+  "meetingsEnded": "Tugagan",
+  "meetingsEndedFor": "Tugagan · {duration}",
+  "@meetingsEndedFor": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "meetingsCancelled": "Bekor qilingan",
+  "meetingsExpired": "Muddati o'tgan",
+  "meetingsMissed": "Javobsiz",
+  "meetingsResumeTitle": "Uchrashuv davom etmoqda. Qaytasizmi?",
+  "meetingsResumeAction": "Qaytish",
+  "meetingsJoinFailed": "Uchrashuvga ulanib bo'lmadi. Qayta urinib ko'ring.",
+  "meetingsVideo": "Video",
+  "meetingsAudio": "Audio",
+  "meetingsNewLead": "Ko'p ishtirokchili video uchrashuv oching va odamlarni taklif qiling.",
+  "meetingsNameLabel": "Uchrashuv nomi",
+  "meetingsNameHint": "masalan, Ish bo'yicha maslahat",
+  "meetingsNameAuto": "Yozilmasa: {title}",
+  "@meetingsNameAuto": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "meetingsPeopleLabel": "Ishtirokchilar",
+  "meetingsPeopleAdd": "Ishtirokchi qo'shish",
+  "meetingsPeopleMore": "Yana qo'shish",
+  "meetingsPeopleNeed": "Kamida 1 ta ishtirokchi tanlang.",
+  "meetingsPeopleRemove": "Olib tashlash: {name}",
+  "@meetingsPeopleRemove": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "meetingsSellerHint": "Siz tashkilotchi bo'lasiz. Mijozlaringiz va advokatlar, yuristlar orasidan ism yoki telefon bo'yicha qidiring.",
+  "meetingsOrderCallsHint": "Mijoz bilan qo'ng'iroqni buyurtma chatidan boshlang.",
+  "meetingsLimit": "Uchrashuv {n} daqiqagacha davom etadi",
+  "@meetingsLimit": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "meetingsStart": "Uchrashuvni boshlash",
+  "meetingsDefaultTitle": "{name} bilan video uchrashuv",
+  "@meetingsDefaultTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "meetingsDefaultTitleMore": "{name} va yana {n} kishi bilan video uchrashuv",
+  "@meetingsDefaultTitleMore": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "meetingsDefaultTitleNoName": "Video uchrashuv",
+  "meetingsNoPermission": "Uchrashuv ochish uchun ruxsat yo'q.",
+  "meetingsBackendMissing": "Bu imkoniyat hali yoqilmagan.",
+  "meetingsStartFailed": "Uchrashuv boshlanmadi",
+  "meetingsPickTitle": "Ishtirokchilarni tanlang",
+  "meetingsPickSearch": "Ism, telefon yoki ID",
+  "meetingsPickHint": "Ism, telefon yoki Tezkor Himoya ID yozing.",
+  "meetingsPickEmpty": "Hech kim topilmadi",
+  "meetingsPeopleSearchClosed": "Odam qidirish hisobingiz uchun yopiq.",
+  "meetingsPickDone": "Tayyor",
+  "meetingsPickDoneCount": "Tayyor · {n}",
+  "@meetingsPickDoneCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "meetingsPickSelected": "Tanlangan",
+  "meetingsRoleClient": "Mijoz",
+  "meetingsRoleAdvokat": "Advokat",
+  "meetingsRoleYurist": "Yurist",
+  "meetingsRoleOperator": "Operator",
+  "meetingsLogOutgoing": "Chiquvchi",
+  "meetingsLogAnswered": "Qabul qilingan",
+  "meetingsLogDeclined": "Rad etilgan",
+  "meetingsLogMissed": "Javobsiz",
+  "meetingsLogRinging": "Davom etmoqda",
+  "meetingsLogToday": "Bugun",
+  "meetingsLogYesterday": "Kecha",
+  "meetingsLogEmptyTitle": "Qo'ng'iroqlar hali yo'q",
+  "meetingsLogEmptyText": "Qo'ng'iroq va uchrashuvlaringiz shu yerda ko'rinadi.",
+  "meetingsLogOpenChat": "Chatni ochish",
+  "meetingsJoining": "Uchrashuvga ulanmoqda…",
+  "meetingsJoinEndedTitle": "Uchrashuv tugagan",
+  "meetingsJoinEndedText": "Bu uchrashuv allaqachon tugagan yoki bekor qilingan.",
+  "meetingsJoinNotFound": "Uchrashuv topilmadi yoki sizga ochiq emas.",
+  "meetingsDurSec": "{n} soniya",
+  "@meetingsDurSec": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "meetingsDurMin": "{n} daq",
+  "@meetingsDurMin": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "meetingsDurHour": "{n} soat",
+  "@meetingsDurHour": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  }
+}

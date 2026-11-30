@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ilovani tashqaridan ochish: tezkor menyu belgilari va bosh ekran vidjetlari
+     (brend ranglari). Vidjet foni ilovadagi AppColors.menuGradient bilan bir xil;
+     qorong'i tema — values-night/launch_colors.xml. -->
+<resources>
+    <color name="launch_brand">#0055F0</color>
+    <color name="launch_qa_background">#FFFFFF</color>
+
+    <!-- Vidjet foni: chap yuqoridan o'ng pastga. -->
+    <color name="launch_widget_start">#0055F0</color>
+    <color name="launch_widget_end">#003FB2</color>
+    <!-- Ko'k ustidagi matn va belgilar. -->
+    <color name="launch_on_brand">#FFFFFFFF</color>
+    <color name="launch_on_brand_soft">#BFFFFFFF</color>
+    <!-- Shaffof plitka (oq 14 %), chizig'i va "24/7" kapsulasi (oq 18 %). -->
+    <color name="launch_widget_tile">#24FFFFFF</color>
+    <color name="launch_widget_tile_stroke">#2EFFFFFF</color>
+    <color name="launch_widget_chip">#2EFFFFFF</color>
+    <!-- Ajratilgan plitka (Shoshilinch yordam): oq, ustida brend ko'k. -->
+    <color name="launch_widget_strong">#FFFFFFFF</color>
+</resources>

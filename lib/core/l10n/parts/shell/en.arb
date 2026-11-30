@@ -1,0 +1,10 @@
+{
+  "shellHome": "Home",
+  "shellChats": "Messages",
+  "shellOrders": "Orders",
+  "shellProfile": "Profile",
+  "shellCabinet": "Home",
+  "shellRequests": "Orders",
+  "shellServices": "Services",
+  "shellAiTab": "AI"
+}

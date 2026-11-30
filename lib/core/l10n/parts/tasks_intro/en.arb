@@ -1,0 +1,21 @@
+{
+  "tasksIntroHelp": "How tasks work",
+  "tasksIntroTitle": "This is your work notebook",
+  "tasksIntroText": "Here you write down what needs to be done on each case. Let me show you around.",
+  "tasksIntroGives": "What you get:",
+  "tasksIntroMemoryTitle": "Nothing slips your mind",
+  "tasksIntroMemoryText": "Collecting documents, calls and court preparation live in one place.",
+  "tasksIntroDeadlineTitle": "Deadlines in plain sight",
+  "tasksIntroDeadlineText": "An overdue task turns red and moves to the top of the list.",
+  "tasksIntroCaseTitle": "Every case in order",
+  "tasksIntroCaseText": "Link a task to a case. The case page then opens its tasks.",
+  "tasksIntroStagesTitle": "Four stages",
+  "tasksIntroStagesText": "To do, In progress, In review and Done. One button moves a task to the next stage.",
+  "tasksIntroStart": "Show me",
+  "tasksIntroNext": "Next",
+  "tasksIntroDone": "Got it",
+  "tasksIntroStepAdd": "Add a new task with this button. Give it a title, a due date and a priority. You can link it to a case and split it into items.",
+  "tasksIntroStepStages": "Every task goes through four stages: To do, In progress, In review and Done. “Today” holds today's and overdue tasks.",
+  "tasksIntroStepMove": "This button moves the task to the next stage. Use the three dots on the card to move it back, put it on hold or edit it.",
+  "tasksIntroStepHelp": "Open this guide again any time with this button."
+}

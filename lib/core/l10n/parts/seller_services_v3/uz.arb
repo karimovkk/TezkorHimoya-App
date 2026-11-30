@@ -1,0 +1,122 @@
+{
+  "sellerServicesV3Title": "Xizmatlarim",
+  "sellerServicesV3Count": "{count, plural, other{{count} ta xizmat}}",
+  "@sellerServicesV3Count": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerServicesV3VisibleCount": "{count, plural, =0{hech biri mijozlarga ko'rinmaydi} other{{count} tasi mijozlarga ko'rinadi}}",
+  "@sellerServicesV3VisibleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerServicesV3AllVisible": "hammasi mijozlarga ko'rinadi",
+  "sellerServicesV3GroupHidden": "Mijozlarga ko'rinmaydi",
+  "sellerServicesV3GroupVisible": "Mijozlarga ko'rinadi",
+  "sellerServicesV3GroupPaused": "Pauzada",
+  "sellerServicesV3EmptyTitle": "Hali xizmat qo'shilmagan",
+  "sellerServicesV3EmptyText": "Xizmatlar veb-kabinetda qo'shiladi. Qo'shilgan xizmatlaringiz shu yerda ko'rinadi.",
+  "sellerServicesV3SetupTitle": "Sozlamalar yakunlanmagan",
+  "sellerServicesV3SetupText": "Xizmat sozlamalari veb-kabinetda yakunlanadi.",
+  "sellerServicesV3RulesTitle": "Yangi qoidalar qabul qilinmagan",
+  "sellerServicesV3RulesText": "Qabul qilmaguningizcha xizmat mijozlarga ko'rinmaydi.",
+  "sellerServicesV3RulesSoonText": "Qabul qilmasangiz, xizmat mijozlarga ko'rinmay qolishi mumkin.",
+  "sellerServicesV3RulesFix": "Qoidalarni ko'rish va qabul qilish",
+  "sellerServicesV3InactiveTitle": "Nofaol",
+  "sellerServicesV3Activate": "Faollashtirish",
+  "sellerServicesV3CatalogOffTitle": "Katalogda to'xtatilgan",
+  "sellerServicesV3CatalogOffText": "Tezkor Himoya bu xizmatni vaqtincha to'xtatgan. Uni tahrirlab bo'lmaydi.",
+  "sellerServicesV3UnverifiedTitle": "Profil tasdiqlanmagan",
+  "sellerServicesV3UnverifiedText": "Tasdiqlangach, xizmat mijozlarga ko'rinadi.",
+  "sellerServicesV3OtherTitle": "Hozircha mijozlarga ko'rinmaydi",
+  "sellerServicesV3OtherText": "Sababini bilish uchun yordamga yozing.",
+  "sellerServicesV3Support": "Yordamga yozish",
+  "sellerServicesV3VerifyTitle": "Profilingiz hali tasdiqlanmagan",
+  "sellerServicesV3VerifyText": "Tasdiqlangach, xizmatlaringiz mijozlarga ko'rinadi.",
+  "sellerServicesV3VerifyAction": "Tasdiqdan o'tish",
+  "sellerServicesV3ActionPause": "Pauzaga qo'yish",
+  "sellerServicesV3ActionHide": "Nofaol qilish",
+  "sellerServicesV3StatusActiveHint": "Mijozlar ko'radi va buyurtma bera oladi",
+  "sellerServicesV3StatusPausedHint": "Vaqtincha yangi buyurtma kelmaydi",
+  "sellerServicesV3StatusInactiveHint": "Mijozlarga ko'rinmaydi",
+  "sellerServicesV3ErrRules": "Avval xizmat qoidalarini qabul qiling.",
+  "sellerServicesV3ConfigOffFailed": "Holat saqlandi, lekin xizmat hali mijozlarga ko'rinib turishi mumkin. Birozdan keyin qayta urinib ko'ring.",
+  "sellerServicesV3Close": "Yopish",
+  "sellerServicesV3RulesSheetTitle": "Xizmat qoidalari",
+  "sellerServicesV3RulesLead": "Xizmatni yoqish uchun har bir qoidani o'qib, «Qabul qilaman» tugmasini bosing.",
+  "sellerServicesV3RulesPending": "{count, plural, other{{count} ta qoidani qabul qilish kerak}}",
+  "@sellerServicesV3RulesPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerServicesV3RulesPendingText": "Har birini o'qib chiqing. Qabul qilganingiz sana va qurilma bilan yoziladi.",
+  "sellerServicesV3RulesDone": "Hamma qoidalar qabul qilindi",
+  "sellerServicesV3RulesDoneText": "Endi xizmatni yoqishingiz mumkin.",
+  "sellerServicesV3RulesEmpty": "Hozircha qabul qilinadigan qoida yo'q.",
+  "sellerServicesV3RuleVersion": "Versiya {version}",
+  "@sellerServicesV3RuleVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesV3RuleSince": "{date} dan kuchda",
+  "@sellerServicesV3RuleSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesV3RuleFrom": "{date} dan kuchga kiradi",
+  "@sellerServicesV3RuleFrom": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesV3RuleScopeService": "Shu xizmat uchun",
+  "sellerServicesV3RuleScopeCategory": "Xizmat toifasi uchun",
+  "sellerServicesV3RuleScopeGlobal": "Barcha xizmatlar uchun",
+  "sellerServicesV3RuleAccepted": "Qabul qilingan",
+  "sellerServicesV3RuleAcceptedAt": "{date} da qabul qilingan",
+  "@sellerServicesV3RuleAcceptedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesV3RuleAccept": "Qabul qilaman",
+  "sellerServicesV3RuleShow": "Matnni ko'rsatish",
+  "sellerServicesV3RuleHide": "Matnni yashirish",
+  "sellerServicesV3RuleNoBody": "Qoida matni berilmagan.",
+  "sellerServicesV3RuleAcceptFailed": "Qabul qilib bo'lmadi. Qayta urinib ko'ring.",
+  "sellerServicesV3RulesReady": "Tayyor",
+  "sellerServicesV3SearchEmpty": "Bunday xizmat topilmadi.",
+  "sellerServicesV3LockTitle": "Xizmatlar tasdiqdan keyin ochiladi",
+  "sellerServicesV3LockText": "Hisobingiz tasdiqlangach, xizmatlaringiz shu yerda ko'rinadi.",
+  "sellerServicesV3AcceptAllTitle": "Buyurtma qabul qilish",
+  "sellerServicesV3AcceptAllOn": "Yangi buyurtma va Tezkor so'rovlar sizga keladi.",
+  "sellerServicesV3AcceptAllOff": "Pauza yoqilgan. Yangi buyurtma va Tezkor so'rovlar kelmaydi.",
+  "sellerServicesV3AcceptAllSavedOn": "Buyurtma qabul qilish yoqildi",
+  "sellerServicesV3AcceptAllSavedOff": "Pauza yoqildi. Yangi buyurtma kelmaydi.",
+  "sellerServicesV3RulesRow": "Xizmat qoidalari",
+  "sellerServicesV3RulesView": "Qoidalarni ko'rish",
+  "sellerServicesV3StateRules": "Qoidalar qabul qilinmagan",
+  "sellerServicesV3LockRules": "Faollashtirish uchun avval qoidalarni qabul qiling.",
+  "sellerServicesV3FilterEmpty": "Bu holatda xizmat yo'q",
+  "sellerServicesV3Chats": "Shu xizmat bo'yicha chatlar",
+  "sellerServicesV3ChatClient": "Mijoz"
+}

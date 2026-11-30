@@ -1,0 +1,30 @@
+{
+  "voiceNoteRecord": "Ovozli xabar yozish",
+  "voiceNoteLabel": "Ovozli xabar",
+  "voiceNoteRecHint": "Yozilmoqda · 10 daqiqagacha",
+  "voiceNoteRecLeft": "{seconds} soniya qoldi",
+  "@voiceNoteRecLeft": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "voiceNotePaused": "Pauza · davom ettirish mumkin",
+  "voiceNotePause": "Pauza",
+  "voiceNoteResume": "Davom ettirish",
+  "voiceNoteStop": "To'xtatib eshitish",
+  "voiceNoteReview": "Yuborishdan oldin eshitib ko'ring",
+  "voiceNoteLimitReached": "10 daqiqa bo'ldi, yozuv to'xtadi",
+  "voiceNoteDiscard": "Yozuvni o'chirish",
+  "voiceNotePlay": "Tinglash",
+  "voiceNoteSeek": "Ovozli xabar joyi",
+  "voiceNoteSpeed": "Tinglash tezligi",
+  "voiceNoteMicDeniedTitle": "Mikrofonga ruxsat yo'q",
+  "voiceNoteMicDeniedText": "Ovozli xabar yozish uchun telefon sozlamalarida Tezkor Himoya ilovasiga mikrofon ruxsatini bering.",
+  "voiceNoteOpenSettings": "Sozlamalarni ochish",
+  "voiceNoteInCall": "Qo'ng'iroq paytida ovozli xabar yozib bo'lmaydi",
+  "voiceNoteTooShort": "Ovozli xabar juda qisqa",
+  "voiceNoteFailed": "Mikrofonni yoqib bo'lmadi",
+  "voiceNoteMini": "Ovozli xabar"
+}

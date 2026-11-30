@@ -1,0 +1,50 @@
+{
+  "legalTitle": "Huquqiy hujjatlar",
+  "legalIndexSubtitle": "Tezkor Himoya platformasidan foydalanishni tartibga soluvchi amaldagi hujjatlar.",
+  "legalVersion": "Versiya {version}",
+  "@legalVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "legalEmpty": "Hozircha e'lon qilingan hujjatlar yo'q.",
+  "legalNotFound": "Bu hujjat hozir amalda emas yoki boshqa manzilga ko'chirilgan.",
+  "legalLoadError": "Hujjatlar ro'yxatini yuklab bo'lmadi.",
+  "legalFallbackNote": "Hujjat o'zbek tilida ko'rsatilmoqda: {language} tarjimasi hali e'lon qilinmagan.",
+  "@legalFallbackNote": {
+    "placeholders": {
+      "language": {
+        "type": "String"
+      }
+    }
+  },
+  "legalFallbackShort": "O'zbek tilida",
+  "legalLangRu": "ruscha",
+  "legalLangEn": "inglizcha",
+  "legalDocTerms": "Foydalanish shartlari",
+  "legalDocPrivacy": "Maxfiylik siyosati",
+  "legalDocOffer": "Foydalanuvchi ofertasi",
+  "legalDocCookie": "Cookie siyosati",
+  "legalDocRemoteAssistance": "Masofaviy yordamga rozilik",
+  "legalDocRules": "Platforma qoidalari",
+  "legalDocPersonalData": "Shaxsiy ma'lumotlarni qayta ishlashga rozilik",
+  "legalTermsHint": "Tezkor Himoyadan foydalanish bo'yicha asosiy hujjatlar shu yerda jamlangan. O'qish uchun hujjatni bosing.",
+  "legalTermsCount": "{count, plural, other{{count} ta hujjat}}",
+  "@legalTermsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "legalGateTitle": "Huquqiy hujjatlarni qabul qiling",
+  "legalGateTitleUpdated": "Huquqiy hujjatlar yangilandi",
+  "legalGateText": "Tezkor Himoyadan foydalanishni davom ettirish uchun quyidagi hujjatlarning amaldagi versiyalari bilan tanishing va ularni qabul qiling.",
+  "legalGateAccept": "Qabul qilish va davom etish",
+  "legalGateLogout": "Chiqish",
+  "legalGateSos": "Shoshilinch yordam kerakmi? SOS",
+  "legalGateEmpty": "Qabul qilinadigan hujjatlar ro'yxati hali yuklanmadi.",
+  "legalGateAgree": "Yuqoridagi hujjatlar bilan tanishdim va ularga roziman"
+}

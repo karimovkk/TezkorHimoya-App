@@ -1,0 +1,23 @@
+{
+  "voiceNoteRecord": "Записать голосовое",
+  "voiceNoteLabel": "Голосовое сообщение",
+  "voiceNoteRecHint": "Идёт запись · до 10 минут",
+  "voiceNoteRecLeft": "Осталось секунд: {seconds}",
+  "voiceNotePaused": "Пауза · можно продолжить",
+  "voiceNotePause": "Пауза",
+  "voiceNoteResume": "Продолжить",
+  "voiceNoteStop": "Остановить и прослушать",
+  "voiceNoteReview": "Прослушайте перед отправкой",
+  "voiceNoteLimitReached": "Прошло 10 минут, запись остановлена",
+  "voiceNoteDiscard": "Удалить запись",
+  "voiceNotePlay": "Прослушать",
+  "voiceNoteSeek": "Позиция в голосовом",
+  "voiceNoteSpeed": "Скорость воспроизведения",
+  "voiceNoteMicDeniedTitle": "Нет доступа к микрофону",
+  "voiceNoteMicDeniedText": "Чтобы записать голосовое сообщение, разрешите приложению Tezkor Himoya доступ к микрофону в настройках телефона.",
+  "voiceNoteOpenSettings": "Открыть настройки",
+  "voiceNoteInCall": "Во время звонка голосовое не записать",
+  "voiceNoteTooShort": "Голосовое сообщение слишком короткое",
+  "voiceNoteFailed": "Не удалось включить микрофон",
+  "voiceNoteMini": "Голосовое сообщение"
+}

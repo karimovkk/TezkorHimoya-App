@@ -1,0 +1,17 @@
+{
+  "sellerKitMenuUrgent": "Tezkor so'rovlar",
+  "sellerKitMenuDocuments": "Hujjat so'rovlari",
+  "sellerKitMenuVerify": "Tasdiqdan o'tish",
+  "sellerKitSourceAssignment": "Sizga yuborildi",
+  "sellerKitSourceOffer": "Taklif",
+  "sellerKitSourceDocument": "Hujjat so'rovi",
+  "sellerKitAnswerNow": "Javob bering",
+  "sellerKitAnswerOverText": "Buyurtmani endi operator boshqaradi",
+  "sellerKitReadOnlyTitle": "Qabul hozir yopiq",
+  "sellerKitReadOnlyText": "Javob berib bo'lmaydi. Muddat tugasa, buyurtma operatorga o'tadi",
+  "sellerKitDeclineTitle": "Nega rad etasiz?",
+  "sellerKitDeclineNoteNeeded": "«Boshqa» sababi uchun izoh yozing",
+  "sellerKitDocHint": "Birinchi olgan advokat bajaradi",
+  "sellerKitLiveTitle": "Uchrashuv ketyapti",
+  "sellerKitLiveLead": "Mijoz xonada sizni kutmoqda"
+}

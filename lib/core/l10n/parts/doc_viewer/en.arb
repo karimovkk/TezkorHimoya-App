@@ -1,0 +1,17 @@
+{
+  "docViewerModePages": "Page",
+  "docViewerModePagesAt": "Page · {page}/{total}",
+  "docViewerModeReading": "Read",
+  "docViewerModeLabel": "Document view",
+  "docViewerPageCounter": "{page} / {total}",
+  "docViewerPages": "{count, plural, one{{count} page} other{{count} pages}}",
+  "docViewerPageOf": "Page {page} of {total}",
+  "docViewerEmpty": "The document has no text",
+  "docViewerPageError": "Couldn't show this page",
+  "docViewerFileErrorTitle": "Couldn't open the file",
+  "docViewerFileUnsupported": "This type of file can't be shown in the app.",
+  "docViewerFileEncrypted": "The file is password-protected.",
+  "docViewerFileDamaged": "The file is damaged or incomplete.",
+  "docViewerFileTooLarge": "The document is too large to show in the app.",
+  "docViewerFileShareHint": "To open it in another app, tap “Share”."
+}

@@ -1,0 +1,148 @@
+{
+  "@@locale": "uz",
+  "organizationTitle": "Tashkilot",
+  "organizationListTitle": "Mening tashkilotim",
+  "organizationLead": "Advokatlar tashkilotingiz va a'zolarini boshqaring.",
+  "organizationCreate": "Yangi tashkilot",
+  "organizationEmpty": "Hozircha tashkilot yo'q",
+  "organizationEmptyText": "A'zo va xodim qo'shish uchun tashkilot yarating.",
+  "organizationName": "Nomi",
+  "organizationNameRequired": "Tashkilot nomini yozing",
+  "organizationType": "Turi",
+  "organizationTypeAdvocates": "Advokat tashkiloti",
+  "organizationPhone": "Telefon",
+  "organizationInn": "STIR",
+  "organizationRegion": "Viloyat",
+  "organizationAddress": "Manzil",
+  "organizationOptional": "ixtiyoriy",
+  "organizationCreated": "Tashkilot yaratildi",
+  "organizationCreateFailed": "Tashkilot yaratilmadi",
+  "organizationStatusPending": "Tekshiruvda",
+  "organizationStatusVerified": "Tasdiqlangan",
+  "organizationStatusRejected": "Rad etilgan",
+  "organizationStatusActive": "Faol",
+  "organizationStatusInactive": "Nofaol",
+  "organizationStatusSuspended": "To'xtatilgan",
+  "organizationStatusOwner": "Egasi",
+  "organizationStatusMember": "A'zo",
+  "organizationStatusAdmin": "Administrator",
+  "organizationManage": "Boshqaruv paneli",
+  "organizationMembers": "A'zolar",
+  "organizationSumMembers": "{count, plural, other{{count} a'zo}}",
+  "@organizationSumMembers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "organizationSumVerified": "{count, plural, other{{count} tasi tasdiqlangan}}",
+  "@organizationSumVerified": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "organizationSumOrders": "{count, plural, other{{count} faol buyurtma}}",
+  "@organizationSumOrders": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "organizationSumCases": "{count, plural, other{{count} ish}}",
+  "@organizationSumCases": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "organizationSumUrgent": "{count, plural, other{{count} Tezkor}}",
+  "@organizationSumUrgent": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "organizationWorkload": "Ish yuklamasi",
+  "organizationMembersHint": "A'zoni bossangiz, uning xizmatlari va ish yuki ochiladi.",
+  "organizationNoMembers": "Tashkilotda hali a'zo yo'q.",
+  "organizationActiveTitle": "Faol ishlar",
+  "organizationTabOrders": "Buyurtmalar",
+  "organizationTabCases": "Ishlar",
+  "organizationTabUrgent": "Tezkor",
+  "organizationNoWorks": "Bu bo'limda faol ish yo'q.",
+  "organizationVerApproved": "Tasdiqlangan",
+  "organizationVerPending": "Tasdiq kutilmoqda",
+  "organizationVerRejected": "Rad etilgan",
+  "organizationTypeAdvokat": "Advokat",
+  "organizationTypeYurist": "Yurist",
+  "organizationUnrated": "Hali baholanmagan",
+  "organizationMemberLoad": "{orders} buyurtma · {cases} ish · {urgent} Tezkor",
+  "@organizationMemberLoad": {
+    "placeholders": {
+      "orders": {
+        "type": "int"
+      },
+      "cases": {
+        "type": "int"
+      },
+      "urgent": {
+        "type": "int"
+      }
+    }
+  },
+  "organizationKindOrder": "Buyurtma",
+  "organizationKindCase": "Ish",
+  "organizationKindUrgent": "Tezkor so'rov",
+  "organizationKindDocument": "Hujjat so'rovi",
+  "organizationWorkPending": "Kutilmoqda",
+  "organizationWorkInProgress": "Jarayonda",
+  "organizationWorkActive": "Faol",
+  "organizationWorkCompleted": "Yakunlangan",
+  "organizationWorkCancelled": "Bekor qilingan",
+  "organizationWorkClaimed": "Olingan",
+  "organizationWorkOpen": "Ochiq",
+  "organizationWorkUntitled": "Ish",
+  "organizationDetailId": "Raqam",
+  "organizationDetailKind": "Turi",
+  "organizationDetailStatus": "Holat",
+  "organizationDetailMember": "Mas'ul",
+  "organizationDetailClient": "Mijoz",
+  "organizationDetailCreated": "Yaratilgan",
+  "organizationDetailUpdated": "Yangilangan",
+  "organizationFilterMember": "A'zo",
+  "organizationFilterStatus": "Holat",
+  "organizationAllMembers": "Barcha a'zolar",
+  "organizationAllStatuses": "Barcha holatlar",
+  "organizationTotal": "{count, plural, other{Jami: {count}}}",
+  "@organizationTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "organizationAddMember": "A'zo qo'shish",
+  "organizationAddSearch": "Ism yoki telefon",
+  "organizationAddPickTitle": "Kimni qo'shasiz?",
+  "organizationAddChange": "Boshqasini tanlash",
+  "organizationAddRole": "Lavozim",
+  "organizationAddRoleHint": "Masalan, katta yurist",
+  "organizationAddDone": "A'zo qo'shildi",
+  "organizationAddFailed": "A'zo qo'shilmadi",
+  "organizationAddEmpty": "Hech kim topilmadi",
+  "organizationAddPickRequired": "Kimni qo'shishni tanlang",
+  "organizationAddDenied": "Bu tashkilotga a'zo qo'sha olmaysiz.",
+  "organizationNotOwnerNote": "Siz bu tashkilot egasi emassiz. Faqat a'zolar ro'yxati ko'rinadi.",
+  "organizationMemberKicker": "Tashkilot a'zosi",
+  "organizationTabServices": "Xizmatlar",
+  "organizationTabWorkload": "Ish yuki",
+  "organizationMemberNotFound": "A'zo topilmadi",
+  "organizationMemberNotFoundText": "Bu mutaxassis tashkilotingiz a'zolari orasida yo'q.",
+  "organizationServicesLead": "A'zo xizmatlarini boshqarasiz: holat va o'chirish. Qoidalarni a'zo o'zi qabul qiladi."
+}

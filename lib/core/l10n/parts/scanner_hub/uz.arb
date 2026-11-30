@@ -1,0 +1,16 @@
+{
+  "scannerHubDocument": "Hujjat",
+  "scannerHubDocumentLead": "Chetlari o'zi topiladi va to'g'rilanadi",
+  "scannerHubIdCard": "ID karta",
+  "scannerHubIdCardLead": "Old va orqa tomoni bitta varaqda, asl o'lchamda",
+  "scannerHubBook": "Kitob",
+  "scannerHubBookLead": "Ochiq kitob ikki sahifaga bo'linadi",
+  "scannerHubText": "Matn",
+  "scannerHubTextLead": "Sahifadagi yozuv matnga aylanadi",
+  "scannerHubModesTitle": "Nimani skanerlaymiz?",
+  "scannerHubModesHint": "Bosib turing — skanerlash turini tanlang",
+  "scannerHubSearch": "Hujjat nomini qidiring",
+  "scannerHubRecent": "Oxirgilar",
+  "scannerHubNoResults": "Bu nom bilan hujjat topilmadi",
+  "scannerHubTips": "Hujjatni yorug' joyda, tekis yuzaga qo'ying. Kamera chetlarni o'zi topadi. Saqlagach PDF'ni ulashish mumkin."
+}

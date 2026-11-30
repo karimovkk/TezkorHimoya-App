@@ -1,0 +1,131 @@
+{
+  "items": [
+    {
+      "key": "tashkent",
+      "labels": {
+        "uz_latn": "Toshkent shahri",
+        "uz_cyrl": "Тошкент шаҳри",
+        "ru": "Город Ташкент",
+        "en": "Tashkent city"
+      }
+    },
+    {
+      "key": "tashkent_region",
+      "labels": {
+        "uz_latn": "Toshkent viloyati",
+        "uz_cyrl": "Тошкент вилояти",
+        "ru": "Ташкентская область",
+        "en": "Tashkent region"
+      }
+    },
+    {
+      "key": "karakalpakstan",
+      "labels": {
+        "uz_latn": "Qoraqalpog‘iston Respublikasi",
+        "uz_cyrl": "Қорақалпоғистон Республикаси",
+        "ru": "Республика Каракалпакстан",
+        "en": "Republic of Karakalpakstan"
+      }
+    },
+    {
+      "key": "andijan",
+      "labels": {
+        "uz_latn": "Andijon viloyati",
+        "uz_cyrl": "Андижон вилояти",
+        "ru": "Андижанская область",
+        "en": "Andijan region"
+      }
+    },
+    {
+      "key": "bukhara",
+      "labels": {
+        "uz_latn": "Buxoro viloyati",
+        "uz_cyrl": "Бухоро вилояти",
+        "ru": "Бухарская область",
+        "en": "Bukhara region"
+      }
+    },
+    {
+      "key": "fergana",
+      "labels": {
+        "uz_latn": "Farg‘ona viloyati",
+        "uz_cyrl": "Фарғона вилояти",
+        "ru": "Ферганская область",
+        "en": "Fergana region"
+      }
+    },
+    {
+      "key": "jizzakh",
+      "labels": {
+        "uz_latn": "Jizzax viloyati",
+        "uz_cyrl": "Жиззах вилояти",
+        "ru": "Джизакская область",
+        "en": "Jizzakh region"
+      }
+    },
+    {
+      "key": "namangan",
+      "labels": {
+        "uz_latn": "Namangan viloyati",
+        "uz_cyrl": "Наманган вилояти",
+        "ru": "Наманганская область",
+        "en": "Namangan region"
+      }
+    },
+    {
+      "key": "navoi",
+      "labels": {
+        "uz_latn": "Navoiy viloyati",
+        "uz_cyrl": "Навоий вилояти",
+        "ru": "Навоийская область",
+        "en": "Navoi region"
+      }
+    },
+    {
+      "key": "kashkadarya",
+      "labels": {
+        "uz_latn": "Qashqadaryo viloyati",
+        "uz_cyrl": "Қашқадарё вилояти",
+        "ru": "Кашкадарьинская область",
+        "en": "Kashkadarya region"
+      }
+    },
+    {
+      "key": "samarkand",
+      "labels": {
+        "uz_latn": "Samarqand viloyati",
+        "uz_cyrl": "Самарқанд вилояти",
+        "ru": "Самаркандская область",
+        "en": "Samarkand region"
+      }
+    },
+    {
+      "key": "syrdarya",
+      "labels": {
+        "uz_latn": "Sirdaryo viloyati",
+        "uz_cyrl": "Сирдарё вилояти",
+        "ru": "Сырдарьинская область",
+        "en": "Syrdarya region"
+      }
+    },
+    {
+      "key": "surkhandarya",
+      "labels": {
+        "uz_latn": "Surxondaryo viloyati",
+        "uz_cyrl": "Сурхондарё вилояти",
+        "ru": "Сурхандарьинская область",
+        "en": "Surkhandarya region"
+      }
+    },
+    {
+      "key": "khorezm",
+      "labels": {
+        "uz_latn": "Xorazm viloyati",
+        "uz_cyrl": "Хоразм вилояти",
+        "ru": "Хорезмская область",
+        "en": "Khorezm region"
+      }
+    }
+  ],
+  "total": 14
+}

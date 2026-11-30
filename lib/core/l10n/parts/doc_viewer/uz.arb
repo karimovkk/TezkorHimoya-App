@@ -1,0 +1,54 @@
+{
+  "docViewerModePages": "Varaq",
+  "docViewerModePagesAt": "Varaq · {page}/{total}",
+  "@docViewerModePagesAt": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "docViewerModeReading": "O'qish",
+  "docViewerModeLabel": "Hujjat ko'rinishi",
+  "docViewerPageCounter": "{page} / {total}",
+  "@docViewerPageCounter": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "docViewerPages": "{count, plural, other{{count} bet}}",
+  "@docViewerPages": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "docViewerPageOf": "{page}-bet, jami {total}",
+  "@docViewerPageOf": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "docViewerEmpty": "Hujjatda matn yo'q",
+  "docViewerPageError": "Bu betni ko'rsatib bo'lmadi",
+  "docViewerFileErrorTitle": "Faylni ochib bo'lmadi",
+  "docViewerFileUnsupported": "Bu turdagi faylni ilovada ko'rsatib bo'lmaydi.",
+  "docViewerFileEncrypted": "Fayl parol bilan himoyalangan.",
+  "docViewerFileDamaged": "Fayl buzilgan yoki to'liq yuklanmagan.",
+  "docViewerFileTooLarge": "Hujjat ilovada ko'rsatish uchun juda katta.",
+  "docViewerFileShareHint": "Uni boshqa ilovada ochish uchun «Ulashish»ni bosing."
+}

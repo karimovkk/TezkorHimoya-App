@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tezkor menyu belgilarini quick_actions plagini nomi bo'yicha qidiradi
+     (Resources.getIdentifier("qa_<kalit>") — nom Dart kodida): release'dagi resurs
+     qisqartiruvchi ularni o'chirib yubormasin. Bu fayl ilovaga qo'shilmaydi. -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/qa_*,@drawable/glyph_*" />

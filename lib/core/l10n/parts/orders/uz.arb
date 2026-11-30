@@ -1,0 +1,358 @@
+{
+  "ordersTitle": "Buyurtmalar",
+  "ordersTabAll": "Hammasi",
+  "ordersTabActive": "Faol",
+  "ordersTabCompleted": "Yakunlangan",
+  "ordersPhaseInProgress": "Ish jarayonida",
+  "ordersPhaseReview": "Bekor qilish ko'rib chiqilmoqda",
+  "ordersPhaseCompleted": "Yakunlandi",
+  "ordersPhaseRated": "Baholandi",
+  "ordersPhaseCancelled": "Bekor qilindi",
+  "ordersPhaseAccepting": "Mutaxassis qabul qilishi kutilmoqda",
+  "ordersPhaseClosed": "Buyurtma yopildi",
+  "ordersLeadClosed": "Buyurtmani Tezkor Himoya operatori yopdi. Savolingiz bo'lsa, yordamga yozing.",
+  "ordersStepRequest": "So'rov",
+  "ordersStepAccept": "Qabul",
+  "ordersStepWork": "Jarayonda",
+  "ordersStepDone": "Natija",
+  "ordersStepCount": "{n}/4",
+  "@ordersStepCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersStageTextMatching": "Mutaxassis tanlanmoqda",
+  "ordersStageTextWork": "Mutaxassis ishlamoqda",
+  "ordersEmptyText": "Buyurtmalaringiz shu yerda ko'rinadi. Har bir bosqichni shu yerda kuzatasiz.",
+  "ordersEmptyTab": "Bu bo'limda buyurtma yo'q",
+  "ordersOpenChat": "Chatni ochish",
+  "ordersViewChat": "Chatni ko'rish",
+  "ordersChatReadOnly": "Buyurtma yakunlangan. Chatni faqat o'qish mumkin.",
+  "ordersCancel": "Bekor qilish",
+  "ordersCancelTitle": "Buyurtmani bekor qilish",
+  "ordersCancelLead": "Buyurtma bekor qilinadi. Bu amalni qaytarib bo'lmaydi.",
+  "ordersReason": "Sabab",
+  "ordersReasonHint": "Masalan: fikrimdan qaytdim",
+  "ordersCancelConfirm": "Ha, bekor qilish",
+  "ordersCancelling": "Bekor qilinmoqda…",
+  "ordersKeep": "Orqaga",
+  "ordersMissingTitle": "Buyurtma topilmadi",
+  "ordersMissingText": "Bu buyurtma sizning ro'yxatingizda yo'q. Ro'yxatga qaytib, buyurtmani qayta tanlang.",
+  "ordersBackToList": "Xizmat buyurtmalarim",
+  "ordersFactsTitle": "Buyurtma haqida",
+  "ordersFactSellerPhone": "Mutaxassis telefoni",
+  "ordersPhoneHidden": "Keyinroq ochiladi",
+  "ordersPhoneServiceClosed": "Xizmat yakunlangan. Raqam yashirildi.",
+  "ordersFactChannel": "Bog'lanish",
+  "ordersFactTime": "Qulay vaqt",
+  "ordersFactNote": "Izohingiz",
+  "ordersFactContactSpeed": "Bog'lanish tezligi",
+  "ordersChannelChat": "Chat",
+  "ordersChannelAudio": "Audio qo'ng'iroq",
+  "ordersChannelVideo": "Video qo'ng'iroq",
+  "ordersChannelMeeting": "Uchrashuv",
+  "ordersAwaitingOver": "Mutaxassis vaqtida javob bermadi. Buyurtmangizni Tezkor Himoya operatori davom ettiradi.",
+  "ordersReplacementTitle": "Buyurtmangiz boshqa mutaxassisga topshirildi",
+  "ordersReplacementPrivacy": "Yangi mutaxassis avvalgi chatingizni ko'rmaydi.",
+  "ordersReplacementChatLater": "Mutaxassis qabul qilgach, u bilan yangi chat va qo'ng'iroqlar ochiladi.",
+  "ordersStartWaitClient": "Mutaxassis ishni boshlashi kutilmoqda",
+  "ordersDeadlinePaused": "Muddat to'xtatilgan",
+  "ordersDeadlinePausedText": "Bekor qilish so'rovi ko'rib chiqilguncha vaqt hisoblanmaydi.",
+  "ordersDueOn": "Topshirish: {date}",
+  "@ordersDueOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersOverdue": "Muddat o'tib ketdi",
+  "ordersResultTitle": "Ish natijasi",
+  "ordersResultFile": "Natija fayli",
+  "ordersResultDownload": "Yuklab olish",
+  "ordersResultFailed": "Faylni yuklab bo'lmadi. Qayta urining.",
+  "ordersRatingTitle": "Ishni baholang",
+  "ordersRatingLead": "Baholash yakunlangandan keyin 15 daqiqa davomida ochiq. 1–2 baho sifat bo'limiga shikoyat sifatida yuboriladi.",
+  "ordersRatingGiven": "Sizning bahoyingiz: {n} / 5",
+  "@ordersRatingGiven": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersRatingThanks": "Rahmat! Bahoyingiz qabul qilindi.",
+  "ordersRatingComplaintMade": "Past bahoingiz sifat bo'limiga yuborildi. Operator siz bilan bog'lanadi.",
+  "ordersRatingClosed": "Baholash muddati (15 daqiqa) tugagan.",
+  "ordersRatingError": "Bahoni yuborib bo'lmadi. Qayta urinib ko'ring.",
+  "ordersRatingStar": "{n} yulduz",
+  "@ordersRatingStar": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersRatingLabel1": "Juda yomon",
+  "ordersRatingLabel2": "Yomon",
+  "ordersRatingLabel3": "O'rtacha",
+  "ordersRatingLabel4": "Yaxshi",
+  "ordersRatingLabel5": "A'lo",
+  "ordersRatingCommentLabel": "Izoh",
+  "ordersRatingLowHint": "Izohingiz sifat bo'limiga shikoyat bilan birga yuboriladi.",
+  "ordersRatingLowPh": "Nima noto'g'ri bo'ldi?",
+  "ordersRatingCommentPh": "Mutaxassis haqida fikringiz",
+  "ordersRatingSubmit": "Bahoni yuborish",
+  "ordersRatingSending": "Yuborilmoqda…",
+  "ordersRatingLeft": "Baholash uchun {time} qoldi",
+  "@ordersRatingLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersComplaintLead": "Xizmat sifati bo'yicha muammo bormi?",
+  "ordersComplaintOpen": "Shikoyat qilish",
+  "ordersComplaintTitle": "Shikoyat sababi",
+  "ordersComplaintAsk": "Nima noto'g'ri bo'ldi?",
+  "ordersComplaintExample": "Masalan: natija kelishilganidek emas yoki muddat buzildi.",
+  "ordersComplaintHint": "Kamida {n} ta belgi. Shikoyatni Tezkor Himoya operatori ko'rib chiqadi.",
+  "@ordersComplaintHint": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersComplaintSend": "Shikoyatni yuborish",
+  "ordersComplaintSending": "Yuborilmoqda…",
+  "ordersComplaintCancel": "Bekor qilish",
+  "ordersComplaintPending": "Shikoyatingizni operator ko'rib chiqmoqda. Qarorni shu yerda ko'rasiz.",
+  "ordersComplaintClosed": "Shikoyat muddati tugadi.",
+  "ordersComplaintError": "Shikoyatni yuborib bo'lmadi. Qayta urinib ko'ring.",
+  "ordersReviewProblemTitle": "Muammo bormi?",
+  "ordersReviewProblemLead": "Ishni davom ettirib bo'lmasa, bekor qilishni so'rang. So'rovni operator ko'rib chiqadi.",
+  "ordersReviewRequest": "Bekor qilishni so'rash",
+  "ordersReviewDialogTitle": "Buyurtmani bekor qilishni so'rash",
+  "ordersReviewDialogLead": "Boshlangan ishni o'zingiz bekor qila olmaysiz. Sababini batafsil yozing. Operator ko'rib chiqadi, qaror chiqquncha muddat to'xtab turadi.",
+  "ordersReviewReason": "Sabab",
+  "ordersReviewReasonShort": "Sababni batafsilroq yozing: kamida {n} ta belgi.",
+  "@ordersReviewReasonShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersReviewSubmit": "So'rov yuborish",
+  "ordersReviewSending": "Yuborilmoqda…",
+  "ordersReviewError": "So'rovni yuborib bo'lmadi. Qayta urinib ko'ring.",
+  "ordersReviewAlreadyOpen": "Bu buyurtma bo'yicha bekor qilish so'rovi allaqachon ochiq.",
+  "ordersReviewTitle": "Bekor qilish so'rovi ko'rib chiqilmoqda",
+  "ordersReviewBySeller": "Mutaxassis buyurtmani bekor qilishni so'radi. Operator ikkala tomon bilan bog'lanadi. Muddat to'xtatildi.",
+  "ordersReviewByMe": "So'rovingiz operatorga yuborildi. Qaror chiqquncha muddat to'xtatildi.",
+  "ordersReviewReasonLabel": "Sabab",
+  "ordersReviewSent": "Yuborilgan: {date}",
+  "@ordersReviewSent": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersReviewResolvedTitle": "Bekor qilish so'rovi bo'yicha qaror",
+  "ordersReviewResolvedNote": "Operator izohi",
+  "ordersReviewDiscussionText": "Qaror alohida chatda muhokama qilinadi. Asosiy chat o'zgarmaydi.",
+  "ordersReviewDiscussionOpen": "Operator bilan chatni ochish",
+  "ordersReviewDiscussionClosed": "Operator muhokamani yopdi. Tarixni o'qish mumkin, yangi xabar yozib bo'lmaydi.",
+  "ordersReviewDiscussionHistory": "Muhokama tarixi",
+  "ordersOutcomeContinue": "Ish davom etadi.",
+  "ordersOutcomeCancel": "Buyurtma bekor qilindi.",
+  "ordersOutcomeReassign": "Buyurtma boshqa mutaxassisga o'tkazildi.",
+  "ordersOutcomeOther": "Qaror tafsilotlarini buyurtmada ko'ring.",
+  "ordersCancelledTitle": "Bu buyurtma yopilgan",
+  "ordersCancelledText": "Xuddi shu masala bo'yicha katalogdan boshqa mutaxassisni tanlashingiz mumkin.",
+  "ordersCancelledFind": "Boshqa mutaxassis topish",
+  "ordersHoursLeft": "{h} soat {m} daqiqa qoldi",
+  "@ordersHoursLeft": {
+    "placeholders": {
+      "h": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersMinutesLeft": "{m} daqiqa qoldi",
+  "@ordersMinutesLeft": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersTimeUp": "Vaqt tugadi",
+  "ordersPaused": "Ish to'xtatilgan",
+  "ordersRework": "Qayta bajarishda",
+  "ordersFileOpenFailed": "Faylni ochib bo'lmadi.",
+  "ordersStatusNew": "Yangi",
+  "ordersStatusWaitingInfo": "Ma'lumot kutilmoqda",
+  "ordersStatusWaitingDocs": "Hujjatlar kutilmoqda",
+  "ordersStatusPending": "Mutaxassis javobi kutilmoqda",
+  "ordersStatusCancellationReview": "Bekor qilish ko'rib chiqilmoqda",
+  "ordersStatusSellerSelection": "Mutaxassis tanlanmoqda",
+  "ordersStatusSentToSeller": "Mutaxassisga yuborildi",
+  "ordersStatusAccepted": "Qabul qilindi",
+  "ordersStatusStarted": "Ish boshlandi",
+  "ordersStatusInProgress": "Jarayonda",
+  "ordersStatusResultReady": "Natija tayyor",
+  "ordersStatusQualityCheck": "Sifat tekshiruvida",
+  "ordersStatusDelivered": "Topshirildi",
+  "ordersStatusClientConfirmation": "Tasdiqlashingiz kutilmoqda",
+  "ordersStatusCompleted": "Yakunlandi",
+  "ordersStatusRated": "Baholandi",
+  "ordersStatusLost": "Bekor bo'ldi",
+  "ordersStatusCancelled": "Bekor qilindi",
+  "ordersStatusDeclined": "Rad etildi",
+  "ordersStatusResolutionRequired": "Qaror kutilmoqda",
+  "ordersStatusReassigned": "Boshqa mutaxassisga o'tkazildi",
+  "ordersResolutionTitle": "Buyurtma holati",
+  "ordersResolutionTitleChoose": "Buyurtmangizni davom ettiramiz",
+  "ordersResolutionTitleClosed": "Buyurtma yopildi",
+  "ordersResolutionTitleReassign": "Yangi mutaxassis",
+  "ordersResolutionTitleExpired": "Tanlov muddati tugadi",
+  "ordersResolutionLeadChoose": "Tanlangan mutaxassis bu buyurtmani hozir qabul qila olmadi. Qanday davom etishni tanlang.",
+  "ordersResolutionLeadClosed": "Bu buyurtmani Tezkor Himoya operatori yopdi.",
+  "ordersResolutionLeadReassign": "Buyurtma o'zgarmaydi, faqat mutaxassis almashadi.",
+  "ordersResolutionLeadWorking": "Tezkor Himoya operatori buyurtmangiz bilan shug'ullanmoqda. Yangilik bo'lishi bilan shu yerda ko'rasiz.",
+  "ordersResolutionExpired": "Tanlov muddati tugadi. Operator siz bilan bog'lanadi.",
+  "ordersResolutionDeadline": "Tanlash uchun qolgan vaqt: {time}",
+  "@ordersResolutionDeadline": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersResolutionFromOperator": "Tezkor Himoya operatoridan",
+  "ordersResolutionChooseLabel": "Qanday davom etishni tanlang",
+  "ordersResolutionChoiceReassign": "Boshqa mutaxassis",
+  "ordersResolutionChoiceTextReassign": "Boshqa mos mutaxassis biriktiriladi. Buyurtma, chat va hujjatlar saqlanadi.",
+  "ordersResolutionChoiceMetaReassign": "Avvalgi shartlar saqlanadi",
+  "ordersResolutionConfirmReassign": "Boshqa mutaxassis tanlansinmi?",
+  "ordersResolutionConfirmTextReassign": "Avvalgi mutaxassisdan tashqari eng mos mutaxassis tanlanadi.",
+  "ordersResolutionSubmitReassign": "Boshqa mutaxassis",
+  "ordersResolutionBack": "Orqaga",
+  "ordersResolutionNote": "Izoh",
+  "ordersResolutionNotePh": "Operator uchun qo'shimcha ma'lumot",
+  "ordersResolutionError": "Tanlovni yuborib bo'lmadi",
+  "ordersResolutionLost": "Javob kelmadi. Tanlovingiz o'zgartirilmasdan qayta yuboriladi.",
+  "ordersResolutionReassignSteps": "Yangi mutaxassis bosqichlari",
+  "ordersResolutionRstepChosen": "Tanlov qabul qilindi",
+  "ordersResolutionRstepSearching": "Ko'rib chiqilmoqda",
+  "ordersResolutionRstepFound": "{name} biriktirildi",
+  "@ordersResolutionRstepFound": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersResolutionRstepContinue": "Ish davom etadi",
+  "ordersResolutionReassignWait": "Tezkor Himoya operatori so'rovingizni ko'rib chiqmoqda. Yangilik bo'lishi bilan shu yerda va bildirishnomada ko'rasiz.",
+  "ordersResolutionReassignGoing": "Yangi mutaxassis biriktirildi. Buyurtma odatdagidek davom etadi.",
+  "ordersResolutionClosedOrder": "Buyurtma yopildi",
+  "ordersResolutionClosedChatRead": "Chat faqat o'qish uchun",
+  "ordersResolutionClosedChatOpen": "Chat tarixi saqlanadi",
+  "ordersResolutionClosedChat": "Chat yopildi",
+  "ordersResolutionClosedCalls": "Qo'ng'iroqlar o'chirildi",
+  "ordersResolutionClosedServices": "Bu buyurtma bo'yicha xizmatlar to'xtatildi",
+  "ordersDetailTitle": "Buyurtma",
+  "ordersEmptyTitle": "Hali buyurtmangiz yo'q",
+  "ordersEmptyCta": "Xizmatlarni ko'rish",
+  "ordersCase": "ISH",
+  "ordersCaseAssigning": "Tayinlanmoqda",
+  "ordersRowSpecialist": "Mutaxassis",
+  "ordersRowDetails": "Buyurtma tafsilotlari",
+  "ordersRowHistory": "Jarayon tarixi",
+  "ordersCreatedAt": "Buyurtma berildi: {date}",
+  "@ordersCreatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersHistoryCreated": "Buyurtma berildi",
+  "ordersHistoryStarted": "Ish boshlandi",
+  "ordersHistoryResultLater": "Natija shu yerda chiqadi",
+  "ordersRequestShort": "Tezkor Himoya eng mos mutaxassisni tanlaydi",
+  "ordersAwaitingShort": "Qabul qilgach, chat ochiladi",
+  "ordersChooseTitle": "Qanday davom etamiz?",
+  "ordersChooseShort": "Mutaxassis buyurtmani qabul qila olmadi",
+  "ordersChoose": "Tanlash",
+  "ordersResolvingShort": "Tezkor Himoya operatori shug'ullanmoqda",
+  "ordersStartWaitShort": "Boshlagach, topshirish muddati hisoblanadi",
+  "ordersPausedShort": "Davom etishi bilan shu yerda ko'rasiz",
+  "ordersRateLeft": "Baholash · {time} qoldi",
+  "@ordersRateLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersDueDays": "{n} kun",
+  "@ordersDueDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersDueHours": "{n} soat",
+  "@ordersDueHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersDueMinutes": "{n} daqiqa",
+  "@ordersDueMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersCancelProblemLead": "Fikringiz o'zgargan bo'lsa, buyurtmani bekor qilishingiz mumkin.",
+  "ordersOptional": "Ixtiyoriy",
+  "ordersReviewReasonHint": "Nima bo'lganini batafsil yozing",
+  "ordersSpeedWithin15Min": "15 daqiqa ichida",
+  "ordersSpeedWithin1Hour": "1 soat ichida",
+  "ordersSpeedToday": "Bugun",
+  "ordersSpeedTomorrow": "Ertaga",
+  "ordersCallAudio": "Audio qo'ng'iroq",
+  "ordersCallVideo": "Video qo'ng'iroq",
+  "ordersCallAudioShort": "Audio",
+  "ordersCallVideoShort": "Video",
+  "ordersCallPeer": "Mutaxassis",
+  "ordersCallFailed": "Qo'ng'iroqni boshlab bo'lmadi. Qayta urinib ko'ring.",
+  "ordersCallUnavailable": "Bu buyurtmada hozircha qo'ng'iroq qilib bo'lmaydi. Chatga yozing, mutaxassis javob beradi.",
+  "ordersCallEndCurrentTitle": "Hozirgi qo'ng'iroq tugaydi",
+  "ordersCallEndCurrentText": "Bir vaqtda bitta qo'ng'iroq bo'ladi. Mutaxassisga qo'ng'iroq qilsangiz, davom etayotgan suhbat tugatiladi.",
+  "ordersCallEndCurrentConfirm": "Tugatib, qo'ng'iroq qilish",
+  "ordersTimelineTitle": "Jarayon",
+  "ordersBadgeChat": "Himoyalangan chat",
+  "ordersTimelineEstimated": "taxminiy",
+  "ordersTimelineWaiting": "Kutilmoqda",
+  "ordersCallRound": "Qo'ng'iroq qilish",
+  "ordersCallChoose": "Qanday qo'ng'iroq qilamiz?",
+  "ordersReplacementKept": "Buyurtmangiz o'zgarmaydi, faqat mutaxassis almashadi.",
+  "ordersOutcomeNewTerms": "Buyurtma shartlari yangilandi."
+}

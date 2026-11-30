@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Davom etayotgan qo'ng'iroq bildirishnomasining kichik belgisi (holat qatori):
+     Phosphor "phone" (Fill, MIT — assets/fonts/phosphor/Phosphor-Fill.ttf, U+E3B8)
+     glifi, 24 dp maydonda 20 dp ga sig'dirilgan. Bir rangli oq — rangni tizim beradi. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M22.00,17.10Q21.85,18.15 21.35,19.05Q20.88,19.95 20.12,20.60Q19.38,21.25 18.43,21.62Q17.48,22.00 16.40,22.00L16.40,22.00Q13.43,22.00 10.80,20.88Q8.18,19.73 6.23,17.77Q4.28,15.82 3.12,13.20Q2.00,10.57 2.00,7.60Q2.00,6.52 2.38,5.57Q2.75,4.62 3.40,3.88Q4.05,3.12 4.95,2.65Q5.83,2.15 6.88,2.02L6.90,2.00Q6.92,2.00 6.98,2.00Q7.03,2.00 7.08,2.00Q7.58,2.00 7.98,2.26Q8.38,2.52 8.55,2.95L8.55,2.97L10.68,7.67L10.68,7.70Q10.72,7.82 10.76,7.99Q10.80,8.15 10.80,8.32Q10.80,8.57 10.72,8.80Q10.65,9.02 10.53,9.20L10.55,9.20Q10.53,9.22 10.51,9.24Q10.50,9.25 10.47,9.27L8.40,11.75Q8.95,12.88 10.04,13.95Q11.12,15.02 12.28,15.60L14.73,13.53Q14.73,13.50 14.75,13.49Q14.78,13.47 14.80,13.47L14.80,13.47Q14.98,13.35 15.20,13.28Q15.43,13.20 15.68,13.20Q15.85,13.20 16.01,13.24Q16.18,13.28 16.33,13.32L16.30,13.32L16.33,13.32L21.03,15.45Q21.48,15.62 21.74,16.02Q22.00,16.43 22.00,16.93Q22.00,16.98 22.00,17.02Q22.00,17.07 21.98,17.12L22.00,17.10Z" />
+</vector>

@@ -1,0 +1,23 @@
+{
+  "voiceNoteRecord": "Record a voice message",
+  "voiceNoteLabel": "Voice message",
+  "voiceNoteRecHint": "Recording · up to 10 minutes",
+  "voiceNoteRecLeft": "{seconds} s left",
+  "voiceNotePaused": "Paused · you can carry on",
+  "voiceNotePause": "Pause",
+  "voiceNoteResume": "Resume",
+  "voiceNoteStop": "Stop and listen",
+  "voiceNoteReview": "Listen before sending",
+  "voiceNoteLimitReached": "10 minutes reached, recording stopped",
+  "voiceNoteDiscard": "Delete the recording",
+  "voiceNotePlay": "Play",
+  "voiceNoteSeek": "Voice message position",
+  "voiceNoteSpeed": "Playback speed",
+  "voiceNoteMicDeniedTitle": "No microphone access",
+  "voiceNoteMicDeniedText": "To record a voice message, allow Tezkor Himoya to use the microphone in your phone settings.",
+  "voiceNoteOpenSettings": "Open settings",
+  "voiceNoteInCall": "You can't record a voice message during a call",
+  "voiceNoteTooShort": "The voice message is too short",
+  "voiceNoteFailed": "Couldn't turn on the microphone",
+  "voiceNoteMini": "Voice message"
+}

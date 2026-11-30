@@ -1,0 +1,186 @@
+{
+  "lawyerAiHints": "Ish yoki qonun bo'yicha savolingizni yozing, TH AI yordam beradi\nIsh yoki qonun bo'yicha savolingizni yozing\nIsh yoki qonun bo'yicha savol yozing\nTH AI'ga savolingizni yozing\nSavolingizni yozing…",
+  "@lawyerAiHints": {
+    "description": "Advokat va yurist bosh sahifasidagi AI maydoni va TH AI sahifasidagi yozish maydoni yo'riqnomasi — uzunidan qisqasiga, har biri alohida qatorda. Maydonga bir qatorda to'liq sig'adigan eng uzuni ko'rsatiladi (HintFit). Advokat va yurist uchun bitta matn."
+  },
+  "lawyerAiOpen": "TH AI'ni ochish",
+  "lawyerAiStop": "To'xtatish",
+  "lawyerAiTitle": "TH AI",
+  "lawyerAiTagline": "Ishlar va mijozlar bo'yicha yordamchi",
+  "lawyerAiThinking": "Javob tayyorlanmoqda…",
+  "lawyerAiElapsed": "O'tgan vaqt",
+  "lawyerAiNewChat": "Yangi suhbat",
+  "lawyerAiIntroTitle": "Bugun nimadan boshlaymiz?",
+  "lawyerAiIntroText": "Ishlar, muddatlar va mijoz so'rovlari bo'yicha tahlil va qoralamalar tayyorlayman.",
+  "lawyerAiSuggest": "Tayyor savollar",
+  "lawyerAiPromptPrioritize": "Ishlarimni ustuvorlik bo'yicha tartiblang",
+  "lawyerAiPromptDeadlines": "Yaqin muddatlarni ko'rsating",
+  "lawyerAiDisclaimer": "TH AI javobi yakuniy yuridik qaror emas",
+  "lawyerAiLimited": "Cheklangan rejim: javob soddalashtirilgan bo'lishi mumkin.",
+  "lawyerAiPartial": "Ba'zi ma'lumotlar yuklanmadi.",
+  "lawyerAiEmptyAnswer": "TH AI matnli javob qaytarmadi.",
+  "lawyerAiOpenTo": "Ochish: {title}",
+  "@lawyerAiOpenTo": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyerAiBasedOn": "Asoslangan:",
+  "lawyerAiDraft": "Qoralama",
+  "lawyerAiShowAll": "To'liq ko'rish",
+  "lawyerAiShowLess": "Qisqartirish",
+  "lawyerAiNotSent": "Javob olinmadi",
+  "lawyerAiStopped": "So'rov to'xtatildi. Savolingiz saqlandi, uni qayta yuborishingiz mumkin.",
+  "lawyerAiErrTimeout": "Javob juda uzoq kutildi. Birozdan so'ng qayta urinib ko'ring.",
+  "lawyerAiErrRate": "So'rovlar juda ko'p. Birozdan so'ng qayta urinib ko'ring.",
+  "lawyerAiErrFailed": "TH AI hozir javob bera olmadi. Birozdan so'ng qayta urinib ko'ring.",
+  "lawyerAiErrMode": "TH AI hozircha sozlanmagan. Yordam xizmatiga yozing.",
+  "lawyerAiErrOther": "So'rov bajarilmadi. Qayta urinib ko'ring.",
+  "lawyerAiWriteSupport": "Yordamga yozish",
+  "lawyerAiUnavailableTitle": "TH AI hozircha ochiq emas",
+  "lawyerAiUnavailableText": "Bu yordamchi hisobingiz uchun yoqilmagan. Savolingiz bo'lsa, yordam xizmatiga yozing.",
+  "lawyerAiCtxOrder": "Buyurtma",
+  "lawyerAiCtxCase": "Ish",
+  "lawyerAiCtxDocument": "Hujjat so'rovi",
+  "lawyerAiCtxChat": "Mijoz bilan chat",
+  "lawyerAiCtxMeeting": "Uchrashuv",
+  "lawyerAiCtxChecklist": "Nazorat ro'yxati",
+  "lawyerAiCtxEditor": "Hujjat muharriri",
+  "lawyerAiCtxQueue": "Buyurtmalar navbati",
+  "lawyerAiCtxLabel": "{type} · {title}",
+  "@lawyerAiCtxLabel": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyerAiCtxDetached": "Kontekst uzildi, savollar umumiy",
+  "lawyerAiDetach": "Kontekstni uzish",
+  "lawyerAiAttach": "Kontekstni qaytarish",
+  "lawyerAiMenu": "Yana",
+  "lawyerAiPromptSummarizeRequest": "Mijoz so'rovini qisqacha bayon qiling",
+  "lawyerAiPromptMissingFacts": "Yetishmayotgan faktlar va dalillarni toping",
+  "lawyerAiPromptWorkPlan": "Ish rejasini tuzing",
+  "lawyerAiPromptFactTimeline": "Faktlar xronologiyasini tuzing",
+  "lawyerAiPromptEvidenceMap": "Faktlarni dalillarga bog'lang",
+  "lawyerAiPromptContradictions": "Qarama-qarshiliklar va xavflarni toping",
+  "lawyerAiPromptReviewDraft": "Hujjat qoralamasini tekshiring",
+  "lawyerAiPromptClientReply": "Mijozga javob qoralamasini tuzing",
+  "lawyerAiPromptMeetingAgenda": "Uchrashuv kun tartibini tayyorlang",
+  "lawyerAiPromptMeetingSummary": "Uchrashuv xulosasini yozing",
+  "lawyerAiPromptScopeReview": "Ish hajmi va qo'shimcha ishlarni ko'rib chiqing",
+  "lawyerAiPromptCompletionCheck": "Yakunlashga tayyorlikni tekshiring",
+  "lawyerAiPromptHandoffPack": "Ishni topshirish paketini tayyorlang",
+  "lawyerAiActionUntitled": "AI qoralamasi",
+  "lawyerAiActionPreview": "AI taklifi",
+  "lawyerAiActionTypeSaveDraft": "Qoralama",
+  "lawyerAiActionTypeSaveNote": "Eslatma",
+  "lawyerAiActionTypeSaveWorkPlan": "Ish rejasi",
+  "lawyerAiActionTypeSaveTimeline": "Xronologiya",
+  "lawyerAiActionTypeSaveEvidenceMap": "Dalillar xaritasi",
+  "lawyerAiActionTypeSaveMeetingSummary": "Uchrashuv xulosasi",
+  "lawyerAiActionTypeDraftClientReply": "Mijozga javob qoralamasi",
+  "lawyerAiActionTypeDraftComplaint": "Shikoyat qoralamasi",
+  "lawyerAiActionTypeDraftDocument": "Hujjat qoralamasi",
+  "lawyerAiActionTypeCreateHandoff": "Topshirish paketi",
+  "lawyerAiActionRelated": "Bog'liq: {title}",
+  "@lawyerAiActionRelated": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyerAiActionManual": "Bu amalni AI bajarmaydi. Uni tegishli bo'limning o'zida bajaring.",
+  "lawyerAiActionSave": "Qoralama sifatida saqlash",
+  "lawyerAiActionSaving": "Saqlanmoqda…",
+  "lawyerAiActionSaved": "Qoralama saqlandi",
+  "lawyerAiActionViewDrafts": "Qoralamalarni ko'rish",
+  "lawyerAiActionNotExecuted": "Bajarilmadi. AI bu amalni bajara olmaydi. Uni tegishli bo'limda o'zingiz bajaring.",
+  "lawyerAiActionConfirmRequired": "Saqlash uchun tasdiqlash talab qilinadi.",
+  "lawyerAiActionConfirm": "Tasdiqlash",
+  "lawyerAiActionConfirmTitle": "Qoralamani saqlashni tasdiqlang",
+  "lawyerAiActionConfirmText": "Bu matn faqat qoralama sifatida saqlanadi. Hech narsa yuborilmaydi yoki bajarilmaydi.",
+  "lawyerAiActionError": "Qoralama saqlanmadi. Qayta urinib ko'ring.",
+  "lawyerAiErrNotFound": "Tanlangan ish topilmadi yoki unga ruxsat yo'q. Kontekstni uzib, qayta urinib ko'ring.",
+  "lawyerAiErrContent": "Saqlash uchun matn yo'q.",
+  "lawyerAiAiMade": "AI tayyorlagan",
+  "lawyerAiRate": "Baholash",
+  "lawyerAiRated": "Bahoyingiz: {rating}/5",
+  "@lawyerAiRated": {
+    "placeholders": {
+      "rating": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAiFeedbackTitle": "Javob qanday?",
+  "lawyerAiFeedbackLead": "Bahoyingiz TH AI javoblarini yaxshilashga yordam beradi.",
+  "lawyerAiFeedbackStar": "{n} / 5",
+  "@lawyerAiFeedbackStar": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAiFeedbackUseful": "Foydali",
+  "lawyerAiFeedbackComment": "Izoh (ixtiyoriy, shaxsiy ma'lumotsiz)",
+  "lawyerAiFeedbackSend": "Yuborish",
+  "lawyerAiFeedbackSent": "Rahmat! Fikringiz yuborildi.",
+  "lawyerAiFeedbackError": "Baho yuborilmadi. Qayta urinib ko'ring.",
+  "lawyerAiFeedbackPick": "Yulduzlardan birini tanlang",
+  "lawyerAiDrafts": "Qoralamalar",
+  "lawyerAiDraftsFor": "{title} uchun qoralamalar",
+  "@lawyerAiDraftsFor": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyerAiDraftsAll": "Barcha AI qoralamalaringiz",
+  "lawyerAiDraftsEmptyCtx": "Bu ish uchun qoralama yo'q",
+  "lawyerAiDraftsEmpty": "Hali qoralama yo'q",
+  "lawyerAiDraftsEmptyHint": "AI taklif qilgan qoralamalarni suhbatda tasdiqlab saqlashingiz mumkin.",
+  "lawyerAiDraftsUntitled": "Nomsiz qoralama",
+  "lawyerAiDraftStatusDraft": "Qoralama",
+  "lawyerAiDraftStatusSaved": "Saqlangan",
+  "lawyerAiDraftStatusCompleted": "Yakunlangan",
+  "lawyerAiDraftStatusArchived": "Arxivda",
+  "lawyerAiDraftStatusDeleted": "O'chirilgan",
+  "lawyerAiShare": "Ulashish",
+  "lawyerAiTextTitle": "Matn bo'yicha tahlil",
+  "lawyerAiTextCard": "Ish materiali yoki hujjat matnini joylang. TH AI uni tahlil qiladi",
+  "lawyerAiTextLead": "Ish holatini, faktlarni yoki hujjat matnini joylang va vositani tanlang.",
+  "lawyerAiTextLabel": "Ish materiallari yoki savol",
+  "lawyerAiTextMin": "Kamida {n} ta belgi yozing",
+  "@lawyerAiTextMin": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAiTextTools": "Vositalar",
+  "lawyerAiTextAsk": "Savol sifatida yuborish",
+  "lawyerAiTextAnswer": "Javob",
+  "lawyerAiTextPrivacy": "Maxfiylik: telefon raqamlari, e-pochta manzillari, JShShIR va pasport raqamlari AI'ga yuborilishidan oldin yashiriladi.",
+  "lawyerAiToolSummarize": "Qisqacha bayon",
+  "lawyerAiToolChronology": "Xronologiya",
+  "lawyerAiToolCompare": "Solishtirish",
+  "lawyerAiToolContradictions": "Ziddiyatlar",
+  "lawyerAiToolMissing": "Yetishmayotgan hujjatlar",
+  "lawyerAiToolDeadlines": "Muddatlar",
+  "lawyerAiToolQuestions": "Savollar ro'yxati",
+  "lawyerAiToolDraft": "Javob loyihasi",
+  "lawyerAiPageTitle": "Sun'iy intellekt",
+  "lawyerAiRecentDrafts": "So'nggi qoralamalar",
+  "lawyerAiSeeAll": "Barchasi"
+}

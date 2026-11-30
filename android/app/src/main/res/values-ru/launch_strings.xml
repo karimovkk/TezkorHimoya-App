@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_sos_title">Срочная\nпомощь</string>
+    <string name="widget_sos_subtitle">Дежурный адвокат</string>
+    <string name="widget_sos_label">Срочная помощь</string>
+    <string name="widget_sos_description">Связь с дежурным адвокатом в одно касание.</string>
+    <string name="widget_actions_label">Быстрые действия</string>
+    <string name="widget_actions_description">AI, срочная помощь и дежурный адвокат — в одно касание.</string>
+    <string name="widget_ai">Спросить\nAI</string>
+    <string name="widget_urgent">Дежурный\nадвокат</string>
+
+    <string name="shortcut_sos">Срочная помощь</string>
+    <string name="shortcut_ai">Спросить AI</string>
+    <string name="shortcut_urgent">Дежурный адвокат</string>
+    <string name="shortcut_orders">Мои заказы</string>
+    <string name="shortcut_chats">Сообщения</string>
+
+    <string-array name="assistant_sos">
+        <item>срочная помощь</item>
+        <item>SOS</item>
+        <item>экстренная помощь</item>
+    </string-array>
+    <string-array name="assistant_ai">
+        <item>AI</item>
+        <item>ИИ</item>
+        <item>юридический вопрос</item>
+    </string-array>
+    <string-array name="assistant_urgent">
+        <item>дежурный адвокат</item>
+        <item>срочный адвокат</item>
+    </string-array>
+    <string-array name="assistant_orders">
+        <item>мои заказы</item>
+        <item>заказы</item>
+    </string-array>
+    <string-array name="assistant_chats">
+        <item>сообщения</item>
+        <item>чаты</item>
+    </string-array>
+</resources>

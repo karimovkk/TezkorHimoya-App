@@ -1,0 +1,181 @@
+{
+  "tasksTitle": "Vazifalarim",
+  "tasksAdd": "Vazifa qo'shish",
+  "tasksFilterToday": "Bugun",
+  "tasksStageTodo": "Bajarilishi kerak",
+  "tasksStageDoing": "Jarayonda",
+  "tasksStageReview": "Tekshiruvda",
+  "tasksStageDone": "Bajarildi",
+  "tasksSearchHint": "Vazifa, ish yoki tavsif",
+  "tasksOnlyOpen": "Faqat bajarilmaganlar",
+  "tasksEmptyTitle": "Vazifa yo'q",
+  "tasksEmptyText": "Yangi vazifalar shu yerda ko'rinadi.",
+  "tasksEmptyToday": "Bugunga hech narsa yo'q",
+  "tasksEmptyTodo": "Qiladigan ish yo'q",
+  "tasksEmptyDoing": "Jarayonda hech narsa yo'q",
+  "tasksEmptyReview": "Tekshiruvda hech narsa yo'q",
+  "tasksEmptyDone": "Hali bajarilgani yo'q",
+  "tasksPriorityHigh": "Yuqori",
+  "tasksPriorityMedium": "O'rta",
+  "tasksPriorityLow": "Past",
+  "tasksPriorityHighTag": "Yuqori muhimlik",
+  "tasksPriorityMediumTag": "O'rta muhimlik",
+  "tasksPriorityLowTag": "Past muhimlik",
+  "tasksDue": "Muddat: {date}",
+  "@tasksDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksDueToday": "Muddat: bugun",
+  "tasksOverdue": "Muddati o'tgan · {date}",
+  "@tasksOverdue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksChecklistCount": "Ro'yxat {done}/{total}",
+  "@tasksChecklistCount": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "tasksBlocked": "Bloklangan",
+  "tasksBlockedHint": "Kimdir yoki nimanidir kutmoqda",
+  "tasksActionStart": "Boshlash",
+  "tasksActionToReview": "Tekshiruvga",
+  "tasksActionDone": "Bajarildi",
+  "tasksActionBack": "«{stage}» bosqichiga qaytarish",
+  "@tasksActionBack": {
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksActionBlock": "Bloklash",
+  "tasksActionUnblock": "Davom ettirish",
+  "tasksMore": "Boshqa amallar",
+  "tasksDeleteTitle": "Vazifani o'chirasizmi?",
+  "tasksDeleteText": "«{title}» vazifasi o'chiriladi.",
+  "@tasksDeleteText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksDeleted": "Vazifa o'chirildi",
+  "tasksDeleteFailed": "Vazifa o'chirilmadi",
+  "tasksMoveFailed": "Vazifa holati o'zgarmadi",
+  "tasksCheckFailed": "Band belgilanmadi",
+  "tasksForbidden": "Bu vazifalarni o'zgartirishga ruxsat yo'q.",
+  "tasksReadOnlyTitle": "Faqat ko'rish",
+  "tasksCaseFilter": "Ish: {title}",
+  "@tasksCaseFilter": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksCaseFilterOff": "Barcha vazifalar",
+  "tasksCaseSelected": "Tanlangan ish",
+  "tasksFormNew": "Yangi vazifa",
+  "tasksFormEdit": "Vazifani tahrirlash",
+  "tasksGroupTask": "Vazifa",
+  "tasksGroupCase": "Ish",
+  "tasksGroupDetails": "Tavsif",
+  "tasksGroupChecklist": "Nazorat ro'yxati",
+  "tasksFieldTitle": "Nomi",
+  "tasksFieldTitleHint": "Nima qilish kerak",
+  "tasksFieldPriority": "Muhimlik",
+  "tasksFieldDue": "Muddat",
+  "tasksDueNone": "Belgilanmagan",
+  "tasksDueClear": "Muddatni olib tashlash",
+  "tasksFieldCase": "Ish nomi",
+  "tasksFieldCaseHint": "Qaysi ishga tegishli (ixtiyoriy)",
+  "tasksCasePick": "Ishlarim ro'yxatidan tanlash",
+  "tasksCaseSheet": "Ishni tanlang",
+  "tasksCaseLinked": "Ishlarim ro'yxatidan",
+  "tasksCaseUnlink": "Bog'lanishni olib tashlash",
+  "tasksCasesFailed": "Ishlar ro'yxatini yuklab bo'lmadi",
+  "tasksFieldDescriptionHint": "Qo'shimcha ma'lumot",
+  "tasksChecklistHint": "Band matni",
+  "tasksChecklistAdd": "Band qo'shish",
+  "tasksChecklistRemove": "Bandni olib tashlash",
+  "tasksChecklistDone": "Bajarilgan",
+  "tasksCreated": "Vazifa qo'shildi",
+  "tasksSaved": "Vazifa saqlandi",
+  "tasksErrTitle": "Vazifa nomini yozing",
+  "tasksDetailTitle": "Vazifa",
+  "tasksCreatedAt": "Yaratilgan: {date}",
+  "@tasksCreatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksUpdatedAt": "Yangilangan: {date}",
+  "@tasksUpdatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksOpenCase": "Ishni ochish",
+  "tasksMovedTo": "«{stage}» bosqichiga o'tkazildi",
+  "@tasksMovedTo": {
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksFilterAll": "Hammasi",
+  "tasksFormNewLead": "Nima qilish kerakligini va qachongacha ekanini yozing.",
+  "tasksDueTomorrow": "Ertaga",
+  "tasksDueIn3Days": "3 kundan keyin",
+  "tasksDueInWeek": "Bir haftadan keyin",
+  "tasksDueNoDate": "Muddatsiz",
+  "tasksDuePick": "Sanani tanlang",
+  "tasksChecklistCaption": "Katta ishni kichik bandlarga bo'ling.",
+  "tasksEmptyLead": "Birinchi vazifangizni qo'shing. Ishlaringiz shu yerda tartib bilan turadi.",
+  "tasksEmptyHow": "Qanday ishlaydi?",
+  "tasksCaseScope": "Shu ish vazifalari",
+  "tasksStageTrack": "Vazifa bosqichi: {stage}",
+  "@tasksStageTrack": {
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      }
+    }
+  },
+  "tasksFieldClient": "Mijoz",
+  "tasksClientPick": "Mijozni tanlang",
+  "tasksClientSheet": "Mijozni tanlang",
+  "tasksClientUnnamed": "Ismsiz mijoz",
+  "tasksClientClear": "Mijozni olib tashlash",
+  "tasksFilterOverdue": "Muddati o'tgan",
+  "tasksEmptyOverdue": "Muddati o'tgan vazifa yo'q. Hammasi vaqtida!",
+  "tasksDueTodayShort": "Bugun",
+  "tasksDueTomorrowShort": "Ertaga",
+  "tasksTimeOverdue": "Muddati o'tgan",
+  "tasksTimeToday": "Bugun",
+  "tasksTimeWeek": "Shu hafta",
+  "tasksTimeLater": "Keyinroq",
+  "tasksTimeNoDue": "Muddatsiz",
+  "tasksNewTask": "Yangi vazifa",
+  "tasksClientScope": "Shu mijoz vazifalari"
+}

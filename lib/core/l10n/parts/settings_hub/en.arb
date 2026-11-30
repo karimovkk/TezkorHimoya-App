@@ -1,0 +1,16 @@
+{
+  "settingsHubTitle": "Settings",
+  "settingsHubLead": "Account, security and app settings in one place.",
+  "settingsHubGroupAccount": "Account",
+  "settingsHubGroupApp": "App",
+  "settingsHubGroupLegal": "Legal",
+  "settingsHubPersonalHint": "Name, phone and email",
+  "settingsHubOtpHint": "Choose where your code arrives",
+  "settingsHubSessionsHint": "Devices signed in to your account",
+  "settingsHubNotificationsHint": "Choose which notifications you get",
+  "settingsHubLegalHint": "Terms, privacy and consents",
+  "settingsHubPresence": "My online status",
+  "settingsHubPresenceOn": "People you chat with see when you're online and your last seen time",
+  "settingsHubPresenceOff": "Hidden. People only see roughly when you were last here",
+  "settingsHubPresenceFailed": "Couldn't save. Please try again"
+}

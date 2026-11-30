@@ -1,0 +1,20 @@
+{
+  "coreKitReadMore": "Batafsil",
+  "coreKitReadLess": "Yig'ish",
+  "coreKitNowAt": "hozir {time}",
+  "@coreKitNowAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "coreKitStepDone": "bajarildi",
+  "coreKitStepCurrent": "hozirgi qadam",
+  "coreKitHour": "Soat",
+  "coreKitMinute": "Daqiqa",
+  "coreKitDay": "Kun",
+  "coreKitMonth": "Oy",
+  "coreKitYear": "Yil",
+  "coreKitMonths": "Yanvar,Fevral,Mart,Aprel,May,Iyun,Iyul,Avgust,Sentabr,Oktabr,Noyabr,Dekabr"
+}

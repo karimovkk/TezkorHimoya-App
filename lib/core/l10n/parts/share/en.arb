@@ -1,0 +1,17 @@
+{
+  "shareTargetTitle": "Where to save?",
+  "shareTargetScans": "To My scans",
+  "shareTargetScansHint": "Only on this phone",
+  "shareTargetFiles": "To My files",
+  "shareTargetFilesHint": "Work files — choose a folder",
+  "shareTargetChatSeller": "Send to a client (chat)",
+  "shareTargetChatClient": "Send to a chat",
+  "shareTargetChatHint": "Pick a chat, the file will be ready to send",
+  "shareIncomingTitle": "File received",
+  "shareIncomingCount": "{count, plural, one{{count} file} other{{count} files}}",
+  "shareFolderBar": "Choose a folder",
+  "shareUploadHere": "Upload here",
+  "shareChatsBar": "Choose a chat to send the file",
+  "shareCancel": "Cancel",
+  "shareSignInFirst": "Sign in first to send the file"
+}

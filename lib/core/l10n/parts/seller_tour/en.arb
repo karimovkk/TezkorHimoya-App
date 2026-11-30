@@ -1,0 +1,14 @@
+{
+  "sellerTourTitle": "Let me show you around your workspace",
+  "sellerTourText": "I'll show you the most useful places. It takes less than a minute.",
+  "sellerTourTextLimited": "First, get verified. I'll show you where to start.",
+  "sellerTourStart": "Show me",
+  "sellerTourNext": "Next",
+  "sellerTourDone": "Got it",
+  "sellerTourAiText": "This is TH AI, your assistant. It answers any question you have and speeds up your work.",
+  "sellerTourSectionsText": "These are your work tools. Open your clients, tasks and files with one tap.",
+  "sellerTourVerifyText": "First, get verified. Complete the steps and send them for review. Once you are verified, clients can order from you.",
+  "sellerTourPrepText": "While you wait for review, complete your profile. Clients will see your working hours and experience.",
+  "sellerTourOrdersTabText": "Client orders arrive here. Open a new order to accept or decline it.",
+  "sellerTourServicesTabText": "Your services live here. Choose which services clients can see."
+}

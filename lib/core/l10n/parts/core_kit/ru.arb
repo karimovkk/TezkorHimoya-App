@@ -1,0 +1,13 @@
+{
+  "coreKitReadMore": "Подробнее",
+  "coreKitReadLess": "Свернуть",
+  "coreKitNowAt": "сейчас {time}",
+  "coreKitStepDone": "выполнено",
+  "coreKitStepCurrent": "текущий шаг",
+  "coreKitHour": "Час",
+  "coreKitMinute": "Минута",
+  "coreKitDay": "День",
+  "coreKitMonth": "Месяц",
+  "coreKitYear": "Год",
+  "coreKitMonths": "Январь,Февраль,Март,Апрель,Май,Июнь,Июль,Август,Сентябрь,Октябрь,Ноябрь,Декабрь"
+}

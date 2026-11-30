@@ -1,0 +1,290 @@
+{
+  "sellerOrdersCase": "ISH",
+  "sellerOrdersStepAccept": "Qabul",
+  "sellerOrdersStepStart": "Boshlash",
+  "sellerOrdersStepWork": "Bajarish",
+  "sellerOrdersStepDeliver": "Topshirish",
+  "sellerOrdersStepOf": "{step}/4 · {label}",
+  "@sellerOrdersStepOf": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "label": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersNewEmptyTitle": "Yangi buyurtma yo'q",
+  "sellerOrdersNewEmptyText": "Mijoz buyurtma bersa, shu yerda ko'rinadi. Xizmatlaringiz mijozlarga ko'rinib turganini tekshiring.",
+  "sellerOrdersNewEmptyCta": "Xizmatlarimni ochish",
+  "sellerOrdersActiveEmpty": "Hozir faol buyurtma yo'q",
+  "sellerOrdersDoneEmpty": "Yakunlangan buyurtma hali yo'q",
+  "sellerOrdersStartTitle": "Ishni boshlang",
+  "sellerOrdersStartText": "Topshirish muddati boshlaganingizdan hisoblanadi",
+  "sellerOrdersPausedTitle": "Ish to'xtatilgan",
+  "sellerOrdersPausedText": "Mijoz javobi kutilmoqda",
+  "sellerOrdersDeliveredTitle": "Natija topshirildi",
+  "sellerOrdersCreatedAt": "Buyurtma berildi: {date}",
+  "@sellerOrdersCreatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersRowDetails": "Buyurtma tafsilotlari",
+  "sellerOrdersRowQuestion": "Mijoz savoli",
+  "sellerOrdersRowHistory": "Jarayon tarixi",
+  "sellerOrdersDeliverAction": "Natijani topshirish",
+  "sellerOrdersHistoryCreated": "Buyurtma berildi",
+  "sellerOrdersHistoryStarted": "Ish boshlandi",
+  "sellerOrdersHistoryLater": "Natijani topshirgach yakunlanadi",
+  "sellerOrdersDeclinedTitle": "Siz bu buyurtmani rad etdingiz",
+  "sellerOrdersDeclinedText": "Buyurtma boshqa mutaxassisga beriladi.",
+  "sellerOrdersChatReadOnly": "Buyurtma yopilgan. Chatni faqat o'qish mumkin",
+  "sellerOrdersReason": "Sabab",
+  "sellerOrdersOptional": "Ixtiyoriy",
+  "sellerOrdersAnswerAssignHint": "Vaqt tugasa, buyurtma boshqa mutaxassisga o'tadi",
+  "sellerOrdersAnswerOfferHint": "Boshqa mutaxassis ham qabul qilishi mumkin",
+  "sellerOrdersReassignedHint": "Boshqa mutaxassisdan o'tkazildi. Avvalgi chat ko'rinmaydi, qabul qilsangiz yangi chat ochiladi",
+  "sellerOrdersBusinessDays": "{n} ish kuni",
+  "@sellerOrdersBusinessDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerOrdersWeekendNote": "Shanba va yakshanba hisoblanmaydi",
+  "sellerOrdersPausedLeft": "Qolgan vaqt: {time}. Bekor qilish so'rovi ko'rib chiqilguncha vaqt hisoblanmaydi.",
+  "@sellerOrdersPausedLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersOverdueTitle": "Muddat o'tib ketdi",
+  "sellerOrdersOverdueDays": "{n} kun kechikmoqda",
+  "@sellerOrdersOverdueDays": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerOrdersOverdueHours": "{n} soat kechikmoqda",
+  "@sellerOrdersOverdueHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerOrdersReworkTitle": "Ish qayta ochildi",
+  "sellerOrdersReworkTitleN": "Ish qayta ochildi · {n}-marta",
+  "@sellerOrdersReworkTitleN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerOrdersReworkDue": "Qayta bajarish muddati: {date}",
+  "@sellerOrdersReworkDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersReworkOver": "Qayta bajarish muddati o'tdi",
+  "sellerOrdersReworkText": "Mijoz shikoyati asosli deb topildi. Ish «Bajarilgan»dan «Jarayonda»ga qaytdi. Kamchiliklarni tuzatib, natijani qayta topshiring.",
+  "sellerOrdersReworkNote": "Call-markaz izohi",
+  "sellerOrdersReworkDecided": "Qaror: {date}",
+  "@sellerOrdersReworkDecided": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersRatingWindowText": "Mijoz baholashi uchun qolgan vaqt.",
+  "sellerOrdersSlaTitle": "Mijoz bilan bog'laning",
+  "sellerOrdersSlaLeftClock": "{time} qoldi",
+  "@sellerOrdersSlaLeftClock": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersSlaLeftHours": "{h} soat {m} daqiqa qoldi",
+  "@sellerOrdersSlaLeftHours": {
+    "placeholders": {
+      "h": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerOrdersSlaLate": "Bog'lanish muddati o'tdi",
+  "sellerOrdersSlaHint": "Bog'lanish bu buyurtma chatidagi birinchi xabar, fayl yoki qo'ng'iroq",
+  "sellerOrdersSlaDone": "Bog'landingiz: {time} · {channel}",
+  "@sellerOrdersSlaDone": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      },
+      "channel": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersSlaDoneAt": "Bog'landingiz: {time}",
+  "@sellerOrdersSlaDoneAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersSlaChannelChat": "Chat",
+  "sellerOrdersSlaChannelFile": "Chatda fayl",
+  "sellerOrdersSlaChannelAudio": "Audio qo'ng'iroq",
+  "sellerOrdersSlaChannelVideo": "Video qo'ng'iroq",
+  "sellerOrdersCallAudio": "Audio",
+  "sellerOrdersCallVideo": "Video",
+  "sellerOrdersCallAudioHint": "Mijozga audio qo'ng'iroq",
+  "sellerOrdersCallVideoHint": "Mijozga video qo'ng'iroq",
+  "sellerOrdersCallFailed": "Qo'ng'iroqni boshlab bo'lmadi. Qayta urinib ko'ring.",
+  "sellerOrdersCallRefused": "Bu buyurtmada qo'ng'iroq qilib bo'lmaydi. Chatga yozing.",
+  "sellerOrdersCallEndTitle": "Hozirgi qo'ng'iroq tugaydi",
+  "sellerOrdersCallEndText": "Boshqa qo'ng'iroq davom etmoqda. Yangisini boshlasangiz, u tugatiladi.",
+  "sellerOrdersCallEndConfirm": "Yangi qo'ng'iroq",
+  "sellerOrdersReassignTitle": "Qayta biriktirish tarixi",
+  "sellerOrdersReassignCount": "{n} marta",
+  "@sellerOrdersReassignCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerOrdersReassignBy": "Mutaxassisni {who} almashtirdi",
+  "@sellerOrdersReassignBy": {
+    "placeholders": {
+      "who": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersReassignCallCenter": "call-markaz",
+  "sellerOrdersReassignReason": "Sabab: {text}",
+  "@sellerOrdersReassignReason": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersReassignFrom": "Avvalgi: {name}",
+  "@sellerOrdersReassignFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersReassignTo": "Yangi: {name}",
+  "@sellerOrdersReassignTo": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersReassignAcceptedAt": "Qabul qilindi: {date}",
+  "@sellerOrdersReassignAcceptedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersReassignDeadline": "Javob muddati: {date}",
+  "@sellerOrdersReassignDeadline": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersReassignAccepted": "Qabul qilindi",
+  "sellerOrdersReassignWaiting": "Javob kutilmoqda",
+  "sellerOrdersReassignDeclined": "Rad etildi",
+  "sellerOrdersReassignExpired": "Muddati tugadi",
+  "sellerOrdersReassignCancelled": "Bekor qilindi",
+  "sellerOrdersReassignOther": "Holat yangilandi",
+  "sellerOrdersRulesTitle": "Ijrochi qoidalari",
+  "sellerOrdersRulesLead": "Siz xizmatni shu qoidalar asosida bajarasiz.",
+  "sellerOrdersRulesCount": "{n} ta qoida",
+  "@sellerOrdersRulesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerOrdersRuleUntitled": "Qoida",
+  "sellerOrdersRuleAcceptedAt": "Qabul qilingan: {date}",
+  "@sellerOrdersRuleAcceptedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersRulesMore": "Yana {n} ta qoidani ko'rsatish",
+  "@sellerOrdersRulesMore": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerOrdersRulesLess": "Qisqartirish",
+  "sellerOrdersDocTitle": "Buyurtma hujjati",
+  "sellerOrdersDocRequired": "Majburiy",
+  "sellerOrdersDocOptional": "Ixtiyoriy",
+  "sellerOrdersDocLeadCatalog": "Hujjat Tezkor Himoya shabloni asosida tayyorlanadi. Tayyor hujjat chatda yoki natijada bo'ladi.",
+  "sellerOrdersDocLeadEditor": "Hujjat Word (DOCX) shaklida muharrirda tayyorlanadi.",
+  "sellerOrdersDocLeadChat": "Hujjat fayli buyurtma chatida almashinadi.",
+  "sellerOrdersDocOpen": "Hujjatni ochish",
+  "sellerOrdersDocWeb": "Hujjat veb-saytda tayyorlanadi",
+  "sellerOrdersStartPreview": "Hozir boshlasangiz, {date} gacha",
+  "@sellerOrdersStartPreview": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersSeesClientTitle": "Mijozga: «{title}»",
+  "@sellerOrdersSeesClientTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrdersSeesYes": "Mijozga ko'rinadi",
+  "sellerOrdersSeesNo": "Faqat siz ko'rasiz",
+  "sellerOrdersCommChat": "Chat",
+  "sellerOrdersPreparingTitle": "Tasdiq kutilmoqda",
+  "sellerOrdersPreparingText": "Tasdiqlangach ishni boshlaysiz",
+  "sellerOrdersCallNotYet": "Audio va video qo'ng'iroq buyurtma tasdiqlangach ochiladi"
+}

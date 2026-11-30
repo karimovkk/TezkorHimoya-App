@@ -1,0 +1,244 @@
+{
+  "authTitle": "Kirish",
+  "authLoginTitle": "Tezkor Himoyaga kirish",
+  "authLoginSubtitle": "Telefon raqamingiz bilan tizimga kiring",
+  "authLoginNote": "Telefon va parolingiz faqat xavfsiz kirish uchun ishlatiladi.",
+  "authLoginFailed": "Telefon yoki parol noto‘g‘ri.",
+  "authRetryIn": "Qayta urinish: {seconds} s",
+  "@authRetryIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "authForgotPassword": "Parolni unutdingizmi?",
+  "authNoAccount": "Hisobingiz yo'qmi?",
+  "authCreateAccount": "Hisob yaratish",
+  "authHaveAccount": "Hisobingiz bormi?",
+  "authGoLogin": "Kirish",
+  "authGuestAi": "Ro'yxatdan o'tmasdan AI yordamchiga savol bering",
+  "authServerError": "Xatolik yuz berdi. Birozdan so'ng qayta urining.",
+  "authTwoFaStartError": "Tasdiqlash bosqichini boshlab bo'lmadi. Qaytadan kirib ko'ring.",
+  "authLoginRequired": "Hisobingiz yaratildi. Xavfsizlik uchun tizimga ikki bosqichli tasdiqlash bilan kiring.",
+  "authAccountCreated": "Hisobingiz yaratildi. Telefon raqamingiz va parolingiz bilan tizimga kiring.",
+  "authPhoneExists": "Bu telefon raqami allaqachon ro'yxatdan o'tgan. Hisobingizga kiring.",
+  "authTwoFaTitle": "Ikki bosqichli tasdiqlash",
+  "authTwoFaSubtitle": "{phone} raqamiga yuborilgan kodni kiriting",
+  "@authTwoFaSubtitle": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "authTwoFaTotpSubtitle": "Authenticator ilovangizdagi 6 xonali kodni kiriting",
+  "authTwoFaVerify": "Tasdiqlash va kirish",
+  "authTwoFaTimedOut": "Tasdiqlash vaqti tugadi. Qaytadan kiring va ilovadagi yangi kodni kiriting.",
+  "authTwoFaSignInAgain": "Qaytadan kirish",
+  "authTwoFaMissing": "Tasdiqlash bosqichi topilmadi. Qaytadan kiring.",
+  "authOtpIncorrect": "Kod noto'g'ri. Qayta urinib ko'ring.",
+  "authOtpExpired": "Kod muddati tugadi. Yangisini so'rang.",
+  "authOtpExpiresIn": "Kod yana {time} amal qiladi",
+  "@authOtpExpiresIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "authOtpBlockedFor": "Kodni {time} dan keyin qayta kiritish mumkin.",
+  "@authOtpBlockedFor": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "authOtpBlockedTitle": "Kod kiritish vaqtincha bloklandi",
+  "authOtpBlockedOver": "Blok muddati tugadi",
+  "authOtpBlockedOverText": "Yangi kod so'rang. Eski kod endi amal qilmaydi.",
+  "authOtpNewCode": "Yangi kod olish",
+  "authOtpResend": "Kodni qayta yuborish",
+  "authOtpResendIn": "Qayta yuborish: {time}",
+  "@authOtpResendIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "authOtpResent": "Yangi kod yuborildi. Oldingi kod endi amal qilmaydi.",
+  "authOtpResendError": "Kodni qayta yuborib bo'lmadi. Birozdan so'ng urinib ko'ring.",
+  "authChannelPickerLabel": "Tasdiqlash kodini qayerdan olasiz?",
+  "authChannelPickerHint": "Keyinchalik profil sozlamalarida o'zgartirishingiz mumkin.",
+  "authChannelTelegramBot": "Tezkor Himoya Telegram boti",
+  "authChannelTelegramBotDesc": "Kod Tezkor Himoya Verification Codes Telegram botidan keladi.",
+  "authChannelSms": "SMS",
+  "authChannelSmsDesc": "Kod shu telefon raqamiga SMS bo'lib keladi.",
+  "authChannelGateway": "Telegram Verification Codes",
+  "authChannelGatewayDesc": "Kod Telegramning rasmiy tasdiqlash xizmati orqali keladi.",
+  "authSentToTelegramBot": "Kod Tezkor Himoya Telegram botiga yuborildi. Botni oching va kelgan 6 xonali kodni kiriting.",
+  "authSentToSms": "Kod {phone} raqamiga SMS orqali yuborildi.",
+  "@authSentToSms": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "authSentToGateway": "Kod {phone} raqamiga Telegram Verification Codes orqali yuborildi.",
+  "@authSentToGateway": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "authChannelUnavailable": "{method} orqali kod yuborib bo'lmadi. Bu usul vaqtincha ishlamayapti. Boshqa usulni tanlang yoki birozdan so'ng qayta urining.",
+  "@authChannelUnavailable": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "authOtherMethod": "Kodni boshqa usulda olish",
+  "authSendVia": "{method} orqali yuborish",
+  "@authSendVia": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "authOpenTelegram": "Telegramda kod olish",
+  "authRoleClient": "Mijoz",
+  "authRoleLawyer": "Yurist",
+  "authRoleAdvocate": "Advokat",
+  "authFirstName": "Ism",
+  "authLastName": "Familiya",
+  "authRegion": "Viloyat",
+  "authRegionTashkent": "Toshkent shahri",
+  "authRegionSamarkand": "Samarqand",
+  "authRegionFergana": "Farg'ona",
+  "authRegionBukhara": "Buxoro",
+  "authRegionNamangan": "Namangan",
+  "authRegionAndijan": "Andijon",
+  "authRegionKashkadarya": "Qashqadaryo",
+  "authRegionKhorezm": "Xorazm",
+  "authRegionJizzakh": "Jizzax",
+  "authRegionNavoi": "Navoiy",
+  "authRegionKarakalpakstan": "Qoraqalpog'iston Respublikasi",
+  "authRegionSyrdarya": "Sirdaryo",
+  "authRegionSurkhandarya": "Surxondaryo",
+  "authRegionTashkentRegion": "Toshkent viloyati",
+  "authPasswordHint": "Kamida 8 ta belgidan foydalaning.",
+  "authStartError": "Ro‘yxatdan o‘tishni boshlab bo‘lmadi. Qayta urining.",
+  "authVerifyTitle": "Telefonni tasdiqlang",
+  "authPendingTitle": "So‘rovingiz yuborildi",
+  "authPendingHint": "Admin tasdiqlagach tizimga kira olasiz.",
+  "authPendingToLogin": "Kirishga o‘tish",
+  "authResetTitle": "Parolni tiklash",
+  "authResetSubtitle": "Telefon raqamingizni kiriting. Biz tasdiqlash kodini yuboramiz.",
+  "authResetNewPassword": "Yangi parol",
+  "authResetDone": "Parol yangilandi",
+  "authResetDoneText": "Endi yangi parol bilan tizimga kirishingiz mumkin.",
+  "authResetBackToLogin": "Kirishga qaytish",
+  "authResetError": "Amalni bajarib bo'lmadi. Qayta urining.",
+  "authStaffText": "Bu xodim hisobi. Xodimlar ish joyi faqat veb-saytda ishlaydi. Uni brauzerda oching.",
+  "authStaffOpenWeb": "Veb-saytni ochish",
+  "authSignOut": "Chiqish",
+  "authLoginHeadline": "Hisobingizga kiring",
+  "authWelcomeTitle": "Huquqiy yordam doim yoningizda",
+  "@authWelcomeTitle": {
+    "description": "Sarlavha va izohdagi \\u00a0 — bo'linmas bo'shliq (qator chiroyli bo'linsin, tire qator boshiga tushmasin)."
+  },
+  "authWelcomeSubtitle": "Advokat va yuristlar, AI yordamchi va kerakli hujjatlar bitta ilovada.",
+  "authOr": "yoki",
+  "authConsentDocsLoading": "Hujjatlar yuklanmoqda…",
+  "authConsentMissing": "Davom etish uchun hujjatlarga rozilik bildiring.",
+  "authChannelSubtitle": "{phone} raqamini tasdiqlash uchun 6 xonali kod yuboramiz.",
+  "@authChannelSubtitle": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "authOtpTitle": "Kodni kiriting",
+  "authRegisterStep": "{total} qadamdan {step}-qadam",
+  "@authRegisterStep": {
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "authRegisterSubtitle": "Telefon raqamingizni kod bilan tasdiqlaymiz.",
+  "authProEntryTitle": "Advokat yoki yuristmisiz?",
+  "authProEntrySubtitle": "Xizmatlaringizni mijozlarga taklif qiling",
+  "authProAccountAdvocate": "Advokat hisobi",
+  "authProAccountLawyer": "Yurist hisobi",
+  "authProChange": "O'zgartirish",
+  "authProSheetTitle": "Kim bo'lib ishlaysiz?",
+  "authProSheetRule": "Advokatlik litsenziyangiz bo'lsa «{advocate}»ni, bo'lmasa «{lawyer}»ni tanlang.",
+  "@authProSheetRule": {
+    "placeholders": {
+      "advocate": {
+        "type": "String"
+      },
+      "lawyer": {
+        "type": "String"
+      }
+    }
+  },
+  "authProSheetNote": "Ro'yxatdan o'tgach profil va hujjatlaringizni to'ldirasiz. Tezkor Himoya tekshirgach, profilingiz mijozlarga ko'rinadi.",
+  "authProStayClient": "Mijoz sifatida davom etish",
+  "authConsentAddedForPro": "«{terms}»ga advokat va yuristlar uchun hujjatlar qo'shildi. Ular bilan tanishib, qayta belgilang.",
+  "@authConsentAddedForPro": {
+    "placeholders": {
+      "terms": {
+        "type": "String"
+      }
+    }
+  },
+  "authGetCode": "Kod olish",
+  "authGetCodeIn": "Kod olish: {time}",
+  "@authGetCodeIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "authOpeningLogin": "Kirish sahifasi ochilmoqda…",
+  "authConsentTitle": "Shartlarga roziman",
+  "authConsentText": "{docs} bilan tanishib chiqdim va ularga roziman.",
+  "@authConsentText": {
+    "placeholders": {
+      "docs": {
+        "type": "String"
+      }
+    }
+  },
+  "authConsentAnd": " va ",
+  "authRegisterDoneTitle": "Hisob yaratildi",
+  "authSigningIn": "Ilovaga kirilmoqda…",
+  "authResetCodeSent": "Agar {phone} raqami ro'yxatdan o'tgan bo'lsa, kod hisobingizda tanlangan usulda yuborildi.",
+  "@authResetCodeSent": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "authResetPasswordTitle": "Yangi parol o'rnating",
+  "authResetPasswordSubtitle": "Kamida 8 ta belgi. Eslab qolishingiz oson bo'lsin.",
+  "authResetRepeat": "Parolni takrorlang",
+  "authResetMismatch": "Parollar bir xil emas",
+  "authRegionInvalid": "Viloyatni ro'yxatdan qayta tanlang."
+}

@@ -1,0 +1,140 @@
+{
+  "callRoomTimeLeft": "Qoldi {time}",
+  "@callRoomTimeLeft": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "callRoomPausedTime": "To'xtatildi · {time}",
+  "@callRoomPausedTime": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "callRoomTimeWarning": "Uchrashuv tugashiga 2 daqiqa qoldi",
+  "callRoomTimeWarningHost": "Uchrashuv tugashiga 2 daqiqa qoldi. Uni «Yana» menyusida uzaytirish mumkin.",
+  "callRoomTimeUp": "Uchrashuv vaqti tugadi",
+  "callRoomLiveLeft": "qoldi",
+  "callRoomLivePaused": "to'xtatildi",
+  "callRoomPausedShort": "To'xtatildi",
+  "callRoomMore": "Yana",
+  "callRoomPeopleCount": "Ishtirokchilar · {n}",
+  "@callRoomPeopleCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "callRoomPeopleTitle": "Ishtirokchilar",
+  "callRoomInvite": "Odam qo'shish",
+  "callRoomPause": "Pauza · {n} daqiqa",
+  "@callRoomPause": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "callRoomPauseHint": "Vaqt hisoblanmaydi, mikrofon va kamera o'chib turadi",
+  "callRoomResume": "Davom ettirish",
+  "callRoomResumeHint": "Hisoblagich yana ishlaydi",
+  "callRoomFreeExtend": "+{n} daqiqa qo'shish",
+  "@callRoomFreeExtend": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "callRoomFreeExtendHint": "Faqat bir marta",
+  "callRoomEndAll": "Hamma uchun tugatish",
+  "callRoomEndAllHint": "Uchrashuv barcha ishtirokchilar uchun yopiladi",
+  "callRoomLeave": "O'zim chiqish",
+  "callRoomLeaveHint": "Uchrashuv qolganlar uchun davom etadi",
+  "callRoomPausedToast": "Uchrashuv to'xtatildi, vaqt hisoblanmayapti.",
+  "callRoomExtendedToast": "Uchrashuv uzaytirildi.",
+  "callRoomFreeUsed": "Qo'shimcha daqiqalar allaqachon ishlatilgan.",
+  "callRoomActionGone": "Bu amal siz uchun yopiq.",
+  "callRoomPauseError": "Uchrashuvni to'xtatib bo'lmadi.",
+  "callRoomResumeError": "Uchrashuvni davom ettirib bo'lmadi.",
+  "callRoomExtendError": "Uzaytirib bo'lmadi.",
+  "callRoomHost": "Tashkilotchi",
+  "callRoomStatusLive": "Ulandi",
+  "callRoomStatusInvited": "Taklif qilingan",
+  "callRoomStatusLeft": "Chiqdi",
+  "callRoomStatusDeclined": "Rad etdi",
+  "callRoomStatusRemoved": "Chiqarilgan",
+  "callRoomStatusSpeaking": "Gapirmoqda",
+  "callRoomYouSuffix": "{name} (siz)",
+  "@callRoomYouSuffix": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRoomMute": "Ovozini o'chirish",
+  "callRoomUnmute": "Ovozini yoqish",
+  "callRoomRemove": "Chiqarish",
+  "callRoomRemoveTitle": "{name} uchrashuvdan chiqarilsinmi?",
+  "@callRoomRemoveTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRoomRemoveLead": "U bu uchrashuvga qayta kira olmaydi.",
+  "callRoomPeopleEmpty": "Hali hech kim qo'shilmagan",
+  "callRoomMicOn": "Mikrofon yoqiq",
+  "callRoomActionFailed": "Bajarib bo'lmadi. Qayta urinib ko'ring.",
+  "callRoomInviteTitle": "Odam qo'shish",
+  "callRoomInviteSearch": "Ism, telefon yoki Tezkor Himoya ID",
+  "callRoomInviteStart": "Kimni taklif qilmoqchisiz? Ism, telefon yoki Tezkor Himoya ID yozing.",
+  "callRoomInviteEmpty": "Hech kim topilmadi",
+  "callRoomInviteSend": "Taklif yuborish",
+  "callRoomInviteSendN": "Taklif yuborish · {n}",
+  "@callRoomInviteSendN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "callRoomInviteSent": "Taklif yuborildi",
+  "callRoomInviteFailed": "Taklif yuborilmadi",
+  "callRoomInviteFailedN": "{n} ta taklif yuborilmadi",
+  "@callRoomInviteFailedN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "callRoomRoleClient": "Mijozingiz",
+  "callRoomRoleAdvokat": "Advokat",
+  "callRoomRoleYurist": "Yurist",
+  "callRoomRoleOperator": "Tezkor Himoya xodimi",
+  "callRoomChatTitle": "Uchrashuv chati",
+  "callRoomChatNote": "Xabarlar faqat shu qo'ng'iroq davomida ko'rinadi va saqlanmaydi.",
+  "callRoomChatEmpty": "Hozircha xabar yo'q. Uchrashuv ichida yozishingiz mumkin.",
+  "callRoomChatHint": "Xabar yozing…",
+  "callRoomChatContacts": "Aloqa ma'lumotlarini (telefon, e-pochta, havola, Telegram) yuborib bo'lmaydi. Aloqa faqat Tezkor Himoya ichida.",
+  "callRoomChatFailed": "Xabar yuborilmadi. Qayta urinib ko'ring.",
+  "callRoomRoomChat": "Xona chatini ochish",
+  "callRoomRoomChatHint": "Fayllar va yozishmalar tarixi saqlanadi",
+  "callRoomUnread": "{n} ta yangi xabar",
+  "@callRoomUnread": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "callRoomExtendPaused": "Uchrashuv to'xtatilgan. Avval uni davom ettiring"
+}

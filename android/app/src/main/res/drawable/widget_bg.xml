@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bosh ekran vidjeti foni: brend ko'ki gradienti (chap yuqoridan o'ng pastga),
+     qorong'i temada to'qroq (values-night/launch_colors.xml). Burchak Android 12+
+     da launcher'nikidek (values-v31/launch_dimens.xml). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:angle="315"
+        android:endColor="@color/launch_widget_end"
+        android:startColor="@color/launch_widget_start"
+        android:type="linear" />
+    <corners android:radius="@dimen/launch_widget_radius" />
+</shape>

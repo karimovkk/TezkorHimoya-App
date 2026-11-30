@@ -1,0 +1,17 @@
+{
+  "sellerTourTitle": "Ish joyingiz bilan qisqacha tanishtiraman",
+  "@sellerTourTitle": {
+    "description": "Advokat/yurist bosh sahifasi tanishtiruvi: robotli pastki oyna sarlavhasi (robotning gapi)."
+  },
+  "sellerTourText": "Eng kerakli joylarni ko'rsataman. Bir daqiqa ham olmaydi.",
+  "sellerTourTextLimited": "Avval tasdiqdan o'tasiz. Nimadan boshlashni ko'rsataman.",
+  "sellerTourStart": "Qani, ko'rsating",
+  "sellerTourNext": "Keyingisi",
+  "sellerTourDone": "Tushunarli",
+  "sellerTourAiText": "Bu TH AI, sizning yordamchingiz. U har qanday savolingizga javob beradi va ishingizni tezlashtiradi.",
+  "sellerTourSectionsText": "Bu yerda ish vositalaringiz bor. Mijozlaringiz, vazifalaringiz va fayllaringizni bir bosishda ochasiz.",
+  "sellerTourVerifyText": "Avval tasdiqdan o'ting. Qadamlarni to'ldirib, tekshiruvga yuboring. Tasdiqlangach, mijozlar sizga buyurtma bera oladi.",
+  "sellerTourPrepText": "Tekshiruvni kutayotganda profilingizni to'ldiring. Ish vaqtingiz va tajribangiz mijozlarga ko'rinadi.",
+  "sellerTourOrdersTabText": "Mijozlarning buyurtmalari shu yerga keladi. Yangi buyurtmani ochib, qabul qilasiz yoki rad etasiz.",
+  "sellerTourServicesTabText": "Xizmatlaringiz shu yerda. Qaysi xizmat mijozlarga ko'rinishini shu yerda belgilaysiz."
+}

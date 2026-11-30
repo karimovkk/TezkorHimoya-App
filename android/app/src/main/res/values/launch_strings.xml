@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Google Assistant buyruqlari (res/xml/shortcuts.xml): nomlar va sinonimlar;
+     bosh ekran vidjetlari (layout/widget_*.xml) matnlari.
+     Standart — inglizcha; values-ru, values-uz — tarjimalar; values-b+uz+Cyrl
+     (o'zbek kirill) — values-uz dan tool/launch_assets.dart yasaydi. -->
+<resources>
+    <!-- Vidjetlar: brend va "24/7" tarjima qilinmaydi. -->
+    <string name="launch_brand" translatable="false">Tezkor Himoya</string>
+    <string name="launch_247" translatable="false">24/7</string>
+    <string name="widget_sos_title">Emergency\nhelp</string>
+    <string name="widget_sos_subtitle">Duty lawyer on call</string>
+    <string name="widget_sos_label">Emergency help</string>
+    <string name="widget_sos_description">Connect to the duty lawyer in one tap.</string>
+    <string name="widget_actions_label">Quick actions</string>
+    <string name="widget_actions_description">AI, emergency help and the duty lawyer in one tap.</string>
+    <string name="widget_ai">Ask AI</string>
+    <string name="widget_urgent">Duty lawyer</string>
+
+    <string name="shortcut_sos">Emergency help</string>
+    <string name="shortcut_ai">Ask AI</string>
+    <string name="shortcut_urgent">Duty lawyer</string>
+    <string name="shortcut_orders">My orders</string>
+    <string name="shortcut_chats">Messages</string>
+
+    <string-array name="assistant_sos">
+        <item>emergency help</item>
+        <item>SOS</item>
+        <item>emergency lawyer</item>
+    </string-array>
+    <string-array name="assistant_ai">
+        <item>AI</item>
+        <item>AI assistant</item>
+        <item>legal question</item>
+    </string-array>
+    <string-array name="assistant_urgent">
+        <item>duty lawyer</item>
+        <item>urgent lawyer</item>
+    </string-array>
+    <string-array name="assistant_orders">
+        <item>my orders</item>
+        <item>orders</item>
+    </string-array>
+    <string-array name="assistant_chats">
+        <item>messages</item>
+        <item>chats</item>
+    </string-array>
+</resources>

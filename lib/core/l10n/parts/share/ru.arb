@@ -1,0 +1,17 @@
+{
+  "shareTargetTitle": "Куда сохранить?",
+  "shareTargetScans": "В «Мои сканы»",
+  "shareTargetScansHint": "Только на этом телефоне",
+  "shareTargetFiles": "В «Мои файлы»",
+  "shareTargetFilesHint": "Рабочие файлы — выберите папку",
+  "shareTargetChatSeller": "Отправить клиенту (чат)",
+  "shareTargetChatClient": "Отправить в чат",
+  "shareTargetChatHint": "Выберите чат, файл будет готов к отправке",
+  "shareIncomingTitle": "Файл получен",
+  "shareIncomingCount": "{count, plural, one{{count} файл} few{{count} файла} other{{count} файлов}}",
+  "shareFolderBar": "Выберите папку",
+  "shareUploadHere": "Загрузить сюда",
+  "shareChatsBar": "Выберите чат для отправки файла",
+  "shareCancel": "Отмена",
+  "shareSignInFirst": "Чтобы отправить файл, сначала войдите в аккаунт"
+}

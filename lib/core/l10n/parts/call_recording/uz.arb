@@ -1,0 +1,155 @@
+{
+  "callRecordingStart": "Yozib olish",
+  "callRecordingStop": "Yozib olishni to'xtatish",
+  "callRecordingWaiting": "Javob kutilmoqda",
+  "callRecordingStartTitle": "Uchrashuvni yozib olasizmi?",
+  "callRecordingLeadSeller": "Faqat ovoz yoziladi. Yozuv sizning telefoningizda saqlanadi va Tezkor Himoyaga yuklanmaydi. Avval mijozdan rozilik so'raladi.",
+  "callRecordingWebNote": "Mijoz veb-saytdan kirgan bo'lsa, undan rozilik so'ralmaydi. U faqat yozib olinayotganini ko'radi.",
+  "callRecordingLeadClient": "Faqat ovoz yoziladi. Yozuv sizning telefoningizda saqlanadi va Tezkor Himoyaga yuklanmaydi. Advokat ruxsat bergach yozib olish boshlanadi.",
+  "callRecordingLeadNoClient": "Faqat ovoz yoziladi. Yozuv sizning telefoningizda saqlanadi. Barcha ishtirokchilarga xabar beriladi.",
+  "callRecordingVideoNote": "Video yozilmaydi.",
+  "callRecordingAskConsent": "Rozilik so'rash",
+  "callRecordingAskPermission": "Ruxsat so'rash",
+  "callRecordingStartNow": "Yozib olishni boshlash",
+  "callRecordingWaitingConsent": "Mijoz roziligi kutilmoqda",
+  "callRecordingWaitingPermission": "Advokat ruxsati kutilmoqda",
+  "callRecordingWaitingLead": "Faqat ovoz yoziladi. Javob bo'lmasa, yozib olish boshlanmaydi.",
+  "callRecordingConsentTitle": "{name} suhbatni yozib olmoqchi",
+  "@callRecordingConsentTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingConsentLead": "Faqat ovoz yoziladi. Yozuv uning telefonida saqlanadi va Tezkor Himoyaga yuklanmaydi. Uni faqat o'zi ulasha oladi. Rozimisiz?",
+  "callRecordingConsentYes": "Roziman",
+  "callRecordingConsentNo": "Rozi emasman",
+  "callRecordingAskTitle": "{name} yozib olishga ruxsat so'rayapti",
+  "@callRecordingAskTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingAskLead": "Faqat ovoz. Yozuv uning telefonida saqlanadi va Tezkor Himoyaga yuklanmaydi; barcha ishtirokchilar xabardor bo'ladi.",
+  "callRecordingAllow": "Ruxsat berish",
+  "callRecordingDeny": "Rad etish",
+  "callRecordingSeconds": "{s} s",
+  "@callRecordingSeconds": {
+    "placeholders": {
+      "s": {
+        "type": "int"
+      }
+    }
+  },
+  "callRecordingRecording": "Yozilmoqda",
+  "callRecordingByOthers": "{names} uchrashuvni yozib olmoqda",
+  "@callRecordingByOthers": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingStartedBy": "{name} yozib olishni boshladi",
+  "@callRecordingStartedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingStoppedBy": "{name} yozib olishni to'xtatdi",
+  "@callRecordingStoppedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingConsentGiven": "{name} rozi bo'ldi, yozib olish boshlandi",
+  "@callRecordingConsentGiven": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingConsentRefused": "{name} rozi bo'lmadi, yozib olinmaydi",
+  "@callRecordingConsentRefused": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingRefusedStopped": "{name} rozi bo'lmadi. Yozib olish to'xtatildi, yozuv o'chirildi",
+  "@callRecordingRefusedStopped": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingRefusedDeleted": "{name} rozi bo'lmadi, yozuv o'chirildi",
+  "@callRecordingRefusedDeleted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingRefusedDeleteFailed": "{name} rozi bo'lmadi. Yozuvni «Uchrashuv yozuvlari» bo'limidan o'chiring",
+  "@callRecordingRefusedDeleteFailed": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingAllowedBy": "{name} ruxsat berdi, yozib olish boshlandi",
+  "@callRecordingAllowedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingDeniedBy": "{name} rad etdi, yozib olinmaydi",
+  "@callRecordingDeniedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingNoAnswer": "Javob bo'lmadi, yozib olish boshlanmadi",
+  "callRecordingWebClient": "Mijoz veb-saytdan kirgan. U faqat yozib olinayotganini ko'radi",
+  "callRecordingNeedApprover": "Yozib olish uchun advokat ruxsati kerak. Hozir uchrashuvda advokat yo'q",
+  "callRecordingNotifyFailed": "Ishtirokchilarga xabar berib bo'lmadi, yozib olish boshlanmadi",
+  "callRecordingFailed": "Yozib olib bo'lmadi. Qayta urinib ko'ring.",
+  "callRecordingNoAudio": "Ovoz kelmayapti, yozuv to'xtatildi",
+  "callRecordingTooShort": "Yozuv juda qisqa, saqlanmadi",
+  "callRecordingDiskFull": "Telefon xotirasi to'ldi. Yozuv to'xtatildi va saqlandi",
+  "callRecordingLimit": "Yozuv 4 soatga yetdi. U to'xtatildi va saqlandi",
+  "callRecordingStopTitle": "Yozib olishni to'xtatish",
+  "callRecordingStopLead": "Yozuv telefoningizga saqlanadi.",
+  "callRecordingStopConfirm": "To'xtatish va saqlash",
+  "callRecordingKeep": "Davom etish",
+  "callRecordingSaved": "Yozuv saqlandi",
+  "callRecordingSavedWhere": "«Uchrashuv yozuvlari» bo'limida",
+  "callRecordingSavedAfterCall": "Uchrashuv yozuvi saqlandi · {duration}",
+  "@callRecordingSavedAfterCall": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "callRecordingShare": "Ulashish",
+  "callRecordingOpen": "Ochish",
+  "callRecordingNewcomer": "Bu uchrashuv yozib olinmoqda",
+  "callRecordingA11y": "Yozib olinmoqda"
+}
